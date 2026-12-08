@@ -29,13 +29,16 @@ def test_pages_workflow_only_deploys_the_prepared_snapshot() -> None:
     assert "schedule" not in workflow["on"]
     assert workflow["on"]["push"]["branches"] == ["main"]
     assert workflow["concurrency"]["cancel-in-progress"] is False
-    steps = workflow["jobs"]["build-and-deploy"]["steps"]
+    assert workflow["jobs"]["deploy"]["needs"] == "build"
+    assert workflow["jobs"]["deploy"]["environment"]["name"] == "github-pages"
+    steps = [step for job in workflow["jobs"].values() for step in job["steps"]]
     commands = "\n".join(step.get("run", "") for step in steps)
     assert "validate_pages_assets.py stamp" in commands
     assert "app.cli sync" not in commands
     assert "refresh-translations" not in commands
     assert "nvidia" not in commands.lower()
-    assert step_by_name(workflow, "build-and-deploy", "Upload Pages artifact")["with"]["path"] == "dist"
+    assert step_by_name(workflow, "build", "Upload Pages artifact")["with"]["path"] == "dist"
+    assert step_by_name(workflow, "deploy", "Deploy to GitHub Pages")["uses"] == "actions/deploy-pages@v4"
     assert workflow["permissions"]["pages"] == "write"
     assert workflow["permissions"]["id-token"] == "write"
 

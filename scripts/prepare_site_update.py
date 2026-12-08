@@ -36,6 +36,12 @@ def prepare_checkout() -> dict[str, str]:
         stdout=sys.stderr,
         check=True,
     )
+    subprocess.run(
+        [GIT, "merge", "--ff-only", "main"],
+        cwd=checkout,
+        stdout=sys.stderr,
+        check=True,
+    )
     return {"checkout_path": str(checkout), "status": "new", "runtime_dir": str(RUNTIME)}
 
 

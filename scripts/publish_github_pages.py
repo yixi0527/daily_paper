@@ -38,6 +38,43 @@ def save(receipt: dict) -> None:
     write_json(RUNTIME / "publication.json", receipt)
 
 
+def watch_deployment(receipt: dict, commit: str) -> dict:
+    view = [
+        GH, "run", "view", receipt["workflow_run_id"], "--repo", REPOSITORY,
+        "--json", "headSha,status,conclusion,url,attempt",
+    ]
+    deployed = json.loads(run(view, capture=True))
+    if deployed["headSha"] != commit:
+        raise ValueError(f"The saved Pages run belongs to another revision: {deployed}")
+    if deployed["status"] == "completed" and deployed["conclusion"] == "success":
+        return deployed
+    if deployed["status"] == "completed" and deployed["conclusion"] == "failure":
+        logs = run([
+            GH, "run", "view", receipt["workflow_run_id"], "--repo", REPOSITORY,
+            "--attempt", str(deployed["attempt"]), "--log",
+        ], capture=True)
+        log_dir = RUNTIME / "publications"
+        log_dir.mkdir(exist_ok=True)
+        log_path = log_dir / f"github-pages-{receipt['workflow_run_id']}-attempt-{deployed['attempt']}.log"
+        log_path.write_text(logs, encoding="utf-8")
+        receipt.update(workflow_attempt=deployed["attempt"], failure_log=str(log_path))
+        save(receipt)
+        artifact_visibility_failure = (
+            "Artifact github-pages has been successfully uploaded!" in logs
+            and 'No artifacts named "github-pages" were found' in logs
+        )
+        if artifact_visibility_failure and receipt["deployment_retry_count"] < 3:
+            print(f"Retrying Pages run {receipt['workflow_run_id']} after its uploaded artifact was not visible", flush=True)
+            run([GH, "run", "rerun", receipt["workflow_run_id"], "--repo", REPOSITORY])
+            receipt["deployment_retry_count"] += 1
+            save(receipt)
+    run([
+        GH, "run", "watch", receipt["workflow_run_id"], "--repo", REPOSITORY,
+        "--exit-status", "--interval", "10", "--compact",
+    ], timeout=1200)
+    return json.loads(run(view, capture=True))
+
+
 def publish() -> None:
     state = json.loads((RUNTIME / "state.json").read_text(encoding="utf-8"))
     previous = json.loads((RUNTIME / "publication.json").read_text(encoding="utf-8"))
@@ -56,7 +93,10 @@ def publish() -> None:
         history = RUNTIME / "publications"
         history.mkdir(exist_ok=True)
         shutil.copyfile(RUNTIME / "publication.json", history / "codex-sites-final.json")
-    receipt = {"provider": "github-pages", "published": False, "run_id": state["run_id"]}
+    receipt = {
+        "provider": "github-pages", "published": False, "run_id": state["run_id"],
+        "deployment_retry_count": 0,
+    }
     try:
         run([GIT, "add", "--", *DATA_PATHS])
         changes = run([GIT, "diff", "--cached", "--name-only", "--", *DATA_PATHS], capture=True)
@@ -85,17 +125,10 @@ def publish() -> None:
                 time.sleep(5)
             else:
                 raise TimeoutError(f"No Pages workflow run appeared for {commit}")
-        run([
-            GH, "run", "watch", receipt["workflow_run_id"], "--repo", REPOSITORY,
-            "--exit-status", "--interval", "10", "--compact",
-        ], timeout=1200)
-        deployed = json.loads(run([
-            GH, "run", "view", receipt["workflow_run_id"], "--repo", REPOSITORY,
-            "--json", "headSha,status,conclusion,url",
-        ], capture=True))
+        deployed = watch_deployment(receipt, commit)
         if deployed["headSha"] != commit or deployed["conclusion"] != "success":
             raise ValueError(f"The expected Pages revision was not deployed: {deployed}")
-        receipt.update(published=True, stage="published")
+        receipt.update(published=True, stage="published", workflow_attempt=deployed["attempt"])
         receipt.pop("error", None)
         run([sys.executable, "-X", "utf8", str(ROOT / "scripts/site_workflow.py"), "publication"], input=json.dumps(receipt))
         print(json.dumps(receipt, ensure_ascii=False), flush=True)
