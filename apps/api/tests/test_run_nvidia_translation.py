@@ -86,6 +86,43 @@ def test_truncated_response_is_logged_and_retried_without_accepting_partial_text
     assert "finish_reason=length" in errors[0]
 
 
+@pytest.mark.parametrize("invalid_json", [False, True], ids=["english-title", "malformed-json"])
+def test_invalid_model_response_is_logged_and_retried_with_same_model(
+    tmp_path, monkeypatch, translation_runner, articles, invalid_json
+):
+    batch = prepare_batch(tmp_path, articles)
+    invalid = response_payload([{"title_zh": "ESC (DC)2", "abstract_zh": "安全问题。"}])
+    if invalid_json:
+        invalid["choices"][0]["message"]["content"] = '{"translations":'
+    complete = response_payload([{"title_zh": "完整标题", "abstract_zh": "完整摘要。"}])
+    responses = iter([invalid, complete])
+    calls = []
+
+    def request(**kwargs):
+        calls.append((kwargs["model"], kwargs["source_payload"]))
+        return next(responses)
+
+    monkeypatch.setattr(translation_runner, "request_translation", request)
+    translation_runner.run_batch(
+        api_url=translation_runner.DEFAULT_API_URL,
+        api_key="test-only",
+        model=translation_runner.DEFAULT_MODEL,
+        batch_path=batch,
+        timeout=300,
+        max_tokens=16384,
+        resume=True,
+    )
+    assert calls == [
+        (translation_runner.DEFAULT_MODEL, translation_runner.build_source_payload(articles))
+    ] * 2
+    errors = list(tmp_path.glob(".batch-0001.nvidia-attempt-*/error.txt"))
+    assert len(errors) == 1
+    expected_error = "JSONDecodeError" if invalid_json else "title_zh contains no Chinese text"
+    assert expected_error in errors[0].read_text(encoding="utf-8")
+    assert json.loads((errors[0].parent / "response.json").read_text(encoding="utf-8")) == invalid
+    translation_runner.validate_output(batch, batch.with_suffix(".output.json"))
+
+
 def prepare_batch(
     tmp_path: Path,
     articles: list[dict[str, str | None]],
@@ -338,6 +375,9 @@ def test_invalid_api_output_does_not_publish_final_output(
         )
 
     assert not test_batch.with_suffix(".output.json").exists()
+    errors = list(tmp_path.glob(".batch-0001.nvidia-attempt-*/error.txt"))
+    assert len(errors) == translation_runner.MAX_ATTEMPTS
+    assert all(error_match in path.read_text(encoding="utf-8") for path in errors)
 
 
 def test_preexisting_unlocked_lock_file_does_not_block_translation(

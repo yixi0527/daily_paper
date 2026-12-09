@@ -427,14 +427,14 @@ def run_batch(
             )
             try:
                 output = bind_api_output(articles=articles, response=response)
-            except TruncatedTranslationError:
+            except ValueError:
                 details = traceback.format_exc()
                 (attempt_dir / "error.txt").write_text(details, encoding="utf-8")
                 print(details, file=sys.stderr, flush=True)
                 if attempt == MAX_ATTEMPTS:
                     raise
                 print(
-                    f"Retrying truncated {batch_path.name} after attempt {attempt}/{MAX_ATTEMPTS}",
+                    f"Retrying invalid {batch_path.name} after attempt {attempt}/{MAX_ATTEMPTS}",
                     file=sys.stderr,
                     flush=True,
                 )
