@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:29:33.092932+00:00",
+  "updated_at": "2026-12-10T00:01:50.866694+00:00",
   "articles": {
     "doi:10.1007/s00401-026-03024-3": {
       "doi": "10.1007/s00401-026-03024-3",
@@ -3317,6 +3317,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1007/s10462-026-11772-7": {
+      "doi": "10.1007/s10462-026-11772-7",
+      "journal_slug": "artificial-intelligence-review",
+      "title": "Deep learning for visual measurements in endoscopy",
+      "acquired_at": "2026-12-09T23:44:53",
+      "source_title_sha256": "36cf02490b4e6bd0e417bb888a2dfce0e8cce9ece9ff0bbe0fa1f6239d0b754a",
+      "source_abstract_sha256": "8d3f5f235973ff45801dfcab61f20c82a33ed0d91995b36b7378e48e9996f85c",
+      "source_abstract": "abstract",
+      "title_zh": "内窥镜视觉测量中的深度学习",
+      "abstract_zh": "摘要 视觉测量方法旨在从光学成像技术获取的图像或视频序列中提取定量几何信息，实现距离、物体尺寸和相机运动的非接触式估算。这些能力在微创内窥镜手术中尤为重要，临床医生主要依靠视觉观察评估体内解剖结构并指导干预。然而，大多数内窥镜成像系统仅提供复杂三维解剖结构的二维视图，使得体内可靠测量具有挑战性。采用深度学习技术的计算机视觉可以直接从图像中有效推断可视化结构的几何特性，从而执行这些测量。本综述考察了内窥镜成像视觉测量技术的最新进展，重点探讨三个相互关联的组成部分：深度估计、视觉里程计和尺寸测量。综述分析了该领域的最新方法发展和趋势，讨论临床转化和部署要求，识别挑战，并概述朝向内窥镜可靠视觉测量系统的开放研究方向。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1007/s10462-026-11774-5": {
       "doi": "10.1007/s10462-026-11774-5",
       "journal_slug": "artificial-intelligence-review",
@@ -3355,6 +3368,19 @@
       "abstract_zh": "《人工智能评论》——擅长某项任务并不等同于成为可靠的代理。在长时间运行的人工智能（AI）代理中，往往必须适应不断变化的...",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1007/s10462-026-11779-0": {
+      "doi": "10.1007/s10462-026-11779-0",
+      "journal_slug": "artificial-intelligence-review",
+      "title": "LLM-based agent: architecture, techniques and systems",
+      "acquired_at": "2026-12-09T23:44:53",
+      "source_title_sha256": "ae53c774f068cbf0b0d551548825c469ec82110178bf36f736a050c62df4a166",
+      "source_abstract_sha256": "cc7785c7c5e53a56028a31cdf9442d3d3a56aad7cd2d0e6515beb24b7ce26dab",
+      "source_abstract": "abstract",
+      "title_zh": "基于 LLM 的智能体：架构、技术与系统",
+      "abstract_zh": "人工智能评论——大语言模型（LLM）基础智能体已迅速成为人工智能领域的变革性范式，标志着从传统...",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.brs.2026.103117": {
       "doi": "10.1016/j.brs.2026.103117",
@@ -4526,6 +4552,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.brs.2026.103276": {
+      "doi": "10.1016/j.brs.2026.103276",
+      "journal_slug": "brain-stimulation",
+      "title": "Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD",
+      "acquired_at": "2026-12-09T23:48:19",
+      "source_title_sha256": "698ed6307b91a888975260769f08d980cdc9a1336cf8593600840733bb0d507b",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "间歇性θ波爆发刺激调节ADHD青少年工作记忆相关的θ-γ耦合",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1016/j.brs.2026.103277": {
       "doi": "10.1016/j.brs.2026.103277",
       "journal_slug": "brain-stimulation",
@@ -4545,12 +4584,12 @@
       "title": "A preclinical platform for focused ultrasound delivery from microplate to awake brain",
       "acquired_at": "2026-12-08T23:52:15",
       "source_title_sha256": "8e0e56102224ee809101108ee9c22471120d4a78524d0a57bf6e9fd69e1b27a0",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "从微孔板到清醒脑的聚焦超声输送前臨床平台",
-      "abstract_zh": null,
+      "source_abstract_sha256": "55644dd0fcea6720c16c99dc1096a3f6ce53f1727e3ed6fa224ea197f74e2015",
+      "source_abstract": "abstract",
+      "title_zh": "从微孔板到清醒大脑的聚焦超声递送前临床平台",
+      "abstract_zh": "背景：聚焦超声（FUS）具有广泛的治疗潜力，但其机制尚不清楚。前临床FUS研究能够探索研究不足的参数，但碎片化、单一用途的设备阻碍了跨模型的标准化声暴露。目标：描述一个用于细胞培养、体外组织和清醒立体定向体内递送的统一、轻量级前临床FUS平台，并在胶质母细胞瘤中得到验证。方法：我们对96孔微孔板进行了单孔FUS递送，对新切除的人胶质母细胞瘤进行了单孔递送，并对头部固定、在悬浮笼中自由行走的清醒小鼠进行了立体定向经颅递送。输出在自由场中独立校准，并测量了微孔板插入损耗。对GL261瘤承载小鼠、切除的人胶质母细胞瘤和巨噬细胞系应用了低强度聚焦超声（pLIFU）。结果：清醒立体定向pLIFU在GL261瘤承载小鼠中产生了急性肿瘤信号衰减（平均log2倍数变化-1.66，对照组+5.20，p=0.016），生物发光证据符合聚焦靶向。体外pLIFU在人胶质母细胞瘤中产生了方向一致的免疫表型转变（iNOS+细胞增加，Arg1+细胞减少）。体外，pLIFU将免疫抑制巨噬细胞的CD80降低至RAW 264.7细胞基线的73%（p=0.0008，n=5）和THP-1细胞的64%（p=0.0006，n=2），并诱导RAW 264.7中MHC II上调（比值1.65，p=0.004）以及THP-1中ARG1下调（比值0.52，p=0.0025）。结论：一个在体外、体外和清醒体内应用中得到验证的统一前临床FUS平台，能够在头部固定、在声波照射期间以探索方式行走的清醒小鼠中实现立体定向经颅FUS，并能对单孔微孔板进行处理。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.cell.2026.02.018": {
       "doi": "10.1016/j.cell.2026.02.018",
@@ -9231,6 +9270,32 @@
       "abstract_zh": "着丝粒对于忠实的染色体分离至关重要，但因其重复序列结构，仍是人类基因组中特征最不清晰的区域之一。在这里，我们将来自三代家系的完全相位端粒到端粒二倍体组装与匹配外周血单个核细胞、诱导多能干细胞（iPSCs）和分化细胞类型的长读数表观基因组分析相结合，在遗传、重编程和分化过程中生成着丝粒组织的等位基因分辨率图谱。我们显示，着丝粒凹陷区域（CDRs）保持稳定位置，但经历广泛的表观遗传重塑。重编程显著减弱CDR低甲基化状态，而分化则恢复CDR甲基化架构以及染色质可及性、核小体组织和CENP-A占据情况。着丝粒重塑在很大程度上与X染色体的表观遗传状态相隔离，而iPSC基因组中检测到的新生变异在着丝粒卫星DNA中富集，但在功能着丝粒核心区中耗竭。我们的研究共同建立了一个单倍型分辨率框架，用于研究人类着丝粒表观基因组动态学。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.cell.2026.11.011": {
+      "doi": "10.1016/j.cell.2026.11.011",
+      "journal_slug": "cell",
+      "title": "Transposable element co-option drives transcription factor neofunctionalization",
+      "acquired_at": "2026-12-09T23:34:09",
+      "source_title_sha256": "839464eb7c0dd985ea0629249490453234b24dcf7ebd29277cf003af6fcbfe62",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "可移动元件共选驱动转录因子新功能化",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.cell.2026.11.012": {
+      "doi": "10.1016/j.cell.2026.11.012",
+      "journal_slug": "cell",
+      "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors",
+      "acquired_at": "2026-12-09T23:34:09",
+      "source_title_sha256": "5b0b0444025244dd6aed3ad6aa522d04821755a15f1bdf3bc9b178dedf749423",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "脑源性谷氨酸代谢型受体的冷冻电镜结构",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.cell.2026.11.013": {
       "doi": "10.1016/j.cell.2026.11.013",
@@ -14422,15 +14487,15 @@
     "doi:10.1016/j.neubiorev.2026.107127": {
       "doi": "10.1016/j.neubiorev.2026.107127",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "Fatty acid taste: time for formal recognition From basic taste controversy to alimentary taste",
+      "title": "Fatty acid taste, time for formal recognition: from basic taste controversy to alimentary taste",
       "acquired_at": "2026-12-09T00:02:53",
-      "source_title_sha256": "fa9f4048eebc0c424d9483cdb1a0d92747dc56ab653595ca7dd0153df78ced00",
+      "source_title_sha256": "b5a40deb518df3dcfe409b38ac2a648d1dfbaa24b65126ad5e3bef14b44d38e8",
       "source_abstract_sha256": "393053e44372eca639e65daafd31883e9b2dd33b8fc67e5f9a4a73f16345a9bf",
       "source_abstract": "abstract",
-      "title_zh": "脂肪酸味觉：是时候正式承认，从基础味觉争议到进食味觉",
-      "abstract_zh": "味觉能够快速评估食物的营养价值及其潜在毒性，从而引导食物选择和进食行为。在味蕾细胞中发现对长链脂肪酸敏感的受体，以及它们的基因或功能失活会损害口脂检测的证据，促使人们提出脂肪酸是一种独立的味觉模式。尽管分子、神经和行为证据不断积累，但将其归类为一种味觉质量仍存在争议。与基本味觉（甜、咸、酸、苦和鲜）不同，口感脂肪感知在重叠的皮质网络中整合了味觉、躯体感觉和逆鼻嗅觉输入，这使得难以识别特异于脂肪酸的味觉信号。此外，在食物相关浓度下，游离脂肪酸的知觉显著性较低，限制了可靠的有意识识别。本综述批判性地评估了长链脂肪酸在多大程度上满足了用于界定候选味觉模式的分子、生理、神经和知觉标准。它还探讨了饮食和肥胖相关的脂肪酸味觉感知变化如何帮助我们理解其机制和可塑性。基于这些证据，我们建议将脂肪酸检测概念化为一种“进食味觉模式”，而非经典基本味觉。该框架承认专门的口腔营养感知及其对味觉通路的参与，而不将生物学检测等同于有意识的味觉感知。它在知觉显著性有限的情况下仍能容纳脂肪酸感知，并认可脂肪感知的多感官性质。最后，我们讨论了这对经典味觉分类模型及基本味觉与更广泛形式的进食感知之间区别的影响。",
+      "title_zh": "脂肪酸味觉：正式承认之时——从基本味觉争议到摄食味觉",
+      "abstract_zh": "味觉能够快速评估食物的营养价值及潜在毒性，从而引导食物选择和进食行为。在味蕾细胞中发现对长链脂肪酸敏感的受体，以及其遗传或功能失活会损害口脂检测的证据，促使人们提出脂肪酸代表一种独立的味觉模式假说。尽管分子、神经和行为证据不断积累，但将其归类为一种味觉质量仍然存在争议。与基本味觉（甜、咸、酸、苦和鲜）不同，口感脂肪知觉在重叠的皮质网络中整合味觉、躯体感觉和嗅觉回馈输入，这使得脂肪酸特异性味觉信号的识别复杂化。此外，在食物相关浓度下，游离脂肪酸的知觉显著性较低，限制了可靠的有意识识别。本文批判性地评估了长链脂肪酸在多大程度上符合用于界定候选味觉模式的分子、生理、神经和知觉标准。本文还探讨了饮食和肥胖相关变化对脂肪酸味觉知觉的影响，如何帮助我们理解其机制及可塑性。基于这些证据，我们提出将脂肪酸检测概念化为一种“摄食味觉模式”，而非经典基本味觉。该框架认识到专门的口腔营养感知及其对味觉通路的参与，而不将生物学检测等同于有意识的味觉知觉。尽管感知显著性有限，该框架仍能容纳脂肪酸感知，并承认脂肪知觉的多感官特性。最后，我们讨论了这对经典味觉分类模型及基本味觉与更广泛形式的摄食感知之间区别的影响。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107128": {
       "doi": "10.1016/j.neubiorev.2026.107128",
@@ -14461,15 +14526,15 @@
     "doi:10.1016/j.neubiorev.2026.107130": {
       "doi": "10.1016/j.neubiorev.2026.107130",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "Shaping Vigilance and Sustained Attention Through Non-Invasive Brain Stimulation: A Systematic Scoping Review of Behavioral Outcomes",
+      "title": "Shaping vigilance and sustained attention through non-invasive brain stimulation: A systematic scoping review of behavioral outcomes",
       "acquired_at": "2026-12-09T00:02:53",
-      "source_title_sha256": "cf01b1bb77175bc1e4b942d6bd601bb231c462d64bca214d3bb9740b1b8fe388",
+      "source_title_sha256": "d7937664ebe650ac8f40485465d368cb7b0d12b4cab16c37a125f231f206fece",
       "source_abstract_sha256": "c9b1a6f17e8e2c010e25a9f1fb62dc87336c42f4b9474f11c183a1460164fc64",
       "source_abstract": "abstract",
-      "title_zh": "通过非侵入性脑刺激塑造警觉性和持续注意力：行为结果的系统范围综述",
-      "abstract_zh": "非侵入性脑刺激（NIBS）作为调节持续注意表现的手段引起日益关注，但文献呈现显著不一致：各种方法、刺激部位和范式中均有改善、无效和损害的报告。本范围综述综合了52项（N=2458项tDCS、tACS、TMS和tRNS研究，对象为健康成年人的持续注意和警觉性研究的证据，采用五类任务分类学和叙述综合。无效结果在所有刺激模式和部位中均占主导地位，尤其是反应时间方面。当出现改善时，其主要涉及准确性和知觉敏感性，而非反应/反应速度。报告的结果随持续注意需求的类型变化的规律性，超过了随刺激模式、极性或强度变化的规律性。效应方向也有所不同：多种协议下，左侧前额叶刺激增加了心不在焉，暗示该区域参与任务无关思维的调节。这些模式表明，NIBS并非作用于单一的持续注意能力，而是差异性地激活不同的认知和神经系统。被认为依赖皮层下结构的注意能力似乎对皮层刺激大多具有抵抗力，而依赖皮层的注意力主要在刺激靶点、时机和剂量与任务神经需求及个体基线状态相匹配时才具有响应性。本综述并非对NIBS疗效做出定论，而是描绘了已被发现能够和不能够调节持续注意的条件，并确定对这些条件进行精确界定是未来研究的首要任务。",
+      "title_zh": "通过非侵入性脑刺激塑造警觉性和持续注意力：行为结局的系统范围综述",
+      "abstract_zh": "非侵入性脑刺激（NIBS）已越来越受到关注，作为调节持续注意力表现的手段，但相关文献表现出显著的不一致性：在不同方法、刺激部位和范式中，已报道过改善、无效及损害。本范围综述对52项（N = 2,458）经颅直流电刺激（tDCS）、经颅交流电刺激（tACS）、经颅磁刺激（TMS）和经颅随机噪声刺激（tRNS）研究进行了综合，研究对象为健康成年人的持续注意力和警觉性，采用五类任务分类法和叙述性综合。所有刺激方式和部位均以无效为主，尤其是反应时间。当观察到改善时，其主要涉及准确性和知觉敏感性，而非反应或反应速度。报告的结果更一致地随所研究的持续注意力需求类型而变化，而非随刺激方式、极性或强度。效应的方向也有所不同：左侧前额叶刺激在多种方案下增加了心游，暗示该区域参与任务无关思维的调节。这些模式表明，NIBS并非将持续注意力作为单一能力来作用，而是对不同的认知和神经系统产生差异性影响。据信依赖于皮层下结构的注意力能力似乎对皮层刺激大多具有抗性，而由皮层支持的注意力似乎仅在刺激靶点、时机和剂量与任务神经需求及个体基线状态相匹配时才具有反应性。本综述并非对NIBS的有效性做出结论，而是映射出已被发现能够和不能够调节持续注意力的条件，并指出精确界定这些条件是未来研究的优先事项。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107131": {
       "doi": "10.1016/j.neubiorev.2026.107131",
@@ -14561,6 +14626,32 @@
       "abstract_zh": "在高收入社会中，独自进食越来越普遍，并与幸福感下降相关，但摄食研究很少将餐食语境视为生物学变量。这篇整合性叙述综述考察了独自进食与与他人共进的情况如何改变摄食的神经和生理控制。我们综合了人类流行病学、神经影像学及生理证据，以及电路层面的动物研究和早期干预试验。在迷走和脑干通路、下丘脑和海马回路、中脑边缘奖赏系统、皮层网络、肠道微生物群和肠道激素方面，社会语境可能改变管控摄入、奖赏、饱腹感、压力和社会联结的信号的强度，有时甚至改变其方向。催产素提供了最清晰的例子：尽管催产素通常具有抑食作用，但在有熟悉同种同伴存在时，海马催产素可以促进进食。更广泛地说，同伴的熟悉程度和关系质量可能比单纯共同存在更为重要，但我们将此视为一种组织假设，而非每条通路的既定特性。我们讨论了抑郁症、自闭症谱系障碍和进食障碍中的餐食语境紊乱，以及共同用餐与认知老化和长寿的关联。我们进一步评估了针对餐食语境的行为、药理和公共卫生方法，并指出了在同一餐中测量社会和摄食过程的实验优先事项。最后，我们提出，习惯性独自进食不仅是没有陪伴，更是失去了一个摄食和社会联结系统共同参与的重复语境。因此，餐食语境应被视为神经科学、精神病学和公共卫生中的一种可改变的生物行为变量。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107141": {
+      "doi": "10.1016/j.neubiorev.2026.107141",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication",
+      "acquired_at": "2026-12-09T23:58:46",
+      "source_title_sha256": "dae959779b28d9b5128310b43d0573139fddb998ca8e199848b8cbae6d706778",
+      "source_abstract_sha256": "516917e1855cdee97a46795540560cc70372b35414958e38ba38f07184704a26",
+      "source_abstract": "abstract",
+      "title_zh": "精神障碍及精神药物反应中周围神经网的改变",
+      "abstract_zh": "周围神经网（PNNs）是主要位于低量蛋白中间神经元周围的一种浓缩形式的细胞外基质。PNNs 调节突触稳定、可塑性、抑制性神经递质传递以及抗氧化应激保护。这些过程与多种精神障碍相关，并受精神药物的影响。迄今为止，关于精神障碍及对精神药物反应中 PNN 改变的综述很少。本综述首先描述 PNNs 的结构和功能，并讨论影响其成熟或丰度的因素。接着，我们概述了多种精神障碍捐赠者尸检脑组织中的 PNN 异常，包括精神分裂症、双相情感障碍、重度抑郁障碍、自闭谱障碍和物质使用障碍。随后，综述了用于治疗这些障碍的精神药物对非人类脑中 PNN 丰度和组成的影响。讨论了 PNN 改变与精神障碍症状之间的潜在关联，以及可能的混杂因素和精神药物可能通过 PNNs 发挥治疗作用的机制。最后，考虑了局限性并提出了未来研究方向。了解 PNNs 在精神疾病中的作用，可能有助于发现治疗这些障碍的新靶点。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107142": {
+      "doi": "10.1016/j.neubiorev.2026.107142",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "REFRAMING DUAL-TASK ASSESSMENT: A SYSTEMATIC REVIEW OF MOTOR–COGNITIVE PARADIGMS INVOLVING UPPER LIMBS",
+      "acquired_at": "2026-12-09T23:58:46",
+      "source_title_sha256": "a01e160439a63cfac38a307347f15cbaef74c9059e2f822222485119680ab32c",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "重新定义双任务评估：涉及上肢的运动-认知范式系统综述",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.neuron.2026.01.014": {
       "doi": "10.1016/j.neuron.2026.01.014",
@@ -18176,6 +18267,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.neuron.2026.11.005": {
+      "doi": "10.1016/j.neuron.2026.11.005",
+      "journal_slug": "neuron",
+      "title": "Molecular architecture of excitatory synapses onto parvalbumin inhibitory interneurons",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "ce4f5bc1f5cc2ed4f8b1c6e87e7cc113ea415ebc74cefe33d74c08c924682407",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "针对谷氨酸能突触的分子架构：帕尔ブ白蛋白抑制性神经元的输入",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.006": {
+      "doi": "10.1016/j.neuron.2026.11.006",
+      "journal_slug": "neuron",
+      "title": "Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "bf3fffdcec7f7531659f6a232a72189a8d269825178d58b44e7e41d7e39a8471",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "产前社会劣势、产后环境支持与早期结构性大脑发育的关联",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1016/j.neuron.2026.11.007": {
       "doi": "10.1016/j.neuron.2026.11.007",
       "journal_slug": "neuron",
@@ -18188,6 +18305,19 @@
       "abstract_zh": "神经元遍布全身的战略位置，使其能够对内源性和环境性刺激产生瞬时、复杂且协调的应答。宿主防御传统上被视为免疫系统的领域，但新兴证据表明，神经系统与免疫系统协同并通过自身机制，在病原体入侵应答中发挥核心作用。本综述探讨神经系统如何整合跨组织的应答以对抗身体感染。我们讨论周围神经系统和中枢神经系统如何直接和通过体液途径感知感染与炎症，并探讨周围感觉神经元与大脑在诱导保护性反射、免疫调节以及机体全范围行为中各自的作用，这些行为共同影响感染结局。这些研究共同揭示，宿主防御是一项跨越感知、微妙的反射性和行为性应答、免疫调节以及神经元对既往感染记忆的整合性神经免疫应答。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.008": {
+      "doi": "10.1016/j.neuron.2026.11.008",
+      "journal_slug": "neuron",
+      "title": "Inside-out intelligence: Nested brain computation and the next generation of AI",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "ec4157e1dd50031ca1b28b43f77516419c3e91a3621e3e0b264cd2686c6cd569",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "内外智能：嵌套脑计算与下一代人工智能",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.009": {
       "doi": "10.1016/j.neuron.2026.11.009",
@@ -18214,6 +18344,58 @@
       "abstract_zh": "在复杂的动态环境中，识别新情境是行为适应的关键，但支撑这种能力的神经与计算机制尚不清楚。在此，我们开发了一种层次化决策任务，让人类参与者在多种备选方案中推断出一套基于规则的策略。参与者的行为最能用将任务情境表征为潜变量的模型来描述。神经影像发现，任务执行反映在前额叶皮层，而情境编码与更新则在背侧内侧丘脑中共同表征。理论、计算与实证分析表明，丘脑将前额叶输入压缩为低维情境状态，从而实现前额叶任务表征的快速重构。在多种决策任务中均观察到丘脑情境信号，表明该机制具有普遍性。总体而言，我们的发现将人类丘脑定位为提取情境变量的场所，对认知灵活性以及设计能够实现情境行为的人工智能体具有重要意义。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.011": {
+      "doi": "10.1016/j.neuron.2026.11.011",
+      "journal_slug": "neuron",
+      "title": "The G protein-coupled receptors OSGR-1 and OSGR-2 are osmosensors",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "19bebec69cda56555e8be5ed5e0e9bd69e04ad8f3b6a2c67d208efd08cd347ba",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "G蛋白偶联受体 OSGR-1 和 OSGR-2 是渗透压传感器",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.015": {
+      "doi": "10.1016/j.neuron.2026.11.015",
+      "journal_slug": "neuron",
+      "title": "Virtual groups, real mechanisms: Artificial agents for social neuroscience",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "5e53fe34ffc688ba8cb7ff72db2de5bc2876d0d968292fdac490ac0dc405076e",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "虚拟群体，真实机制：社会神经科学中的人工智能体",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.016": {
+      "doi": "10.1016/j.neuron.2026.11.016",
+      "journal_slug": "neuron",
+      "title": "Andreas S. Tolias",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "084b27ce36be64ef7a20d915b38f194c6df12c877ee546349f96a997f835b7c3",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "Andreas S. Tolias (安德烈亚斯·S·托利亚斯)",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.017": {
+      "doi": "10.1016/j.neuron.2026.11.017",
+      "journal_slug": "neuron",
+      "title": "Digital brains in the AI era",
+      "acquired_at": "2026-12-09T23:37:48",
+      "source_title_sha256": "06d6529224c06b58c004a52e3fd4e7d243f095cb73fffff9bce66113de5a8caa",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "人工智能时代的数字大脑",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.tics.2025.09.013": {
       "doi": "10.1016/j.tics.2025.09.013",
@@ -19560,12 +19742,12 @@
       "title": "Knowing how others know what they know",
       "acquired_at": "2026-12-08T23:37:50",
       "source_title_sha256": "99c397b7532bfc9480c1d4f9bd179e1e9f3eaab3df96bb99f6fbb2b1e361b30b",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "知道他人如何知道他们所知道的",
-      "abstract_zh": null,
+      "source_abstract_sha256": "1c9d609fc05c1a6218845d5eb0870253b3c38f155d70cc5718fda6c0b9fedd1e",
+      "source_abstract": "abstract",
+      "title_zh": "了解他人如何认知其所知",
+      "abstract_zh": "我们认为，人类社会学习涉及对他人获取知识过程的推理。具体而言，人们关注年龄、共识和资质等社会特征，因为这些特征使他们能够形成关于“他人如何得知其所知”的直觉理论，从而实现“对推理的推理”。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.tins.2026.03.007": {
       "doi": "10.1016/j.tins.2026.03.007",
@@ -20457,12 +20639,12 @@
       "title": "When axonal stress fails to resolve: a distal-to-proximal model of ALS",
       "acquired_at": "2026-12-08T23:38:42",
       "source_title_sha256": "a4562f97132d4dd85e5be33cc2d3c8aa8a5de16026b36e4413f6c1e1bc2b2e37",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "轴突应激未能解决时：远端到近端的ALS模型",
-      "abstract_zh": null,
+      "source_abstract_sha256": "160c85a2028799f719548736327d0ad01ea1f1d8f68eb572ed132545e22402bb",
+      "source_abstract": "abstract",
+      "title_zh": "当轴突应激无法解决：远端到近端的肌萎缩侧索硬化症模型",
+      "abstract_zh": "肌萎缩侧索硬化症（ALS）早期表现为神经肌肉接头功能障碍、运动神经元退变以及 TDP-43 病理，但这些事件之间如何联系尚不完全清楚。我们提出，一个关键的早期事件是远端运动单位无法解决适应性应激反应。运动神经元的几何结构、代谢需求以及与疾病相关的易感性可能导致持续存在的含 TDP-43 的核核糖蛋白组装体，从而扰乱局部 RNA 调控、轴突蛋白合成和再生能力。未能恢复远端稳态可能使运动单位跨越从可逆功能障碍到自我维持性退变的临界点。未解决的远端应激随后可能触发逆行应激信号传导，从而促成胞体 TDP-43 病理。该远端到近端框架将远端应激解决和稳态保护确定为潜在的治疗机会。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1016/j.tins.2026.11.006": {
       "doi": "10.1016/j.tins.2026.11.006",
@@ -32437,6 +32619,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-17T23:31:59.579980+00:00"
     },
+    "doi:10.1038/d41586-026-03040-z": {
+      "doi": "10.1038/d41586-026-03040-z",
+      "journal_slug": "nature",
+      "title": "Are you a budding science sleuth? Take our plagiarism quiz to test your skills",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "2260fe8e967d6582ff6e9ae199da5998d88d02d27ff8dd0aa20762556d66e90e",
+      "source_abstract_sha256": "0ec2bdc57c811d6a0ba9c93d5138b3bbe08fe8438a0bafd8b96da6b6cd7c3070",
+      "source_abstract": "abstract",
+      "title_zh": "你是初出茅庐的科学侦探吗？参加我们的抄袭测验，检验你的技能",
+      "abstract_zh": "侦探和出版商会抓住“拗口表达”来发现研究欺诈。有时这些表达会引人发笑。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/d41586-026-03041-y": {
       "doi": "10.1038/d41586-026-03041-y",
       "journal_slug": "nature",
@@ -37364,6 +37559,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03708-6": {
+      "doi": "10.1038/d41586-026-03708-6",
+      "journal_slug": "nature",
+      "title": "How to make AI data centres more sustainable",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "4339ba641aed64b36b77bf9b2d50aa9bd9ce48c49d87da193cb03635e33856b7",
+      "source_abstract_sha256": "b4b98b153cb8ffd8049037832a1236df7903699ac83e69b72b1634477d2f72b3",
+      "source_abstract": "abstract",
+      "title_zh": "如何使人工智能数据中心更具可持续性",
+      "abstract_zh": "科技公司和政府在数据中心扩张方面面临反对，部分原因是其巨大的电力需求。这些数据中心不应由化石燃料供电。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/d41586-026-03709-5": {
       "doi": "10.1038/d41586-026-03709-5",
       "journal_slug": "nature",
@@ -37376,6 +37584,19 @@
       "abstract_zh": "要使科学政策有效，公众必须参与研究资助过程。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03710-y": {
+      "doi": "10.1038/d41586-026-03710-y",
+      "journal_slug": "nature",
+      "title": "Microbiome home tests are taking off. Can they be trusted?",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "4167a2014142bee9c4c763f2e62e859c1ac5cf2cdc0e5ffce8230cf17323b4f5",
+      "source_abstract_sha256": "b8a01534b4ce4898d11cb095da48ba5ddf4fc21cc985b2dc3d637a80f90a3d15",
+      "source_abstract": "abstract",
+      "title_zh": "微生组家用检测正在兴起。它们可信吗？",
+      "abstract_zh": "我们的记者寄送了粪便样本，以了解两家公司对她的微生组所说的情况。以下是她的发现。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/d41586-026-03711-x": {
       "doi": "10.1038/d41586-026-03711-x",
@@ -37494,6 +37715,45 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03747-z": {
+      "doi": "10.1038/d41586-026-03747-z",
+      "journal_slug": "nature",
+      "title": "US loses measles elimination status: what it means for the world",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "a01716a351b04235a8e2061831039980fd550f8c778d2acc9d07f53f7a96aea3",
+      "source_abstract_sha256": "6770c4326eb65dc998e0770e4f92ad19576074db8e6d330565b452bfeb8b2728",
+      "source_abstract": "abstract",
+      "title_zh": "美国失去麻疹消除地位：这对世界意味着什么",
+      "abstract_zh": "美国爆发的疫情已导致成人和儿童死亡，增加了传播至其他国家的风险。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1038/d41586-026-03749-x": {
+      "doi": "10.1038/d41586-026-03749-x",
+      "journal_slug": "nature",
+      "title": "Dinosaur’s rest break leaves a lasting impression",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "47d54e932d4095c1d580d4f32b802e771d55d5ed4107ee3ecaabb187324bf43a",
+      "source_abstract_sha256": "7a041220f53a615b0211b6f1b8c4c0f5368f5ac055da96be379ada2e21a3726b",
+      "source_abstract": "abstract",
+      "title_zh": "恐龙的休息留下深刻印记",
+      "abstract_zh": "一块化石足迹记录了一只臀部高度约一米的幼年爬行动物的足部和臀部痕迹。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1038/d41586-026-03750-4": {
+      "doi": "10.1038/d41586-026-03750-4",
+      "journal_slug": "nature",
+      "title": "Meet the ‘celestial bodies of fathomless powerful darkness’",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "7744f11b01439fe9061242eb7e907d8cfb3a12e074cf1b515e0e4dcf4360f8f5",
+      "source_abstract_sha256": "72bafdf431d71bd685c66f1a9476bb884b3d70924362e96469b9ebde6ece1e8b",
+      "source_abstract": "abstract",
+      "title_zh": "会见“难以言喻的强大黑暗天体”",
+      "abstract_zh": "天文学家报告发现了一对极其罕见的亮黑洞，它们在大爆炸后不到十亿年时正在汲取气体。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/d41586-026-03752-2": {
       "doi": "10.1038/d41586-026-03752-2",
       "journal_slug": "nature",
@@ -37506,6 +37766,19 @@
       "abstract_zh": "相关机构和研究人员亦受到严正批评。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03757-x": {
+      "doi": "10.1038/d41586-026-03757-x",
+      "journal_slug": "nature",
+      "title": "Daily briefing: Huge basal ganglia atlas could transform brain health",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "e5cd8d01cee60e02bea8c2463c2791b10e1111fab2d2922b34345cc00ba40b58",
+      "source_abstract_sha256": "bd9876d8d0db906369f0f9349376d0cd646f28ead5ad9fd6468f6496f897b81f",
+      "source_abstract": "abstract",
+      "title_zh": "每日简报：巨大的基底节图谱或将改变大脑健康研究",
+      "abstract_zh": "这一巨大资源包含来自超过2500万个细胞的数据。此外，还包括使用手机数据追踪埃博拉疫情，以及美国中期选举后美国科学前景的展望。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/d41586-026-03760-2": {
       "doi": "10.1038/d41586-026-03760-2",
@@ -37558,6 +37831,32 @@
       "abstract_zh": "最高法院暂时拒绝介入一项关键案件，这意味着下级法院恢复数百项被终止拨款的裁决将继续有效。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03769-7": {
+      "doi": "10.1038/d41586-026-03769-7",
+      "journal_slug": "nature",
+      "title": "Daily briefing: A worrier’s guide to climate hope",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "2befc00e544772b7d7c1ed92b6df82a000b4c38ed6a8dd849bdd927e38a42ecf",
+      "source_abstract_sha256": "8f9ec34928759e13b8c3cc46f1a3935ec5feddee9212e0bb6d9cb76b230e5c7a",
+      "source_abstract": "abstract",
+      "title_zh": "每日简报：焦虑者的气候希望指南",
+      "abstract_zh": "《自然》播客寻求缓解气候焦虑的解药。此外，还包括避免前往美国的国际学生的影响，以及人类如何改变了地球的生物多样性。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1038/d41586-026-03770-0": {
+      "doi": "10.1038/d41586-026-03770-0",
+      "journal_slug": "nature",
+      "title": "‘Light and sound’ therapy for Alzheimer’s flops in long-anticipated trial",
+      "acquired_at": "2026-12-09T23:40:50",
+      "source_title_sha256": "5aa643052fb0f444a8d95e64634ff9878d6c0fed6b439f17ac83063d0421aa77",
+      "source_abstract_sha256": "61fa5b2a450f8895eb812f9fb718d6da6429e35b218715aa8169700fa3577e3b",
+      "source_abstract": "abstract",
+      "title_zh": "“光与声音”疗法在备受期待的阿尔茨海默病试验中失败",
+      "abstract_zh": "一项备受关注的研究发现，一种旨在治疗阿尔茨海默病的大脑刺激头戴设备未能带来认知获益。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/d41586-026-03772-y": {
       "doi": "10.1038/d41586-026-03772-y",
@@ -44540,6 +44839,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s41582-026-01301-z": {
+      "doi": "10.1038/s41582-026-01301-z",
+      "journal_slug": "nature-reviews-neurology",
+      "title": "Innovation without equitable access: lessons from spinal muscular atrophy",
+      "acquired_at": "2026-12-09T23:41:03",
+      "source_title_sha256": "4b78d39af0d44c8bc3ef7f163460bab550486b4b9c3639ed4402d811f042ebe0",
+      "source_abstract_sha256": "f9ab029565b26cde81edb51fb55902946443124c65792aad139bdf417c0fdf69",
+      "source_abstract": "abstract",
+      "title_zh": "缺乏公平获取的创新：来自脊髓性肌萎缩症的教训",
+      "abstract_zh": "来源提供期刊名称《自然评论神经病学》，但未提供摘要。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1038/s41582-026-01302-y": {
+      "doi": "10.1038/s41582-026-01302-y",
+      "journal_slug": "nature-reviews-neurology",
+      "title": "Reply to ‘Innovation without equitable access: lessons from spinal muscular atrophy’",
+      "acquired_at": "2026-12-09T23:41:03",
+      "source_title_sha256": "abb183071b329adf8cadb1fd84d0180681837d9851ebd84c1280f92e91c426f4",
+      "source_abstract_sha256": "455b300fd069ff401ab890469d9a0cdb787d551ed879dd286bb0b4271f4c2be1",
+      "source_abstract": "abstract",
+      "title_zh": "回应《没有公平可及的创新：脊髓性肌萎缩症的教训》",
+      "abstract_zh": "来源提供期刊名称《自然评论神经病学》，但未提供摘要。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/s41582-026-01304-w": {
       "doi": "10.1038/s41582-026-01304-w",
       "journal_slug": "nature-reviews-neurology",
@@ -45410,6 +45735,19 @@
       "abstract_zh": "研究表明，与同种个体相关的高级特征选择性调谐在无脊椎动物大脑中也已独立出现。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/s41583-026-01127-0": {
+      "doi": "10.1038/s41583-026-01127-0",
+      "journal_slug": "nature-reviews-neuroscience",
+      "title": "A new appetite-suppressing peptide",
+      "acquired_at": "2026-12-09T23:41:05",
+      "source_title_sha256": "e09a2c5d93a38f4ed2a054f0d407836456747cfba89838cfd2b5dc46cb4620a9",
+      "source_abstract_sha256": "bf45de7e5e640772a0caedba19286f3522aea37628a1483ae84e80ed54847e8e",
+      "source_abstract": "abstract",
+      "title_zh": "一种新型抑制食欲的肽",
+      "abstract_zh": "本研究鉴定了一种新的神经肽 BRP3，它可通过一条与 GLP-1 激动剂激活的通路不同的神经通路来减少进食。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/s41586-025-09064-1": {
       "doi": "10.1038/s41586-025-09064-1",
@@ -51966,15 +52304,15 @@
     "doi:10.1038/s41586-026-11233-9": {
       "doi": "10.1038/s41586-026-11233-9",
       "journal_slug": "nature",
-      "title": "In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering",
+      "title": "In vivo CRISPR base editing of ANGPTL3 for durable lipid lowering",
       "acquired_at": "2026-12-08T23:42:56",
-      "source_title_sha256": "35cde4d32dafde4cdf3b1a25badc4efe82577a788368d049ad3adbf47803f641",
-      "source_abstract_sha256": "901915e13e4e514ac59b9017184e96d34d7908c1b22fa49c29d94bf78e1370fc",
+      "source_title_sha256": "dc898cd384c3c78b21e4992371ed425671750939694eda9418270187d19e4a5a",
+      "source_abstract_sha256": "2f46276596944793b5c37e12bedd7139177b774c6903725a904a93e1592bc02a",
       "source_abstract": "abstract",
-      "title_zh": "ANGPTL3体内CRISPR碱基编辑实现持久降脂",
-      "abstract_zh": "低密度脂蛋白胆固醇（LDL-C）和富三酰甘油脂蛋白的循环浓度是动脉粥样硬化性心血管疾病的主要风险因素1。尽管已有多种降脂药物获批，但在慢性治疗模式下，大多数患者仍未能达到目标血脂水平2,3。本文描述了一种潜在的单次给药方案：输注包裹于GalNAc–脂质纳米颗粒中的引导RNA及编码CRISPR腺嘌呤碱基编辑酶的mRNA，实现血管紧张素样蛋白3（ANGPTL3）的持久性、肝脏选择性失活，ANGPTL3是导致LDL-C和三酰甘油浓度升高的已知驱动因子。体外人肝细胞分析证实，该碱基编辑酶在目标ANGPTL3位点引入DNA碱基对改变，且在约3000个候选位点中未检测到任何脱靶编辑或与治疗相关的结构变异。非人灵长类靶向ANGPTL3失活耐受良好，循环ANGPTL3蛋白平均降幅超过90%，单次给药后3年仍可检测到持久效果。在小鼠和非人灵长类高脂血症模型中，基因失活与LDL-C降低约40%至50%、三酰甘油降低50%至70%相关。这些结果为开展针对顽固性高脂血症综合征患者的首例人体临床试验提供了科学依据。",
+      "title_zh": "体内 CRISPR 碱基编辑 ANGPTL3 以实现持久降脂",
+      "abstract_zh": "摘要 低密度脂蛋白胆固醇（LDL-C）和甘油三酯富集脂蛋白的循环浓度是粥状硬化性心血管疾病的主要风险因素 1 。尽管已有多种降脂药物获批，但在慢性护理治疗模式下，大多数患者仍无法达标血脂水平 2,3 。本文描述了一种潜在的一次疗程治疗：输注含引导 RNA 及编码 CRISPR 腺嘌呤碱基编辑酶的 mRNA，并通过含 N-乙酰半乳糖胺靶向配体（GalNAc-LNP）的脂质纳米颗粒包装，从而实现血管紧张素样蛋白 3（ANGPTL3）的肝选择性持久失活，ANGPTL3 是已知的升高 LDL-C 及甘油三酯浓度的驱动因素。人肝细胞体外分析证实，该碱基编辑酶会在目标 ANGPTL3 基因座引入 DNA 塩基对改变，且在约 3,000 个候选位点或治疗相关结构变异中未检测到任何可检出的脱靶编辑。非人灵长类动物的 ANGPTL3 靶向失活耐受良好，循环 ANGPTL3 蛋白平均降幅超过 90%，单次给药后 3 年证实疗效持久。在高脂血症小鼠及非人灵长类动物模型中，基因失活与 LDL-C 降低约 40% 至 50%、甘油三酯降低约 50% 至 70% 相关。这些结果为开展一项针对难治性高脂血症综合征患者的临床首例人体临床试验奠定了科学基础。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/s41586-026-11234-8": {
       "doi": "10.1038/s41586-026-11234-8",
@@ -55265,6 +55603,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s41593-026-02525-4": {
+      "doi": "10.1038/s41593-026-02525-4",
+      "journal_slug": "nature-neuroscience",
+      "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings",
+      "acquired_at": "2026-12-09T23:41:00",
+      "source_title_sha256": "7403b89f7634c5c4a109ad19d331e53db389c3576cadb2a3d28e3d50da04eb09",
+      "source_abstract_sha256": "10a5ed6efe7b04728f0fb2b4afbb898093fd10cd652ab2643cc7bc0e3f4b717c",
+      "source_abstract": "abstract",
+      "title_zh": "皮质—丘脑—基底神经节网络的输入—输出连接及其分子基础",
+      "abstract_zh": "了解皮质—丘脑—基底神经节网络的组织对于揭示感觉运动功能、认知、情绪及疾病的机制至关重要。我们构建了小鼠该网络的全面介观连接图谱，并将其连接模式与转录组细胞类型关联起来。在此基础上，我们扩展了艾伦小鼠大脑连接图谱，开展了851项针对该网络的标准化逆行单突触狂犬病病毒示踪实验，并与之前的顺行数据整合，建立了全脑输入—输出连接图谱。结果表明，该网络具有互惠性、模块化和分层组织，由五个相应的皮质、丘脑和纹状体模块组成，形成具有整合节点的并行子网络。与我们的空间转录组细胞类型图谱比较，识别出启动细胞和前突触群体中的候选细胞类型。逆行标记和测序证实了选定前突触神经元的身份，并揭示了视觉皮层和上丘中此前未被识别的投影特异性细胞类型。这些发现共同揭示了皮质—丘脑—基底神经节网络的模块化与整合组织及其分子基础。本研究绘制了小鼠皮质—丘脑—基底神经节网络的全脑输入图谱，揭示了五个并行的皮质、丘脑和纹状体模块以及支撑这些连接的神经元类型。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/s41593-026-02530-7": {
       "doi": "10.1038/s41593-026-02530-7",
       "journal_slug": "nature-neuroscience",
@@ -55407,6 +55758,19 @@
       "abstract_zh": "该摘要来源仅提供期刊名称《Nature Neuroscience》，未提供具体摘要内容。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-19T00:01:45.422822+00:00"
+    },
+    "doi:10.1038/s41593-026-02558-9": {
+      "doi": "10.1038/s41593-026-02558-9",
+      "journal_slug": "nature-neuroscience",
+      "title": "The maternal brain after injury",
+      "acquired_at": "2026-12-09T23:41:00",
+      "source_title_sha256": "2eaf6814eb133dce669803a2eacbe86ceb39ae0cfb6acac62d2ab5c2bb3d0d47",
+      "source_abstract_sha256": "10ac1a70502dea70dc193913bfbd86d73c3bb28f314b18ad5c11b4130d2b2cf0",
+      "source_abstract": "abstract",
+      "title_zh": "损伤后的母体大脑",
+      "abstract_zh": "妊娠是深层神经生物学变化的时期，但对于这些适应如何与创伤性脑损伤相互作用，目前了解甚少。本文探讨了妊娠期间创伤性脑损伤的生物学与临床挑战，并提出了一种跨学科框架，以推进我们对其对母体神经系统健康与恢复影响的理解。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/s41593-026-02560-1": {
       "doi": "10.1038/s41593-026-02560-1",
@@ -56383,6 +56747,19 @@
       "translation_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "translated_at": "2026-11-10T18:31:37.270122+00:00"
     },
+    "doi:10.1038/s42256-026-01324-7": {
+      "doi": "10.1038/s42256-026-01324-7",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "Six open questions in machine-learned interatomic potential foundation models",
+      "acquired_at": "2026-12-09T23:40:55",
+      "source_title_sha256": "3556687b5bb94bd332a29738fe1a5a7535e3bee5167547e23b2decbb4c6fc240",
+      "source_abstract_sha256": "4740912732c46aa6ee143b6eb784ff34d55d0178e24845bfb3e72f916122be4e",
+      "source_abstract": "abstract",
+      "title_zh": "机器学习原子间势基础模型中的六个开放问题",
+      "abstract_zh": "机器学习原子间势（MLIP）近年来对分子建模产生了深远影响，有望解决模拟规模与精度之间长期存在的矛盾。新模型和设计层出不穷，最近，“基础”MLIP范式已变得普遍。广义上，基础模型在大型、多样化的数据集上进行训练，并承诺在只需极少更新的情况下对新系统表现良好。然而，在这样一个新兴且快速发展的领域中，存在许多未解问题。本综述旨在阐述并探讨我们认为最重要的这些问题。我们首先提出了基础MLIP的工作定义，并利用该定义来框定后续的开放性问题。尽管MLIP模型领域进展迅速，但我们认为这些是将在未来几年继续定义MLIP前沿研究的基本问题。本综述探讨了机器学习原子间势基础模型的兴起，为该领域提出了工作定义，并概述了将塑造其未来发展和应用的关键挑战。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
     "doi:10.1038/s42256-026-01325-6": {
       "doi": "10.1038/s42256-026-01325-6",
       "journal_slug": "nature-machine-intelligence",
@@ -56642,6 +57019,19 @@
       "abstract_zh": "该条目提供了期刊名称《自然机器智能》，但未提供摘要。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/s42256-026-01358-x": {
+      "doi": "10.1038/s42256-026-01358-x",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "Lessons in foundation models",
+      "acquired_at": "2026-12-09T23:40:55",
+      "source_title_sha256": "cdfcd3d9cb8024359a8fe136f12bd2db0aac307355df735818ff863b1b41596a",
+      "source_abstract_sha256": "beeab5152895efe8b2a8cf4339933c153896bbb9112fef5ee49a086b9f6b7d11",
+      "source_abstract": "abstract",
+      "title_zh": "基础模型的启示",
+      "abstract_zh": "从原子建模到组学及其他数据丰富的科学领域，基础模型正在重新定义从科学数据中可学习的内容。两篇近期文章的作者分别从材料科学和生态学各自领域，探讨了该方法可能带来的意义。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1038/s42256-026-01365-y": {
       "doi": "10.1038/s42256-026-01365-y",
@@ -59545,28 +59935,28 @@
     "doi:10.1093/brain/awag364": {
       "doi": "10.1093/brain/awag364",
       "journal_slug": "brain",
-      "title": "Progenitor transcriptional alterations link fetal and adult pathology in Huntington’s disease",
+      "title": "Progenitor transcriptional alterations link human fetal and adult pathology in Huntington’s disease",
       "acquired_at": "2026-10-24T19:02:31",
-      "source_title_sha256": "b0fe363e5f300c049230f6276c14f37594be290e7009e40906459e2029d74f47",
-      "source_abstract_sha256": "4d065574b2ba6bcdcc07e9177188d7b65343acc74981ae83ed65fc8834b81e97",
+      "source_title_sha256": "8c024e3d3bd087ee2746a5e46792d0ff93ebced51e1a7ac83c83fd7b3d51328a",
+      "source_abstract_sha256": "2f5919817465b1d88b0d9ca08a1b8737da02255fa0be62722be9ea0c1a134e7d",
       "source_abstract": "abstract",
-      "title_zh": "祖细胞转录改变连接亨廷顿病的胎儿期与成人期病理",
-      "abstract_zh": "摘要 亨廷顿病（HD）是一种常染色体显性遗传的神经退行性疾病，由 HTT 基因中的 CAG 重复扩增引起。尽管突变的亨廷顿蛋白从受精开始就表达，但临床症状通常在中年期出现。影像学和分子研究提示 HD 可能涉及神经发育异常，但在人类胎儿大脑中缺乏单细胞水平的直接证据。我们在此研究了在神经发育过程中是否出现早期、细胞类型特异性的转录易感性，并在成人病理中持续存在，且是否可被修复。为此，我们对一例罕见、解剖完整的 HD 胎儿大脑的侧神经节前叶（LGE）和皮层进行单细胞转录组测序，并与匹配的对照组进行比较。随后将这些数据与 HD 小鼠胚胎的等位基因系列以及已发表的人类尸检脑和脑类器官模型的数据进行交叉比较。神经祖细胞在人体胎儿脑中表现出最高数量的差异表达基因，并且在 HD 小鼠模型中也受到影响，其他细胞类型也出现转录改变。值得注意的是，人类 HD 祖细胞的转录特征在发育中的小鼠 LGE 中中度富集。这些祖细胞表现出突触通路表达上调、细胞维持基因表达下调。与公开可获得的尸检 HD 数据集进行交叉比较后发现，该转录特征的组成部分在成年期仍然存在。进一步的细胞相互作用研究表明，这些改变可以被缓解，提示存在一种可被修复的胎儿到成人的转录特征，对 HD 病理和治疗策略具有重要意义。综上所述，这些发现进一步支持 HD 是一种具有发育起源的疾病，早期转录改变可能塑造神经元功能并增加后期神经退行性变的易感性。",
-      "translation_model": "openai/gpt-oss-20b",
-      "translated_at": "2026-10-25T02:18:33.046128+00:00"
+      "title_zh": "亨廷顿病中人类胎儿与成人病理的祖先转录本改变关联",
+      "abstract_zh": "摘要 亨廷顿病是一种常染色体显性神经退行性疾病，由HTT基因中的CAG重复扩增引起。尽管突变亨廷顿蛋白自受孕起即表达，但临床症状通常在中年成年后出现。影像学和分子研究提示亨廷顿病可能涉及神经发育异常，但人类胎儿脑中单细胞水平的直接证据一直缺乏。本研究旨在探究早期、细胞类型特异性的转录本脆弱性是否在神经发育过程中出现、持续至成人病理阶段并可能被挽救。为此，我们对一例罕见且解剖完整的亨廷顿病人胎儿脑的侧细嵴和皮层进行了单细胞转录组分析，并与匹配对照组进行了比较。这些数据还经由一系列亨廷顿病小鼠胚胎补充，并与先前公布的人类尸检脑和脑类器官模型的数据集进行了交叉比较。在人类胎儿脑中，神经祖细胞显示出最高数量的差异表达基因，且亨廷顿病小鼠模型中也受到影响，其他细胞类型也显示出转录本改变。值得注意的，人类亨廷顿病祖细胞的转录本特征在发育中的小鼠侧细嵴中表现出中等富集。这些祖细胞表现出突触通路表达增加，细胞维持基因表达减少。与公开的亨廷顿病尸检数据集交叉比较揭示，该转录本特征的组分持续至成年期。此外，发现细胞相互作用可以减轻这些改变，凸显出一种可能可挽救的胎儿到成年期转录本特征，这对亨廷顿病发病机制和治疗策略具有重要意义。这些发现共同支持了亨廷顿病作为一种具有发育起源的疾病的观点，其中早期的转录本改变可能塑造神经元功能，同时增加日后神经退化的易感性。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1093/brain/awag365": {
       "doi": "10.1093/brain/awag365",
       "journal_slug": "brain",
-      "title": "Do psychiatrists have a spider-sense? Clinical impressions as violations of interpersonal Bayesian expectation",
+      "title": "Do psychiatrists have a spider sense? Clinical impressions as violation of interpersonal Bayesian expectation",
       "acquired_at": "2026-10-28T21:16:48",
-      "source_title_sha256": "8fad3da7b615003c8ad3734cb5bb8b1b5c826099eece9afd77c9c17ae6ca35c6",
-      "source_abstract_sha256": "18cbbd7b8eae7f26b1c5f4facbbac034283316c024ace214266df9558ecb623b",
+      "source_title_sha256": "ef3a27831415ca359da4b80d867fe8df023f68843b81ba1cf30754793d0c8c44",
+      "source_abstract_sha256": "d649019db97acf92504f88727c0d2d1250bc2434dec0a223602efa61ca3c117d",
       "source_abstract": "abstract",
-      "title_zh": "精神科医生是否具备“蛛网感”？临床印象作为人际贝叶斯期望的违背",
-      "abstract_zh": "精神病学诊断依赖临床医生从复杂且动态演变的人际信号中推断心理状态。在精神科访谈期间，临床医生不仅收集显性症状，还持续采样丰富的非语言和语调线索，包括凝视、语调、情感互惠和互动节奏。这些信号是精神评估的核心，但其对诊断推理的贡献尚未得到充分形式化。在本综述中，我们提出了精神科临床印象的计算模型。我们整合了现象学精神病理学、社会认知和计算神经科学的证据。我们认为，当临床医生关于社会互动的生成模型被人际行为的细微偏差持续否定时，可能产生此类印象，从而产生高层次的社会预测误差，表现为不协调感或失调的共振。我们将此过程形式化为 VIBE：人际贝叶斯期望的违背（Violation of Interpersonal Bayesian Expectation）。VIBE 表示当观察到的人际线索偏离临床医生预期的社会互惠模型时产生的前反思性认知信号。它不是诊断标准，而是通过将注意力聚焦在人际可预测性失调上来引导假设生成。我们假设 VIBE 可能构成一种跨诊断机制：从精神分裂症到自闭症谱系障碍和情绪障碍等不同疾病，可能破坏人际预测的不同维度。Rümke 在 1942 年首次描述的 Praecox Feeling 可以被解读为该过程的最早临床形式化，也是其精神分裂症谱系实例，在该实例中，人际违背的特征足够一致，能够被临床识别。该框架将诊断印象重新定义为一种具身推理过程，而非晦涩的主观能力。教导临床医生阐述、检视并重新校准这些印象，可能加强诊断推理、减少偏见并提升治疗共振。VIBE 为现象学精神病理学与计算神经科学之间搭建桥梁，并提供了一个可操作、可经验检验的模型，用于研究精神临床判断的神经计算基础。",
-      "translation_model": "openai/gpt-oss-20b",
-      "translated_at": "2026-10-28T23:36:08.853613+00:00"
+      "title_zh": "精神科医生是否拥有“蜘蛛感知”？作为人际贝叶斯期望被违反的临床印象",
+      "abstract_zh": "摘要 精神病诊断取决于临床医生从复杂且动态演变的人际信号中推断精神状态的能力。在精神病访谈中，临床医生不仅收集明确症状，还持续采样丰富的非言语和副语言线索，包括凝视、语调、情感互惠和互动时机。这些信号对精神病评估至关重要，但其对诊断推理的贡献仍未被充分形式化。本综述提出了一种精神病中临床印象的计算学解释。我们整合了现象学精神病理学、社会认知和计算神经科学的证据。我们认为，当临床医生关于社会互动的生成模型因人际行为中微妙偏差而持续被证伪时，此类印象可能产生，进而产生被体验为违和感或失调感的高阶社会预测误差。我们将此过程形式化为 VIBE（Violation of Interpersonal Bayesian Expectation，人际贝叶斯期望被违反）。VIBE 指当观察到的人际线索偏离临床医生关于社会互惠的预期模型时产生的一种前反思认识信号。它并非诊断标准，而是通过引导注意力到人际可预测性的扰动来为假说生成提供定位。我们假设 VIBE 可能构成一种横跨诊断的机制：从精神分裂症到自闭症谱系障碍和情感障碍的不同疾病，可能会干扰人际预测的不同维度。Rümke 于 1942 年首次描述的“精神分裂前兆感”（praecox feeling）可以被视为此过程最早的临床形式化，以及其在精神分裂症谱系中的体现，在此情况下人际违规的特征足以在临床上被识别。本框架将诊断印象重新诠释为一种体现的推理过程，而非一种难以捉摸的主观能力。教导临床医生阐述、审视并重新校准这些印象，可能会加强诊断推理、减少偏见并改善治疗性调适。VIBE 在现象学精神病学和计算神经科学之间架起了一座桥梁，并为研究精神病临床判断的神经计算基础提供了一种可操作、可实证检验的模型。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
     "doi:10.1093/brain/awag366": {
       "doi": "10.1093/brain/awag366",
