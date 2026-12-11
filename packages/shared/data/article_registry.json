@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:01:50.866694+00:00",
+  "updated_at": "2026-12-11T00:07:34.095447+00:00",
   "articles": {
     "doi:10.1007/s00401-026-03024-3": {
       "doi": "10.1007/s00401-026-03024-3",
@@ -4558,12 +4558,12 @@
       "title": "Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD",
       "acquired_at": "2026-12-09T23:48:19",
       "source_title_sha256": "698ed6307b91a888975260769f08d980cdc9a1336cf8593600840733bb0d507b",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "间歇性θ波爆发刺激调节ADHD青少年工作记忆相关的θ-γ耦合",
-      "abstract_zh": null,
+      "source_abstract_sha256": "54e355205d7ab14ed7deab112e7915ecdf5b54f0b3127e8da57d2cb2e71d4b0b",
+      "source_abstract": "abstract",
+      "title_zh": "间歇性theta爆发刺激调节ADHD青少年工作记忆相关的theta-gamma耦合",
+      "abstract_zh": "目标：工作记忆（WM）缺陷是多种神经精神疾病（尤其是注意缺陷/多动障碍，ADHD）的共病特征，目前尚无直接针对WM的治疗方法。theta频带活动相位与gamma频带活动振幅之间的耦合（即TGC）是WM的既定神经相关物。然而，尚无研究探讨ADHD中WM相关的TGC，或神经调节是否能调节青少年的这些振荡动态。本系列研究探讨了间歇性theta爆发刺激（iTBS）对左背外侧前额叶皮层（DLPFC）和左后顶叶皮层（PPC）对青少年ADHD患者TGC的影响。方法：在两项随机、双盲、假刺激对照交叉试验中，ADHD及临床显著家长报告WM症状的青少年首先完成了一项单次会话研究，比较DLPFC与PPC iTBS靶向（n = 47），随后完成了一项多次会话临床试验，比较10次活性与假刺激左侧DLPFC iTBS（n = 29）。参与者在单次会话前后，以及多次会话试验的基线、治疗中期和最后一次治疗后约24小时，完成带有同步脑电图（EEG）的计算机视觉空间Sternberg工作记忆任务。使用Kullback-Leibler调制指数在顶额电极上量化theta相位与gamma振幅之间的相位-振幅耦合。采用线性混合效应模型检查治疗效果以及TGC变化与WM状态（包括准确率、反应时和临床症状）之间的关联。本手稿报告了这两项关于ADHD青少年iTBS研究中的预设主要EEG分析。结果：总体而言，较低的TGC与较低症状和更好的WM表现相关，包括更高的准确率、更快且更一致的反应时。与假刺激相比，活性iTBS增加了顶额TGC，效果在单次会话后急性期以及多次会话后约24小时均可观察到。DLPFC靶向iTBS增加了TGC，而PPC iTBS没有可测量的效果。TGC的变化与WM的变化相关，即TGC降低与更快的反应时和更低的反应时变异性相关。基线TGC越高，WM改善越明显。活性iTBS解耦了假刺激iTBS期间观察到的TGC-WM关联，且iTBS的电场强度越大，WM准确率改善越明显，TGC下降越大。结论：左侧DLPFC的活性iTBS调节了ADHD青少年WM相关的TGC。这些发现为iTBS调节顶额网络内的振荡动态提供了初步证据，且个体差异对这种调节的反应与WM结果相关。需要更大规模的临床试验和更高的刺激剂量来确定靶向振荡耦合是否代表WM缺陷的潜在治疗策略。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.brs.2026.103277": {
       "doi": "10.1016/j.brs.2026.103277",
@@ -4577,6 +4577,19 @@
       "abstract_zh": "对厌恶体验的适应性反应涉及生理唤醒的变化以及对学习到的威胁的调节。尽管这些过程强烈依赖于蓝斑-去甲肾上腺素系统（LC-NA）机制，但外周神经调节在厌恶性学习任务中施用时是否能影响生理反应仍不清楚。在一项双盲、假对照研究中，我们测试了非侵入性经皮电刺激大枕神经（GON-tDCS，一种已知可激活 LC-NA 通路的方法）是否能在呈现恐惧刺激时施用以减弱后来的恐惧表达。三十名参与者完成了一项为期两天的任务，期间记录了心率、皮肤电反应和瞳孔扩张。编码期间施用的 GON-tDCS 没有可检测的生理影响，但在 24 小时后的消退和保留阶段显著降低了心率和峰值瞳孔扩张。主动组的皮肤电反应总体较低，提示交感神经反应性普遍减弱。这些发现表明，在呈现恐惧刺激时进行刺激可能会影响后来的恐惧表达，可能是通过改变记忆巩固和 LC-NA 依赖的可塑性。未来研究应探讨 GON-tDCS 是否可能为防止持久性不良性恐惧记忆的形成提供一种有前景的方法。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.brs.2026.103279": {
+      "doi": "10.1016/j.brs.2026.103279",
+      "journal_slug": "brain-stimulation",
+      "title": "The Effectiveness of Transcranial Magnetic Stimulation for Major Depressive Disorder: Associations with Sex and Age",
+      "acquired_at": "2026-12-10T23:50:10",
+      "source_title_sha256": "2ea4e020fef6c90679fe12ee04b75305eb91f5bad8790f0fcae6f181d275f64d",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "经颅磁刺激治疗重度抑郁障碍的有效性：与性别和年龄的关联",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.brs.2026.103280": {
       "doi": "10.1016/j.brs.2026.103280",
@@ -8894,6 +8907,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-14T08:11:26.352478+00:00"
     },
+    "doi:10.1016/j.cell.2026.10.030": {
+      "doi": "10.1016/j.cell.2026.10.030",
+      "journal_slug": "cell",
+      "title": "The Picasso principle for AI-assisted science",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "555aa3243e9955e107d813a02a724ff41e3ff169cd7050ac8b5e74fa754f6b54",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "AI辅助科学的毕加索原则（The Picasso principle）",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1016/j.cell.2026.10.031": {
       "doi": "10.1016/j.cell.2026.10.031",
       "journal_slug": "cell",
@@ -9050,6 +9076,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.cell.2026.10.043": {
+      "doi": "10.1016/j.cell.2026.10.043",
+      "journal_slug": "cell",
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "9f5aa6bf8230c53cd60510f76ff9efd54caa8e20593a000c98957b0b3a49af66",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "胶质瘤代谢重塑神经元-肿瘤通讯以促进肿瘤生长",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1016/j.cell.2026.10.044": {
       "doi": "10.1016/j.cell.2026.10.044",
       "journal_slug": "cell",
@@ -9101,6 +9140,19 @@
       "abstract_zh": "RNA病毒在宿主细胞中形成无膜凝聚物以驱动复制，但这些区室是否调节宿主RNA仍不清楚。利用基于多重误差稳健荧光原位杂交（MERFISH）的亚细胞转录组学，我们在基础状态和干扰素（IFN）刺激状态下，定量测定了细胞mRNA招募到埃博拉病毒凝聚物的情况。我们发现，在基础状态下，编码区折叠程度较低的细胞RNA被选择性招募。然而，在IFN刺激下，具有结构化3' UTR的干扰素刺激基因（ISG）则集中在病毒凝聚物中。我们发现，这两种RNA结构特征在病毒基因组中均保守，并支持其在凝聚物中的保留。与此同时，对于细胞mRNA，我们发现分区进入凝聚物可延长RNA半衰期，并放大而非抑制ISG表达。果蝠对RNA病毒不易发生重症，其ISG的3' UTR折叠程度较低，可能逃避凝聚物囚禁，从而实现平衡的抗病毒反应。这种选择性稳定将凝聚物功能与RNA调节联系起来，作为病毒-宿主共进化及疾病发病机制的分子决定因素。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-21T00:11:17.908145+00:00"
+    },
+    "doi:10.1016/j.cell.2026.10.048": {
+      "doi": "10.1016/j.cell.2026.10.048",
+      "journal_slug": "cell",
+      "title": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "0e63a16b39a8e23b3c4fb8d776bdd4f316e08caa8e9f8e5178c2f457ea3c842f",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "基因组重编程驱动生命周期逆转和机体恢复年轻化",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.cell.2026.10.049": {
       "doi": "10.1016/j.cell.2026.10.049",
@@ -9219,6 +9271,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.cell.2026.11.006": {
+      "doi": "10.1016/j.cell.2026.11.006",
+      "journal_slug": "cell",
+      "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "3e97e8d426078bc6126bddfa7e843f1107275217a611e27181bc038689a8fbf6",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "无处不在，无时不在：空间转录组学将推翻突变体吗？",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1016/j.cell.2026.11.007": {
       "doi": "10.1016/j.cell.2026.11.007",
       "journal_slug": "cell",
@@ -9277,12 +9342,12 @@
       "title": "Transposable element co-option drives transcription factor neofunctionalization",
       "acquired_at": "2026-12-09T23:34:09",
       "source_title_sha256": "839464eb7c0dd985ea0629249490453234b24dcf7ebd29277cf003af6fcbfe62",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "cbc8613b8f54cbb3e8eb31c60a9f30dacd55d19e69ec78fc8f85441f3e528a74",
+      "source_abstract": "abstract",
       "title_zh": "可移动元件共选驱动转录因子新功能化",
-      "abstract_zh": null,
+      "abstract_zh": "基因复制和结构域获取是推动蛋白质多样化的关键机制。然而，这些过程对转录因子（TFs）功能和演化的影响仍未得到充分表征。在此，我们证明，存在于一部分KRAP锌指蛋白（KZFPs）中的功能未知结构域3669（DUF3669）起源于LINE 1（L1）转座元件（TE）片段的共选。与其L1编码的祖先一样，DUF3669促进KZFPs的三聚化、聚焦形成以及RNA相关特征。值得注意的是，该源自TE的结构域影响了这些转录因子在人类胚胎干细胞中的基因组招募和谱系特异性活性。我们的研究结果在TE共选和TF新功能化之间建立了直接联系，阐明了可移动遗传元件如何扩展转录因子的功能库。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.cell.2026.11.012": {
       "doi": "10.1016/j.cell.2026.11.012",
@@ -9290,12 +9355,12 @@
       "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors",
       "acquired_at": "2026-12-09T23:34:09",
       "source_title_sha256": "5b0b0444025244dd6aed3ad6aa522d04821755a15f1bdf3bc9b178dedf749423",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "脑源性谷氨酸代谢型受体的冷冻电镜结构",
-      "abstract_zh": null,
+      "source_abstract_sha256": "369d9836622e5e17d6b18790ced76501cba57862bb436ca865f70de4bd3895ae",
+      "source_abstract": "abstract",
+      "title_zh": "脑源性谷氨酸能代谢型谷氨酸受体的冷冻电镜结构",
+      "abstract_zh": "谷氨酸是大脑中主要的兴奋性神经递质，并通过离子型（例如NMDA和AMPA）和代谢型谷氨酸受体（mGluRs）介导其作用。II组和III组mGluRs在突触前抑制谷氨酸释放，对突触可塑性、调节神经元兴奋性以及学习和记忆至关重要。目前对mGluRs的结构组织和动力学的认识主要依赖于体外重组和高度工程化系统的研究。在此，我们结合CRISPR介导的蛋白标记、蛋白组学和快速免疫亲和纯化，从小鼠脑中分离出内源性的含mGluR2的复合物，并通过冷冻电镜（cryo-EM）对其进行可视化。对颗粒集的分析揭示了跨越活跃和非活跃状态、同源和异源二聚体，以及G蛋白偶联和非偶联物种的受体复合物。内源性三元复合物与以往重组系统研究结果存在显著差异。我们的工作揭示了大脑中异质性mGluR2复合物的内源性构象、蛋白组和组成图谱。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.cell.2026.11.013": {
       "doi": "10.1016/j.cell.2026.11.013",
@@ -9310,6 +9375,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.cell.2026.11.015": {
+      "doi": "10.1016/j.cell.2026.11.015",
+      "journal_slug": "cell",
+      "title": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "acbd30f8862fa7053b6988dcfe4975131a4fb3d9400be7ac4443e81b9c4e2de3",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "当发育逆转时：来自逆转生命周期的水母的启示",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1016/j.cell.2026.11.016": {
       "doi": "10.1016/j.cell.2026.11.016",
       "journal_slug": "cell",
@@ -9322,6 +9400,19 @@
       "abstract_zh": "流感病毒必须劫持宿主通路才能复制，但由于全基因组筛查之间重叠度有限，关于哪些宿主因子是必需的仍无定论。为解决这一问题，我们对遗传多样性的流感病毒株进行了九项平行全基因组 CRISPR-Cas9 筛查。该方法鉴定并验证了数十此前未报道的宿主因子，并通过去除筛查间的技术差异，使我们能够界定每个因子在不同流感病毒株和/或亚型中的相对需求。为展示经验证的筛查命中物的实用性，机制研究将 RPRD1B 表征为一种先天免疫调节剂。最后，为扩大研究结果的影响，我们将结果与之前的流感病毒 CRISPR 筛查数据集整合，生成了迄今为止最全面的预测和经验证的病毒宿主依赖关系的元分析。这些发现共同为解剖流感病毒复制和致病机制提供了宝贵资源，并可能指导未来宿主导向抗病毒策略的发展。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.cell.2026.11.017": {
+      "doi": "10.1016/j.cell.2026.11.017",
+      "journal_slug": "cell",
+      "title": "Learning patient similarity from tumor genomics for precision oncology",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "c7b277339c0339d9659c95ef22f750662c889c4e77133e0e56b146faa3cfe395",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "基于肿瘤基因组学学习患者相似性以用于精准肿瘤学",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.cell.2026.11.018": {
       "doi": "10.1016/j.cell.2026.11.018",
@@ -9374,6 +9465,19 @@
       "abstract_zh": "受教育年限（EA）是一种可定量、可遗传的性状，反映了认知和行为的变异，并与神经精神（NPD）及神经发育障碍（NDD）相关。我们对722,803名跨生物库人群的测序数据进行了多族群荟萃分析，以鉴定其超罕见蛋白编码变异（URV）对EA具有显著影响的基因。我们在Bonferroni显著性水平下鉴定了41个基因，并在假发现率（FDR）<5%下鉴定了144个基因，其中大部分此前未与EA或认知功能相关联。41个Bonferroni基因中有19个与已知NPD/NDD风险基因重叠，且这些基因中的URV即使在未被诊断出任何疾病的个体中也会普遍降低EA。EA基因受到中等进化约束——其耐受程度显著高于严重NDD基因，但仍受净化选择的作用。综上所述，与EA相关的URV定义了一类约束基因，这些基因在人群中塑造认知和精神疾病易感性，与严重NDD新生突变研究发现的基因不同。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.cell.2026.11.024": {
+      "doi": "10.1016/j.cell.2026.11.024",
+      "journal_slug": "cell",
+      "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy",
+      "acquired_at": "2026-12-10T23:35:19",
+      "source_title_sha256": "dd6e7989b77283d979047b62508b8a51d5a931520d3313a44634fbdd752c4beb",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "儿茶酚胺使癌症治疗中的铜死亡敏感性",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.106648": {
       "doi": "10.1016/j.neubiorev.2026.106648",
@@ -14565,15 +14669,15 @@
     "doi:10.1016/j.neubiorev.2026.107133": {
       "doi": "10.1016/j.neubiorev.2026.107133",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "What a Sex- and Gender-informed approach to Functional Neurological Disorders Can Teach us: a Call to Action",
+      "title": "What a sex- and gender-informed approach to functional neurological disorders can teach us: A call to action",
       "acquired_at": "2026-12-09T00:02:53",
-      "source_title_sha256": "699b95098dcb6429b89f63e08713ec3fcfea0739774b84b036a47038953fc251",
+      "source_title_sha256": "d10f6daa6eecb9ce4daed3bcac1cff757ad3f3953810f801da0f958eadb6cd33",
       "source_abstract_sha256": "49c01613a7e9655067cbbc0330ec3ac32fd09323139a17bbbd6277b9e1e69406",
       "source_abstract": "abstract",
-      "title_zh": "对功能性神经障碍采纳性别与性别视角所能教给我们的：一项行动呼吁",
-      "abstract_zh": "功能性神经障碍（FND）是一种常见的致残性神经精神疾病，其特征是运动、感觉和认知症状异常，与参与注意力、情绪、主体性、突出性和运动控制的脑网络功能改变相关。尽管FND不成比例地影响女性，大多数亚型中女性与男性的比例为2-3:1，但生物学性别和社会文化性别在导致这一差距中的机制性贡献在很大程度上仍未得到调查。本文呼吁从记录女性优势转变为理解生物学性别和社会文化性别如何塑造FND的易感性、表现和护理。首先，我们综合了关于性别与性别相关因素在FND易感性、表现和疾病进程中的作用的现有证据，包括关于症状随月经周期、妊娠和绝经期变化的最新研究结果。其次，我们审查了关于FND疾病机制的现有文献，并借鉴相关神经科学研究，说明这些机制如何受到性别与性别相关因素的影响。第三，我们整合这些证据线索，定义关键尚未解决的问题，以探讨性别和性别如何分别和共同促进其机制、病程和治疗反应。最后，我们提出了一项优先的、针对FND的研究和临床议程，以解决这些问题，并确定了一组可嵌入目前正在建立的国际登记系统和联盟中的核心变量。使FND研究与这些标准相一致不仅仅是合规问题，而是改善机制理解、诊断精度、临床护理和治疗开发的科学必要性。",
+      "title_zh": "将性别与性别维度纳入功能性神经障碍研究的方法可为我们带来的启示：行动呼吁",
+      "abstract_zh": "功能性神经障碍（FND）是一种常见且致残的神经精神疾病，表现为运动、感觉和认知症状异常，与参与注意力、情绪、主体性、显著性和运动控制的脑网络功能改变相关。尽管FND不成比例地影响女性，大多数亚型中女性与男性的比例为2-3:1，但生物学性别和社会文化性别对这一差异的机制性贡献仍大多未得到研究。在此，我们呼吁从记录女性为主转向理解生物学性别和社会文化性别如何塑造FND的易感性、表现和护理。首先，我们综合了关于性别与性别相关因素在FND易感性、表现和病程中的作用的现有证据，包括关于症状在月经周期、妊娠和更年期中变化的最新研究结果。其次，我们审视了FND疾病机制的现有文献，并借鉴相邻神经科学研究，表明这些机制如何受到性别与性别相关因素的影响。第三，我们整合这些证据线索，定义关键未解决的问题，以考察性别与性别分别和共同地如何促进其机制、病程和治疗反应。最后，我们提出一项针对FND的优先级研究和临床议程，以解决这些问题，并确定一组核心变量，这些变量可嵌入目前正在建立的国际登记系统和联盟中。将FND研究与这些标准对齐不仅仅是合规问题，而是改善机制理解、诊断精确性、临床护理和治疗开发的科学必要性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107136": {
       "doi": "10.1016/j.neubiorev.2026.107136",
@@ -14587,6 +14691,19 @@
       "abstract_zh": "精神兴奋剂使用障碍的研究传统上强调药效学（PD）机制，而药代动力学（PK）因素主要被视为急性药物效应和强化效力的决定因素。然而，越来越多的证据表明，PK可能通过塑造药物暴露的时间动态并影响使用模式等行为过程（这些过程可能促成成瘾），发挥更广泛的作用。本综述重新框架了药物PK对精神兴奋剂使用障碍的贡献，提出药物暴露动态的变异性可能是成瘾易感性中一个被低估的因素，尤其关注可卡因。虽然尼古丁与经典精神兴奋剂不同，但它提供了一个关于PK变异性如何影响药物使用和依赖的良好示例。尼古丁代谢的药物遗传学和PK研究表明，尼古丁处置的变异性可以通过影响吸烟行为、尼古丁摄入量和治疗结果来塑造依赖易感性。将这一视角扩展到可卡因，我们考察了个体间的可卡因PK变异性，强调可卡因吸收、代谢和脑暴露的差异可能促成可卡因使用障碍（CUD）的易感性。我们讨论了将可卡因PK动态与吸毒行为联系起来的证据，表明个体暴露特征的差异可能塑造可卡因摄入模式以及对强迫性使用的易感性。从机制角度，我们讨论了在拟议的“强迫区”模型中塑造可卡因自我给药行为的PK/PD相互作用，以及其局限性和悬而未决的问题。通过强调可卡因PK在塑造药物使用模式方面的潜在作用，本综述主张将PK机制更大程度地整合到精神兴奋剂成瘾研究中。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107137": {
+      "doi": "10.1016/j.neubiorev.2026.107137",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Neurophysiological Signatures of Statistical Learning: An EEG Meta-Analysis",
+      "acquired_at": "2026-12-11T00:00:55",
+      "source_title_sha256": "87ee79dbee3b2ad0c3c5692f2ac89105815eafc313bbdf252a43f080a616dc03",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "统计学习的神经生理标志：EEG Meta分析",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107138": {
       "doi": "10.1016/j.neubiorev.2026.107138",
@@ -14646,12 +14763,25 @@
       "title": "REFRAMING DUAL-TASK ASSESSMENT: A SYSTEMATIC REVIEW OF MOTOR–COGNITIVE PARADIGMS INVOLVING UPPER LIMBS",
       "acquired_at": "2026-12-09T23:58:46",
       "source_title_sha256": "a01e160439a63cfac38a307347f15cbaef74c9059e2f822222485119680ab32c",
+      "source_abstract_sha256": "e12fc543944bb737cd206175dd551bdffe4d92726f84f2e817b4cf1356fb7b11",
+      "source_abstract": "abstract",
+      "title_zh": "重构双任务评估：上肢涉及的运动－认知范式系统综述",
+      "abstract_zh": "背景：运动－认知双任务（DT）研究多聚焦于下肢运动，尽管上肢功能在日常需要精细动作和认知投入的活动中至关重要。此外，现有文献主要比较健康与受损人群，限制了我们对运动－认知双任务反应如何随不同水平和类型的功能损害而变化的认识。目标：本系统综述旨在评估涉及上肢运动的同步运动－认知双任务对不同结局的影响。特别关注所采用的运动和认知任务类型，以及量化双任务效应（DTE）的方法。方法：检索五个数据库，纳入将上肢运动任务与同步认知任务相结合的研究。筛选采用支持 ASReview 的人工智能辅助流程（ASReview 是具有人工监督的机器学习工具），并由大型语言模型进行全文分析。使用混合方法评估工具（MMAT）评估研究质量。结果：88 项研究符合纳入标准，揭示了运动和认知任务及 DTE 方面的显著异质性。单侧运动任务占主导地位，近一半的研究仅在一个领域量化双任务表现，而不是整合两者。认知任务最常涉及减法计算，其次是语言、工作记忆和执行功能范式。结论：研究结果强调上肢双任务研究需要更大的概念与方法一致性，特别是在任务选择、运动与认知结局的整合以及 DTE 标准化量化方面。该综述还引入了一个用于大规模数据分析的整合框架，以支持未来将 DTE 作为有风险个体认知和运动衰退潜在早期标志物的研究。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107143": {
+      "doi": "10.1016/j.neubiorev.2026.107143",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.",
+      "acquired_at": "2026-12-11T00:00:55",
+      "source_title_sha256": "5a10527c2fc1fbc0aa7ad984e3e6dd0691221a12bde1a9b16f8209d1a2304168",
       "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "source_abstract": null,
-      "title_zh": "重新定义双任务评估：涉及上肢的运动-认知范式系统综述",
+      "title_zh": "先天免疫与适应性免疫的相互作用：神经炎症在认知障碍中的意义",
       "abstract_zh": null,
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.01.014": {
       "doi": "10.1016/j.neuron.2026.01.014",
@@ -18273,12 +18403,12 @@
       "title": "Molecular architecture of excitatory synapses onto parvalbumin inhibitory interneurons",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "ce4f5bc1f5cc2ed4f8b1c6e87e7cc113ea415ebc74cefe33d74c08c924682407",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "针对谷氨酸能突触的分子架构：帕尔ブ白蛋白抑制性神经元的输入",
-      "abstract_zh": null,
+      "source_abstract_sha256": "9cff15ab4e04719b20ef245589252990db8dfed8f24deff065137c22103779cf",
+      "source_abstract": "abstract",
+      "title_zh": "兴奋性突触的分子架构：针对对白蛋白抑制性神经元的突触",
+      "abstract_zh": "哺乳动物大脑具有显著的细胞异质性，但我们缺乏对突触多样性如何影响脑功能和疾病的机制性理解。在完整大脑中，系统地定义少数神经元亚型上突触的分子组成和组织仍然具有挑战性。本文结合细胞类型特异性邻近标记、定量蛋白质组学、扩展显微镜和电生理学，对对白蛋白抑制性神经元（PV-IN）和锥体细胞上的兴奋性突触进行了比较。我们识别并表征了PV-IN兴奋性突触的多种分子特化，包括独特的突触成分、特定家族成员、不同的蛋白质异构体以及非典型的受体分布。我们揭示了定制化的突触组成如何赋予PV-IN特有的结构特征和功能特性，这些特性对于大脑稳态至关重要。总体而言，本研究提供了神经元亚型突触架构和功能的前所未有的视图，并建立了一种可推广的策略，用于在完整哺乳动物大脑中跨细胞类型和环境机制性解析突触多样性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.006": {
       "doi": "10.1016/j.neuron.2026.11.006",
@@ -18286,12 +18416,12 @@
       "title": "Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "bf3fffdcec7f7531659f6a232a72189a8d269825178d58b44e7e41d7e39a8471",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "产前社会劣势、产后环境支持与早期结构性大脑发育的关联",
-      "abstract_zh": null,
+      "source_abstract_sha256": "3dfc5ceb8e7b5c6c56c04d67fbb95de5d2ed5a9c43ed421bd75f40bd743e30a3",
+      "source_abstract": "abstract",
+      "title_zh": "产前社会劣势、产后环境支持与早期大脑结构发育的关联",
+      "abstract_zh": "婴儿期是皮层快速扩张的时期，但早期环境的影响仍不确定。利用一项大规模纵向神经影像学队列（n = 292），我们检验了产前社会劣势（PSD，一个由收入需求比、地区剥夺指数、母亲教育程度、保险状态和健康饮食指数构成的隐性因子）的暴露是否预测出生后头三年皮层表面积、灰质体积和皮层褶皱的发展轨迹。较高的PSD与以下现象相关：（1）皮层总表面积、体积和褶皱较小；对于表面积和体积，这些差异在较大年龄时更明显；（2）皮层扩张的变异性更大。此外，控制PSD后，产后基础环境支持的暴露与皮层扩张增加相关。鉴于脑体积对认知和精神结局的影响，这强调了为暴露于PSD的家庭提供资源的重要性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.007": {
       "doi": "10.1016/j.neuron.2026.11.007",
@@ -18312,12 +18442,12 @@
       "title": "Inside-out intelligence: Nested brain computation and the next generation of AI",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "ec4157e1dd50031ca1b28b43f77516419c3e91a3621e3e0b264cd2686c6cd569",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "内外智能：嵌套脑计算与下一代人工智能",
-      "abstract_zh": null,
+      "source_abstract_sha256": "33ced9985457688bdbce4ab9612d9f12bb9c349d7c8129712be42cf6128f6430",
+      "source_abstract": "abstract",
+      "title_zh": "从内而外的智能：嵌套大脑计算与下一代人工智能",
+      "abstract_zh": "大脑与人工智能（AI）系统都具备学习、记忆、预测和适应的能力，但其目标、约束和机制各不相同。我们将主要由外部提供的数据和优化目标所塑造的“外向型”AI，与一种“从内而外”的框架进行对比：在该框架中，内在动力学、自发活动以及闭环交互决定了对代理而言什么具有意义。我们识别了一些可拓展自适应系统设计空间的计算原则：嵌套的时序组织、受控的工作记忆、基于事件的表征、选择性重放以及离线巩固。将层级控制与主动的环境互动以及对经验的选择性重构相结合的代理，可能更好地支持持续学习、长时程规划以及不确定性下的稳健适应。这一观点将大脑与机器视为智能的不同但互补的实现：神经科学可以为人工代理提供新的启发，而AI则为在控制实验中发展、比较和严格检验神经计算机制理论提供了形式化工具。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.009": {
       "doi": "10.1016/j.neuron.2026.11.009",
@@ -18351,12 +18481,25 @@
       "title": "The G protein-coupled receptors OSGR-1 and OSGR-2 are osmosensors",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "19bebec69cda56555e8be5ed5e0e9bd69e04ad8f3b6a2c67d208efd08cd347ba",
+      "source_abstract_sha256": "c441a79a9414af772f0f513e4afb25e6feea8b82129b7367355f7401251d8a6a",
+      "source_abstract": "abstract",
+      "title_zh": "G蛋白偶联受体OSGR-1和OSGR-2是渗透压感受体",
+      "abstract_zh": "渗透压感受体能检测外部环境及体液内渗透压的变化，属于一类独立的感觉受体。然而，渗透压感受体的分子身份仍不清楚。在多细胞生物中，迄今报道的所有候选渗透压感受体均对渗透刺激作出间接反应，因此并非真正的渗透压感受体。这引发了一个问题：多细胞生物中是否存在渗透压感受体，留下了感觉生物学的知识空白。在此，我们对秀丽隐杆线虫中的渗透压感受体进行了遗传筛选。我们鉴定出两种G蛋白偶联受体，OSGR-1和OSGR-2（渗透压感知GPCR），分别通过ASH外感神经元和ASJ内感神经元感知外部及内部渗透压，表明OSGRs介导外感受觉和内感受觉。在异源细胞中表达OSGRs可促进渗透压敏感性。重要的是，高渗透压可在重建的无细胞膜体系中刺激重组OSGR蛋白的活性，表明OSGRs能够直接感知渗透压信号。这些结果将OSGR-1/OSGR-2鉴定为渗透压感受体，揭示了多细胞生物中渗透压感受体的存在。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.013": {
+      "doi": "10.1016/j.neuron.2026.11.013",
+      "journal_slug": "neuron",
+      "title": "When immunity meets the brain: The neural control of sickness",
+      "acquired_at": "2026-12-10T23:39:00",
+      "source_title_sha256": "79bcfcbd6b88c4d3d8a333cbb2a0dcfda8e724e74a502e9e9d28dc301aaf74aa",
       "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "source_abstract": null,
-      "title_zh": "G蛋白偶联受体 OSGR-1 和 OSGR-2 是渗透压传感器",
+      "title_zh": "免疫遇上大脑：疾病的神经控制",
       "abstract_zh": null,
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.015": {
       "doi": "10.1016/j.neuron.2026.11.015",
@@ -18364,12 +18507,12 @@
       "title": "Virtual groups, real mechanisms: Artificial agents for social neuroscience",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "5e53fe34ffc688ba8cb7ff72db2de5bc2876d0d968292fdac490ac0dc405076e",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "虚拟群体，真实机制：社会神经科学中的人工智能体",
-      "abstract_zh": null,
+      "source_abstract_sha256": "166158e674088c4dfdcba7af713db7f2331ced680ced3b5879ae83549ac7a545",
+      "source_abstract": "abstract",
+      "title_zh": "虚拟群体，真实机制：社会神经科学的人工智能体",
+      "abstract_zh": "随着记录规模扩大到更多神经元和更多相互作用的动物，因果通路仍然隐藏。受数据约束的人工智能体群体提供了一个虚拟实验室，可用于扰动这些通路、比较双元与高阶解释，并生成可证伪的预测。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.016": {
       "doi": "10.1016/j.neuron.2026.11.016",
@@ -18377,12 +18520,12 @@
       "title": "Andreas S. Tolias",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "084b27ce36be64ef7a20d915b38f194c6df12c877ee546349f96a997f835b7c3",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "Andreas S. Tolias (安德烈亚斯·S·托利亚斯)",
-      "abstract_zh": null,
+      "source_abstract_sha256": "9469b4cb442a37c24945397660baba6ce116295d0b9adbccb899b4b250db4f7b",
+      "source_abstract": "abstract",
+      "title_zh": "Andreas S. Tolias（安德烈亚斯 S. 托利亚斯）",
+      "abstract_zh": "在这篇接受 Neuron 采访中，Andreas S. Tolias 结合 MICrONS 和 Enigma 项目，解释如何利用人工智能构建并在实验中检验的数字孪生来揭示大脑的计算方式。他阐述了自己关于“一种人工性更低的人工智能”的愿景：通过这种理解，使 AI 更高效、更稳健、更安全。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.017": {
       "doi": "10.1016/j.neuron.2026.11.017",
@@ -18390,12 +18533,12 @@
       "title": "Digital brains in the AI era",
       "acquired_at": "2026-12-09T23:37:48",
       "source_title_sha256": "06d6529224c06b58c004a52e3fd4e7d243f095cb73fffff9bce66113de5a8caa",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "505314aca59a948e8e57601a2439dad9a8c443179427c6b7aa7da76d4282bb7c",
+      "source_abstract": "abstract",
       "title_zh": "人工智能时代的数字大脑",
-      "abstract_zh": null,
+      "abstract_zh": "虽然神经科学为人工智能（AI）奠定了基础，但人工智能（包括大型语言模型（LLMs））的最新进展正在改变科学研究方式。本NeuroView探讨了人工智能如何帮助构建“数字大脑”，互操作性的重要性，以及数字大脑如何加速神经科学研究并为下一代人工智能提供启示。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-10T00:01:50.866694+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.tics.2025.09.013": {
       "doi": "10.1016/j.tics.2025.09.013",
@@ -19736,6 +19879,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1016/j.tics.2026.11.005": {
+      "doi": "10.1016/j.tics.2026.11.005",
+      "journal_slug": "trends-in-cognitive-sciences",
+      "title": "What does it mean to understand language?",
+      "acquired_at": "2026-12-10T23:40:51",
+      "source_title_sha256": "897cd20c01b2e057798a55d420fb19409d3de25b07f1abd132ffce9c911a24ea",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "理解语言意味着什么",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1016/j.tics.2026.11.007": {
       "doi": "10.1016/j.tics.2026.11.007",
       "journal_slug": "trends-in-cognitive-sciences",
@@ -20619,6 +20775,19 @@
       "abstract_zh": "大脑氧合通常在全局或区域灌注规模上研究，但氧气通过单个毛细血管到达神经组织，这些毛细血管的血流是异质性的且间歇性中断的。本文提出，毛细血管网络的架构与局部代谢需求共同使某些微区域几乎没有氧气储备。我们认为，短暂的毛细血管停滞可以将这些区域推低于组织缺氧阈值，产生低氧袋：在相同组织区域内反复出现的短暂、空间受限的氧气缺乏。氧成像和网络模型支持该框架的某些要素，但从停滞到局部缺氧的拟议因果序列尚待直接检验。我们还认为，衰老和神经退行性病变侵蚀血管韧性，从而增加此类事件的累积负担，为微尺度毛细血管不稳定性与认知下降之间提供了联系。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1016/j.tins.2026.11.002": {
+      "doi": "10.1016/j.tins.2026.11.002",
+      "journal_slug": "trends-in-neurosciences",
+      "title": "Comparative chemosensation in flies",
+      "acquired_at": "2026-12-10T23:41:44",
+      "source_title_sha256": "aafa427fc20dcc0c516185725a27a4800298337545703102d7a82b9e42df7260",
+      "source_abstract_sha256": "8974d2603509d314c97e7402343d63058a35d6896bf200dfa54afd790e7e93c8",
+      "source_abstract": "abstract",
+      "title_zh": "蝇类化学感受的比较研究",
+      "abstract_zh": "从全球发酵水果到单一群岛中有毒的",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1016/j.tins.2026.11.003": {
       "doi": "10.1016/j.tins.2026.11.003",
@@ -22726,6 +22895,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-04T23:35:54.215679+00:00"
     },
+    "doi:10.1037/rev0000649": {
+      "doi": "10.1037/rev0000649",
+      "journal_slug": "psychological-review",
+      "title": "An integrated model of semantics and control, part 2: Solving the similarity paradox through context inference.",
+      "acquired_at": "2026-12-11T00:01:33",
+      "source_title_sha256": "f14c61645ce3ce00dc0db26237b240933e9413580bcf8ac923cd6d44fe4e5ec7",
+      "source_abstract_sha256": "f3f94fbb0e992ddb8f77666781ab7be265ee7fc07d5db717c7786e56c5300c1a",
+      "source_abstract": "abstract",
+      "title_zh": "语义与控制的整合模型，第二部分：通过情境推理解决相似性悖论。",
+      "abstract_zh": "语义相似性在人类认知模型中扮演着模糊的角色。一方面，它常被视为一种基础性构念，塑造我们对物体及其属性的分类、学习和推理方式。另一方面，大量行为证据表明，相似性过于固定，无法解释归纳推理的灵活性。我们提出了整合语义与控制—情境推理模型，以解决这一张力，认为灵活的推理出现在这样一种系统中：该系统能根据当前情境动态重塑刺激之间表征的语义相似性。整合语义与控制—情境推理模型建立在先前语义与控制模型的基础之上，这些模型学习如何通过观察物体、其属性及其出现情境之间的统计关系，来构建并灵活地获取语义知识。关键的是，该模型引入了一种机制，能够从输入中为熟悉和新奇场景推断出适当的情境表征，无需环境中的任何显式标记。推断出的情境使系统能够根据正在处理的项目，对表征空间中的不同维度进行选择性加权。通过模拟和实验，我们证明，整合语义与控制—情境推理模型对归纳推理和语义相似性任务中的表现提供了连贯的解释，包括长期挑战归纳理论的经典任务，为这些认知过程提供了一个统一的描述，并强调了情境的重要性。最后，我们考虑了这些发现对认知科学更广泛问题及当前人工智能方法的影响。 (PsycInfo Database Record (c) 2026 APA, all rights reserved)。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1037/rev0000650": {
       "doi": "10.1037/rev0000650",
       "journal_slug": "psychological-review",
@@ -22803,6 +22985,19 @@
       "abstract_zh": "正确使用时，跨文化比较是揭示人类基本心理设计如何可靠地与发展经验、社会生态环境和文化背景相联系，从而产生全球范围内观察到的思维、情感和行为模式阵列的宝贵工具。但若使用不当，跨文化比较具有巨大的误导和伤害潜力。在本理论与方法分析中，我们希望指导心理学研究者以能最大化其优势并最小化其风险的方式使用这一重要工具。我们首先强调了跨文化研究做得不好的一些主要陷阱，随后概述了一份心理学家应仔细考虑的步骤清单，以提升其自身跨文化研究的科学严谨性。该清单针对在全球范围内评估心理学假设时的特殊挑战与责任提供解决方案，包括如何应对抽样与方法学偏差（例如，加尔顿问题及实施等效性）、测量与统计问题（例如，度量/标度不变性与功能等效性），以及凯纳悖论和避免生态谬误等突出的理论问题。所有心理学假设在某种意义上都是文化假设；我们希望本文能帮助心理科学工作者更清晰地思考跨文化比较的益处与陷阱。（PsycInfo 数据库记录（c）2026 APA，版权所有。）",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1037/rev0000657": {
+      "doi": "10.1037/rev0000657",
+      "journal_slug": "psychological-review",
+      "title": "Differences in evidence representations give rise to the illusion of collapsing choice boundaries.",
+      "acquired_at": "2026-12-11T00:01:33",
+      "source_title_sha256": "9be8886201a7edc0349181fb1925f94801e96dfeb3c5115149d7ccf703e69e39",
+      "source_abstract_sha256": "91aefb922dfee4fa3bd81fedb404652dd4ff3741972d0c66aec81721bb04a3ae",
+      "source_abstract": "abstract",
+      "title_zh": "证据表征的差异导致崩溃选择边界的错觉",
+      "abstract_zh": "崩溃的选择边界，即人们做决策时应用的标准随时间变得不那么严格，被认为是时间压力下决策的关键机制。然而，先前关于崩溃边界的研究默认决策是由选项间证据的平衡驱动的，如扩散决策模型所假设的。本文表明，用于证明崩溃边界的关键经验模式——即较慢的决策基于选择选项间更小的证据差异——可能源自具有固定阈值的累加器模型。通过数学分析、模拟以及对三组行为数据的重新分析，我们表明，将扩散决策模型拟合到由累加器模型生成的数据时，系统地偏向崩溃边界模型，即使真实边界是静态的——我们将这种现象称为崩溃边界错觉。我们进一步揭示，模型错配不仅扭曲了关于时间依赖性阈值的推断，还混淆了对在心理上不同的参数（如漂移率和决策边界）的组间差异的估计。此外，我们的结果表明，在相对常见的模型和实验设计下，带有和不带有崩溃边界的模型可能难以区分。综上所述，我们的研究结果提示，在对决策边界的推断进行解释时应保持谨慎，并表明研究人员应考虑关于证据表征的替代假设，而非依赖单一框架。(PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1037/rev0000657.supp": {
       "doi": "10.1037/rev0000657.supp",
@@ -22882,6 +23077,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-20T00:01:00.559858+00:00"
     },
+    "doi:10.1037/rev0000662": {
+      "doi": "10.1037/rev0000662",
+      "journal_slug": "psychological-review",
+      "title": "Qualitative constraints on models of eyewitness identification.",
+      "acquired_at": "2026-12-11T00:01:33",
+      "source_title_sha256": "4ba15f5c250bf8f6965d782a5dab0f94c3d7a8e4c17c7cef59b844f91aea7edb",
+      "source_abstract_sha256": "867743ec5818d6798aceebcd9a55e14b418d3290c3901de6dd9404ad1e12619b",
+      "source_abstract": "abstract",
+      "title_zh": "目击证人辨认模型的定性约束",
+      "abstract_zh": "源于信号检测理论的连续强度模型与离散态双高阈值（2HT）模型，对目击证人记忆如何表示及辨认决策如何做出提供了根本不同的解释。然而，这些模型常可调整以对相同经验数据获得同样好的拟合，因此难以通过常规模型比较方法区分。本研究改采用基于约束的方法，即根据其基本假设正确时必须成立的定性预测来评估模型。采用不同规模排队阵中的强制选择和排序数据，进行了两项互补测试。第一项测试目击证人辨认选择是否与有序潜伏强度表示相容。第二项测试观察到的排序结构是否与耗尽信息的2HT架构相容。强制选择表现支持有序潜伏强度表示的可接受性。相比之下，排序数据违反了2HT架构的必要定性约束，且随着诊断性记忆增强，违规情况愈发明显。连续强度解释仍与这些数据相容，但研究结果并未确立任何特定的连续强度模型为唯一正确。未测试的其他阈值表述，或引入超越耗尽信息2HT架构的额外机制的模型，也可能与观察到的数据相容。更广泛地说，结果展示了如何利用源于任务结构的定性约束，在单纯优度拟合比较无法得出结论时，区分竞争性认知架构。（PsycInfo 数据库记录（c）2026 APA，保留所有权利。）",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1037/rev0000662.supp": {
       "doi": "10.1037/rev0000662.supp",
       "journal_slug": "psychological-review",
@@ -22894,6 +23102,19 @@
       "abstract_zh": null,
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1037/rev0000663": {
+      "doi": "10.1037/rev0000663",
+      "journal_slug": "psychological-review",
+      "title": "The theory of COping via Differentiation and Integration for Adapting: Introducing the CODIA model.",
+      "acquired_at": "2026-12-11T00:01:33",
+      "source_title_sha256": "279d16f589384577414460d2d0b5c5b46772f28afa304c0ced4dbb970b7d8384",
+      "source_abstract_sha256": "e205d06f5a0fe74a5cefbeb6c5f3d6652ec8ebf108f12cd67764c5b6b58e0e71",
+      "source_abstract": "abstract",
+      "title_zh": "适应的分化整合应对理论：介绍CODIA模型",
+      "abstract_zh": "本文介绍了一种名为“适应的分化整合应对理论”（CODIA）的新理论。整合性复杂性（认知加工）和迫害与创伤后的适应与发展（心理社会系统）这两个基础模型在数十年里独立发展，但从未被结合为一个阐述应对如何导致适应的理论和模型。我们认为，应对、分化、整合和适应之间存在因果关系，但应对与适应之间的机制尚未被概念化。基于我们提出的全新CODIA理论，我们还提出了一个CODIA框架，以对每个建构进行操作化定义。例如，应对始于评估压力源并采取接近或回避，进而导致分化（对压力源的不同元素或观点的认知），随后是整合（看到元素和/或观点之间的联系），最后是适应。虽然整合性复杂性是我们中介模型的基础，但迫害与创伤后的适应与发展则是纳入五项预期调节效应（存在意义、安全感、纽带/网络、正义、角色/身份）的基础。最后，我们提出了一项拟议的研究议程，探讨关于压力源不同体验、随时间学习适应，以及在任何情况下是否存在“完美”适应等问题。本文提出了一套关于应对和适应的整合性且连贯的理论——CODIA，包含一系列假设关系，可为该领域奠定基础并推动其发展。（PsycInfo数据库记录（c）2026 APA，版权所有。）",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1037/rev0000663.supp": {
       "doi": "10.1037/rev0000663.supp",
@@ -43786,6 +44007,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s41562-026-02633-y": {
+      "doi": "10.1038/s41562-026-02633-y",
+      "journal_slug": "nature-human-behaviour",
+      "title": "Training activists in nonviolent action reduced state violence in Sudan",
+      "acquired_at": "2026-12-10T23:42:10",
+      "source_title_sha256": "87b6f5983dd6df27ba6aab4bb0198020cd3125e5731c054676569f83522d1119",
+      "source_abstract_sha256": "a3d09bcb51761414caa6c85afb0a2929873bb475034cbbbff40b48b07f20421a",
+      "source_abstract": "abstract",
+      "title_zh": "在苏丹培训活动人士开展非暴力行动降低了国家暴力",
+      "abstract_zh": "非暴力行动是应对暴力、推进民主和保护人权的最有力工具之一。国际社会经常投入资源，在封闭和受冲突影响的社会中培训活动人士，以更有效地组织非暴力行动运动。本文通过在苏丹13个州开展的随机对照试验，测量了此类培训方案的影响，该方案培训了2400名活动人士和公民领袖。利用干预前后调查、公民记者的本地事件数据以及深度访谈，我们发现培训显著提升了参与者运用非暴力行动工具的知识、技能和信心，并降低了被处理地区的国家暴力。然而，关于使用暴力态度以及自我效能感和团体效能感的结果参差不齐。我们还未发现培训对政府向抗议者做出让步或非国家暴力产生显著影响。总体而言，这些发现提供了有力证据，表明非暴力行动是可以学习的，一旦学习，即可减少脆弱环境中的某些形式的暴力。在此研究中，Amat等人表明，培训活动人士开展非暴力行动可以减少苏丹的国家暴力，而对个人态度、效能感和非国家暴力的影响则参差不齐。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1038/s41562-026-02637-8": {
       "doi": "10.1038/s41562-026-02637-8",
       "journal_slug": "nature-human-behaviour",
@@ -55577,6 +55811,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s41593-026-02522-7": {
+      "doi": "10.1038/s41593-026-02522-7",
+      "journal_slug": "nature-neuroscience",
+      "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
+      "acquired_at": "2026-12-10T23:42:16",
+      "source_title_sha256": "1bf3452f16f3cfda7fe9b581397282d3b8dd032413738b6b840a58e02507f58a",
+      "source_abstract_sha256": "355f8382d2e9b5ad11a2d73eb0be6a04823b5443279a9c6b2b247435d393c066",
+      "source_abstract": "abstract",
+      "title_zh": "夜间电路重塑使幼年期出现照护行为",
+      "abstract_zh": "摘要 专门的神经电路控制社会行为，但这些电路在发育过程中何时以及如何变得功能化仍不甚了解。本文表明，两性小鼠在出生后第14至15天之间出现对幼崽的代收养照护能力，此过程与先前接触幼崽无关。这与产生幼崽诱导活性的伏隔神经元表达加兰素的中间前脑区（MPOA Gal ）神经元活动出现相吻合，该神经元群对成年期的亲职行为至关重要。化学遗传学沉默MPOA Gal 神经元会消除幼年期的照护行为。电路分析揭示，在这一发育过渡期，MPOA Gal 神经元突触输入出现快速且选择性的重塑，将不成熟的连接转化为成年人样电路配置。小胶质细胞消融阻止了这种突触重组以及P15时照护行为的出现。因此，该研究发现了一种依赖小胶质细胞的发育过程，它重塑下丘脑亲职电路，并对早期生活社会行为的出现至关重要。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1038/s41593-026-02523-6": {
       "doi": "10.1038/s41593-026-02523-6",
       "journal_slug": "nature-neuroscience",
@@ -60029,12 +60276,12 @@
       "title": "E3 ubiquitin ligases: a vital component of proteostasis impaired in hereditary neuropathies",
       "acquired_at": "2026-10-29T21:21:31",
       "source_title_sha256": "713adf892311de1997f824559e9503646c255b397f6265417aac64f6994833b6",
-      "source_abstract_sha256": "fd0de02c2534abc0479460674f3d23ca3fed79e108b404cdc951e8acfc88953e",
+      "source_abstract_sha256": "33225f77f8af3bb4be330cf0f9b833081925a59d46cc7ad6676fea33eae455fa",
       "source_abstract": "abstract",
-      "title_zh": "E3泛素连接酶：遗传性神经病中受损蛋白稳态的关键组成部分",
-      "abstract_zh": "蛋白稳态对于外周轴突的维持至关重要，依赖于蛋白质合成、折叠、泛素化以及在多条蛋白质量控制通路中精准调控蛋白命运的协同作用。E3泛素连接酶通过赋予底物特异性并实现空间-时间精确调控，处于这一网络的核心。越来越多的遗传和功能证据表明，E3连接酶功能的紊乱与遗传性外周神经病相关，为受损蛋白稳态与进行性轴突退化之间提供了机制性联系。本文考察了与三聚体基序蛋白2（TRIM2）、富含亮氨酸重复和无菌α基序蛋白1（LRSAM1）、泛素蛋白连接酶E3C（UBE3C）以及Cullin-Ring 3（CUL3）底物适配器Gigaxonin（GAN）功能障碍相关的遗传性外周神经病。尽管这些蛋白在结构、底物和疾病机制上各不相同，但其功能障碍最终导致蛋白酶体降解、自噬和细胞骨架稳态的破坏。通过将这些遗传上不同的神经病整合到一个共同的机制框架中，我们提出E3泛素连接酶是多条蛋白质量控制通路的选择性调节因子，并强调了长外周轴突对泛素介导蛋白稳态破坏的特殊脆弱性。",
-      "translation_model": "openai/gpt-oss-20b",
-      "translated_at": "2026-10-30T01:34:20.667014+00:00"
+      "title_zh": "E3 泛素连接酶：遗传性神经病变中蛋白稳态的关键组成部分",
+      "abstract_zh": "摘要 蛋白质稳态对于外周轴突的维持至关重要，并依赖于协调的蛋白质合成、折叠和泛素化，以及跨多种蛋白质质量控制通路调控蛋白质命运。E3 泛素连接酶通过赋予底物特异性并实现蛋白质稳态的精确时空调控，在这一网络中处于核心地位。越来越多的遗传和功能证据表明，E3 连接酶功能紊乱与遗传性外周神经病变相关，为受损蛋白稳态与进行性轴突退变之间提供了机制联系。本文研究了与三聚体含重复蛋白 2（TRIM2）、亮氨酸富集重复和 sterile α 域含 1 蛋白（LRSAM1）、泛素连接酶 E3C（UBE3C）以及 Cullin-Ring 3（CUL3）底物适配蛋白巨轴突病蛋白（GAN）功能障碍相关的遗传性外周神经病变。虽然这些蛋白在结构、底物和疾病机制上有所不同，但其功能障碍都会汇聚于蛋白酶体降解、自噬和细胞骨架稳态的紊乱。通过将这些遗传上不同的神经病变置于共同机制框架下，我们提出 E3 泛素连接酶定位为多种蛋白质质量控制通路的选择性调节因子，并突出了长外周轴突对泛素介导的蛋白稳态紊乱的特异性易感性。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1093/brain/awag373": {
       "doi": "10.1093/brain/awag373",
@@ -60673,6 +60920,45 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1093/brain/awag432": {
+      "doi": "10.1093/brain/awag432",
+      "journal_slug": "brain",
+      "title": "<i>In vivo</i>\n                    discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease",
+      "acquired_at": "2026-12-10T23:43:28",
+      "source_title_sha256": "a5621490f912e6a9dc75b0201ea0cd84f2c432ad1ba2d3d070f4367966d46470",
+      "source_abstract_sha256": "1c109d56d04f418fea23cb82ba17557893e3527022e28a0ce53221236fdd089a",
+      "source_abstract": "abstract",
+      "title_zh": "体内小胶质细胞激活与线粒体活性在衰老与阿尔茨海默病中的不一致性变化",
+      "abstract_zh": "摘要 神经炎症促进阿尔茨海默病（AD）的神经退行性变过程，伴随错误折叠蛋白和线粒体功能障碍。然而，神经炎症与线粒体功能障碍之间在体内的关系及其扩展模式仍不清楚。我们使用正电子发射断层扫描（PET）研究了年轻对照、老年对照和早期AD患者活体大脑中这些生物标志物的关系及扩展模式。招募了66名淀粉样蛋白阳性和Tau蛋白阳性的临床痴呆评定量表评分为0.5–1的AD患者，他们接受了[¹¹C]DPA713和/或[¹⁸F]BCPP-EF PET扫描，以及针对不同成像模态的年龄匹配的老年健康组和年轻成年组。根据数据可用性，进行了[¹¹C]DPA713（活化小胶质细胞）、[¹⁸F]BCPP-EF（线粒体复合体I可用性）、[¹⁸F]FDG（葡萄糖代谢）、[¹¹C]PBB3（Tau蛋白）和[¹¹C]PiB（淀粉样蛋白）、MRI（灰质体积）以及神经心理学测试。在66名患者中，30名同时接受了[¹¹C]DPA713和[¹⁸F]BCPP-EF PET扫描以进行主要的头对头比较分析。对日期进行的敏感性分析涉及30名患者中22名，他们在同一天接受了两项扫描。确定了神经心理学测试与PET/MRI之间的相关性。我们评估这些生物标志物是否表现出Braak样扩展模式。在这项横断面研究中，AD患者与对照组的比较显示，AD患者中[¹¹C]DPA713摄取增加且[¹⁸F]BCPP-EF摄取减少（使用随机场理论的多重比较，p<0.001）。在主要分析（n=30）中，[¹¹C]DPA713和[¹⁸F]BCPP-EF摄取在Braak阶段III区域（特别是外侧颞叶皮质）呈负相关（随机场理论p<0.001）；在与日期相关的敏感性分析（n=22）中也观察到类似模式。相关性分析表明，虽然Tau蛋白（[¹¹C]PBB3）、糖酵解（[¹⁸F]FDG）和MRI参数在与Braak阶段相关的区域（如[¹¹C]DPA713变化）发生改变，但在II/III和III/IV阶段未检测到与[¹⁸F]BCPP-EF的相关性。在健康年轻成年人和老年人中，[¹⁸F]BCPP-EF摄取仅显示出有限的Braak阶段间相关性（III/IV和/或V/VI），而[¹¹C]DPA713摄取显示出与Braak阶段相关的相关性（p<0.05）。Braak阶段I区域中的[¹¹C]DPA713和[¹⁸F]BCPP-EF摄取与记忆功能相关（p<0.05）。在正常衰老过程中，小胶质细胞激活沿Braak阶段轴扩展，而线粒体可用性不遵循Braak阶段相关的扩展。在AD中，小胶质细胞激活与线粒体功能障碍相关，并与疾病早期阶段高度相关。与表现出类似于神经炎症变化模式的Tau蛋白沉积及糖酵解和形态学异常相比，线粒体可能在一定时期内维持其功能，可能是在AD早期神经退行性变过程中作为一种代偿反应。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1093/brain/awag436": {
+      "doi": "10.1093/brain/awag436",
+      "journal_slug": "brain",
+      "title": "Separating BIN1 repeat expansion from BIN1 aggregation in multiple system atrophy",
+      "acquired_at": "2026-12-10T23:43:28",
+      "source_title_sha256": "683c1ab4445e00f1333b0e2b1fdafc94948462e0d9aca44e981493fae10838df",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "分离多系统萎缩中BIN1重复扩增与BIN1聚集",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1093/brain/awag437": {
+      "doi": "10.1093/brain/awag437",
+      "journal_slug": "brain",
+      "title": "Reply: Separating BIN1 repeat expansion from BIN1 aggregation in multiple system atrophy",
+      "acquired_at": "2026-12-10T23:43:28",
+      "source_title_sha256": "238ab72c7b8632ac20516979a2a43ccdf12701bf247a0bcd1dc6e84354390ee9",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "答复：分离多系统萎缩中BIN1重复扩张与BIN1聚集",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.adp0865": {
       "doi": "10.1126/science.adp0865",
       "journal_slug": "science",
@@ -60854,6 +61140,19 @@
       "abstract_zh": "迁徙鸟类连接着全球生态系统，并常表现出繁殖地与非繁殖地之间的连通性，即个体在非繁殖（“越冬”）地通常靠近同一繁殖群体的其他个体。尽管大量研究已表征迁徙路线，我们仍不清楚是什么决定非繁殖地。我们从斑啄木鸦（Ficedula hypoleuca）整个繁殖范围追踪个体，并识别出群体特异性的非繁殖区域。通过在荷兰与瑞典之间进行蛋移植实验，我们发现遗传遗传背景和出生环境共同决定非繁殖地。遗传来源荷兰但在瑞典孵化的鸟类，其非繁殖地处于两者之间。虽然迁徙路线和非繁殖地的遗传基础可能限制个体对变化世界的快速适应，但离散扩散个体能够形成新的繁殖—非繁殖地组合。",
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
+    },
+    "doi:10.1126/science.ads2079": {
+      "doi": "10.1126/science.ads2079",
+      "journal_slug": "science",
+      "title": "Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "5d51442db05a5d454f1279f0d2015ec8f9233a6d150e5029bb0988e4ad6da50c",
+      "source_abstract_sha256": "e253b942c7ecb6e30e8664bf6502944577ef3d1c4ae4474b7e11486bd5c40bda",
+      "source_abstract": "abstract",
+      "title_zh": "正常肺组织与肺腺癌中三羧酸循环依赖性的差异",
+      "abstract_zh": "三羧酸（TCA）循环为增殖和生长提供生物合成中间体，但其在发育和癌症中于同一谱系内的需求仍不明确。本研究检验了线粒体苹果酸脱氢酶2（MDH2）在肺发育和癌基因Kras驱动的肺腺癌中的必要性，MDH2在TCA循环中催化苹果酸氧化为草酰乙酸。在肺上皮细胞中敲除MDH2并未对肺发育和成年肺功能产生不良影响，但损害了肿瘤的发病和进展。丙酮酸羧化酶（PC）产生的草酰乙酸可绕过MDH2缺失以支持肿瘤生长。对TCA循环酶进行系统性敲除，并结合PC表达，确定了一个位于2-氧戊二酸脱氢酶与琥珀酸脱氢酶之间的关键片段。这些发现揭示了在同一谱系内，肺腺癌与正常肺上皮对氧化型TCA循环代谢的需求不同。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.ads5397": {
       "doi": "10.1126/science.ads5397",
@@ -62067,15 +62366,15 @@
     "doi:10.1126/science.adz5646": {
       "doi": "10.1126/science.adz5646",
       "journal_slug": "science",
-      "title": "A Martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+      "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
       "acquired_at": "2026-10-29T21:27:51",
-      "source_title_sha256": "b7438be28356429382a13fddb024a9808af329d63437fbe3873763c912cf50c1",
-      "source_abstract_sha256": "8427244044a0e506919f750ec7cad30f6d6d27817b54909a914e2cbfaf77ec61",
+      "source_title_sha256": "e7c9710d75a0e8ee9f83d0ccca8da3d0b47349e8ab1810e272ff358d69c40938",
+      "source_abstract_sha256": "fe61a653d9b27a3d097b74df2ec807b40bd0690f8fcacee8b63656abb08a7f31",
       "source_abstract": "abstract",
-      "title_zh": "一块形成于约41亿年前的火星陨石，采集了火星早期地壳与地幔样本",
-      "abstract_zh": "火星陨石记录了行星的地质历史。然而，大多数陨石样本地质上较年轻，无法代表火星表面主要由古老岩石构成的情况。本文描述了火星陨石Teghaza 001（Teg 001），这是一块缓慢冷却的火成岩，形成时间至少为41亿年前。其成分、矿物学和纹理与其他火星陨石明显不同。我们确定Teg 001是古老地壳的样本，源自具有原始成分的地幔化学上不同的来源。含水改性矿物的存在以及整体和矿物特定的氧同位素测量表明，Teg 001在被撞击投射到太空之前曾与富含18O的流体发生反应。",
-      "translation_model": "openai/gpt-oss-20b",
-      "translated_at": "2026-10-30T01:34:20.667014+00:00"
+      "title_zh": "一块形成于约41亿年前的火星陨石采样了火星早期地壳和地幔",
+      "abstract_zh": "火星陨石记录了这颗行星的地质历史。然而，大部分火星陨石是地质年代较年轻的样本，并不代表火星以古老岩石为主的地表。我们描述了火星陨石Teghaza 001（Teg 001），这是一种冷却缓慢的火成岩，形成于至少41亿年前。其成分、矿物学和纹理与其他火星陨石截然不同。我们确定Teg 001是古老地壳的样本，该地壳源于具有原始成分的地球化学特异性地幔源区。水改造矿物的存在，结合整岩和矿物特异的氧同位素测量，表明Teg 001在撞击将其抛入太空之前，曾与富含氧-18的流体发生反应。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.adz6415": {
       "doi": "10.1126/science.adz6415",
@@ -62193,6 +62492,19 @@
       "abstract_zh": "中性原子量子处理器是可扩展量子计算的有前景平台。实现深层量子电路的障碍之一是管理原子损失。现有方法需要比门控和测量操作至少长一个数量级的时间来替换失去的原子。在本研究中，我们展示了一种利用亚稳态 171Yb 量子比特的快速、连续原子重装载技术。靠近计算区的持续装载储备库使得可使用镊子按需提取原子，频率高达每秒 500 次。包括单原子制备、无损成像和初始化在内的新随机填充量子比特阵列可每秒初始化 30 次。亚稳态中的现有量子比特在重装载过程中不受干扰。本工作为实现快速、完全容错、无限深度量子电路奠定了完整基础。",
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-09-17T22:37:26.988197+00:00"
+    },
+    "doi:10.1126/science.aea1196": {
+      "doi": "10.1126/science.aea1196",
+      "journal_slug": "science",
+      "title": "Ancient evolution of human pathogens",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "dc3f1a566c9c16eabbc94733a6ff52c8aac712a7510797c0845569959e5a047d",
+      "source_abstract_sha256": "ceb23ebc39515dcfdee0dde1090e81adfa19e1d8efaef129f90cf133ddf67ac7",
+      "source_abstract": "abstract",
+      "title_zh": "人类病原体的古代演化",
+      "abstract_zh": "传染病深刻塑造了人类文化、行为和生态。古代病原体基因组学的进展正在揭示过去病原体和疾病暴发的存在，以及共感染和多样的病原体谱系——其中一些已灭绝——具有不同于现代亲缘的地理分布。这里，我们回顾考古遗传学在理解人类传染病景观方面做出的近期贡献。古代DNA正在挖掘具有文化意义的传染病因子的隐藏叙事，未来研究有望提供更深刻的洞察，我们将借助古蛋白质组学和古RNA。随着我们为未来的大流行威胁做准备，考古科学正被证明是揭示传染病生物学和社会维度的强大工具。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aea1200": {
       "doi": "10.1126/science.aea1200",
@@ -63143,6 +63455,19 @@
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
     },
+    "doi:10.1126/science.aed1271": {
+      "doi": "10.1126/science.aed1271",
+      "journal_slug": "science",
+      "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in\n                    <i>BAP1</i>\n                    -deficient cancers",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "eefa02b423cf299c47013bbe27fe4559acebfd0d9a80aab521f09b5a5d4ada95",
+      "source_abstract_sha256": "aacc33a188d6292c88a131a9117ed3e2efbd4031a66c80e23426a5a21600556a",
+      "source_abstract": "abstract",
+      "title_zh": "肿瘤至脑干环路驱动BAP1缺失癌症中的交感神经输出与髓系造血",
+      "abstract_zh": "肿瘤会产生超出原发部位的系统性影响，干扰自主神经和内分泌稳态。然而，此类影响的潜在机制目前尚不清楚。通过整合多突触追踪和全脑或全身组织透明技术，我们描述了一个由BRCA1关联蛋白1（BAP1）突变肿瘤通向蓝斑核（LC）的顺行环路。BAP1突变肿瘤细胞异常产生去甲肾上腺素，促进肿瘤内神经支配，为环路建立提供结构和信号基础。肿瘤通过外周传入通路启动一条多突触神经连接，以激活LC。以LC为中心的交感神经输出驱动肾上腺髓质激活，放大外周去甲肾上腺素水平，导致心血管功能障碍，并通过骨髓造血祖细胞中的ADRB2信号传导将造血偏向髓系造血。破坏这一恶性神经免疫环路可抑制肿瘤生长。这些发现共同揭示了一个由BAP1突变驱动的肿瘤至脑干通讯轴。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aed2525": {
       "doi": "10.1126/science.aed2525",
       "journal_slug": "science",
@@ -63155,6 +63480,19 @@
       "abstract_zh": "靶向蛋白降解是一种有前景的治疗癌症或炎症的方法，但它是否能为由广泛蛋白失调引起的疾病提供类似益处尚不清楚。我们提出了刺激蛋白降解（SPD）策略，利用应激响应型E3泛素连接酶的激动剂同时消除多种致病因素。具体而言，我们发现还原性应激响应E3 CUL2 FEM1B 的激活剂可增强多种生理底物的降解，从而改善线粒体蛋白质导入和电子传递链的组装。通过这种方式，CUL2 FEM1B 激动剂在神经退行性COX缺陷综合征和弗里德里希共济失调模型中维持线粒体功能和神经元存活。通过激活进化来保护细胞完整性的E3连接酶，SPD将化合物诱导蛋白降解的应用扩展到高需求复杂病理学中。",
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-30T01:34:20.667014+00:00"
+    },
+    "doi:10.1126/science.aed2894": {
+      "doi": "10.1126/science.aed2894",
+      "journal_slug": "science",
+      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca\n                    <sup>2+</sup>\n                    -CPK-TOR circuitry to remodel shoot growth",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "d64f64d73d046033d6fae20e192c967979b9396d7ba390f82b2ef54d52252b68",
+      "source_abstract_sha256": "4ba18ab686557bcf55f0f2669ef032f07873e81f92f6ace8f580e94bee555296",
+      "source_abstract": "abstract",
+      "title_zh": "细胞质NLP7硝酸盐传感器激活Ca2+-CPK-TOR通路以重塑茎生长",
+      "abstract_zh": "硝酸盐促进植物茎生长，这对光合作用、生物量、繁殖以及整合的碳-氮生长网络至关重要，但其分子机制尚不明确。利用基于九型丝裂原活化蛋白激酶蛋白7（NLP7）的生物传感器进行实时单细胞成像，揭示了硝酸盐从根到茎的快速转运。由细胞质NLP7触发的Ca2+信号驱动III组钙传感器蛋白激酶（CPK）介导的茎部扩展。CPK10磷酸化雷帕霉素靶蛋白调节相关蛋白1（RAPTOR1），并启动特异于茎部的雷帕霉素靶蛋白（TOR）依赖性转录组和转录组（translatome）重编程，这种重编程不同于硝酸盐的初级核反应。Ca2+-CPK-TOR信号通路增强翻译、核糖体和叶绿体生物生成以及增殖与扩张，同时抑制免疫和细胞死亡程序。我们鉴定了424个转录本5′非翻译区中的N-基序，这些基序通过硝酸盐-TOR信号增强翻译，涉及协调叶绿体蛋白转运与核-质粒体转录的先导转录因子。我们的研究将NLP7-CPK-TOR通路定义为硝酸盐加速茎生长和功能中缺失的环节，而这些对作物生产力和生态系统可持续性至关重要。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aed2974": {
       "doi": "10.1126/science.aed2974",
@@ -63363,6 +63701,19 @@
       "abstract_zh": "长期以来，靶向RAS/MAPK通路一直受到剂量限制性毒性的制约：在正常组织中，维持肿瘤长期控制所需的剂量会引起毒性反应。尽管1.5型RAF抑制剂提高了BRAF(V600X)单体肿瘤的选择性，但针对RAF二聚体驱动癌症（包括RAS突变癌症）的可比策略一直缺乏。本文描述了一种名为ELV-3111的强效1型RAF抑制剂，它能抑制RAF二聚体并利用结合动力学实现肿瘤选择性。ELV-3111在正常组织中“预激”RAF，在药物清除过程中快速解离，产生无药物的RAF二聚体，从而逆向激活MAPK信号传导。而在RAS突变肿瘤中，RAF已被预激，因此不会受到影响。联合MEK抑制剂后，ELV-3111恢复了正常组织的信号传导，同时加深了肿瘤通路的抑制，使多种RAS-和BRAF突变的实验模型中的肿瘤出现回缩。因此，抑制剂解离动力学提供了一种可推广的治疗指数来源。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1126/science.aed6509": {
+      "doi": "10.1126/science.aed6509",
+      "journal_slug": "science",
+      "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "52ca58f40f17546f2cc421a4faeeac92c4b87c08ba721e059f41be65ea9d2a0c",
+      "source_abstract_sha256": "39a00361a6396685ee04a40f0c39aee4c02c40bb0d0ce0cff05068100e40120f",
+      "source_abstract": "abstract",
+      "title_zh": "早期生活条件影响野生哺乳动物终生繁殖结果",
+      "abstract_zh": "应对早期生活逆境是生物体韧性的显著特征。人们假设，弥补性策略能够在起点不佳后保留适应性，因而会被自然选择所青睐，但经验证据稀有。利用超过405只野生雌性红松鼠（Tamiasciurus hudsonicus）终生中1000多次繁殖尝试的数十年数据，我们表明早期逆境会诱导跨生命周期的繁殖适应性重组，尽管总繁殖机会减少。第一年生命期中经历较高外源性死亡风险预测将繁殖前置到首次繁殖尝试，而母体投资不足则预测晚年繁殖投入。这两种相悖策略均保留了终生适应性，表明生命历程中依赖情境的繁殖可塑性可以挽救早期逆境的适应性后果。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aed6782": {
       "doi": "10.1126/science.aed6782",
@@ -63610,6 +63961,19 @@
       "abstract_zh": "天然植物免疫受体的多样性和识别范围有限，阻碍了对快速进化病原体的抗性育种。本文报道了合成植物免疫受体（SPIRs）的可编程设计。通过将针对病原蛋白的全新设计结合模块嫁接到植物免疫受体的集成诱饵域中，SPIRs能够识别来自病毒、细菌、真菌和雌激素病原体的蛋白。将人工智能指导的蛋白设计与植株内定向进化相结合，提升了免疫激活效果，同时降低了自激活。SPIRs表现出高度的靶向特异性，可叠加实现多重病原蛋白识别。针对病毒的SPIRs对植物病毒的感染克隆作出响应，表达SPIRs的转基因植物获得了疾病抗性。本研究为高效工程化植物免疫提供了一个多功能平台。",
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-09-03T22:33:34.689027+00:00"
+    },
+    "doi:10.1126/science.aee1827": {
+      "doi": "10.1126/science.aee1827",
+      "journal_slug": "science",
+      "title": "Uniformly strained stable phase-pure FAPbI\n                    <sub>3</sub>\n                    perovskite photovoltaics",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "5af5e3b395fcdd0d228833cdc42d7d32575cc58c5aae07f466a0f4077231281d",
+      "source_abstract_sha256": "1b4a4336138557f43764f61303408c0d071c4f6c69f8b2973bb3b77bf84141cf",
+      "source_abstract": "abstract",
+      "title_zh": "均匀受力的稳定单相FAPbI3钙钛矿光伏器件",
+      "abstract_zh": "将甲脒阳离子（FA）与其他阳离子（如铯或甲胺阳离子MA）进行经验合金化，作为稳定光活性立方相α-甲脒三碘化铅（α-FAPbI3）在室温下的传统策略，会因不可避免的A位阳离子纳米尺度不均匀性而面临稳定性限制。八氟化萘通过生长过程中的阴离子-π相互作用调控钙钛矿结晶，并分离出来，在埋藏界面处与空穴传输自组装分子形成良好有序的π-π堆叠体系。所得不含A位阳离子及氯化物添加剂的单相α-FAPbI3薄膜在膜体积内具有均匀的晶格参数。未钝化的倒装结单结钙钛矿太阳能电池在0.1平方厘米器件面积下实现了超过23%的光电转换效率（PCE，冠军钝化器件超过25%），并在85°C、环境条件下最大功率点连续运行超过2400小时后保持了平均峰值性能的97%，无需封装。封装的激光划线微型组件（五个子电池，4平方厘米）在75°C下连续运行1500小时后平均PCE相对损失小于4%，而未封装的1平方厘米器件在85°C下开路条件运行1000小时后平均保持初始效率的93%。封装的1平方厘米器件还在德国柏林屋顶测试场室外运行8个月期间表现出稳定的功率输出，平均性能比率为0.98。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aee2448": {
       "doi": "10.1126/science.aee2448",
@@ -63962,6 +64326,19 @@
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
     },
+    "doi:10.1126/science.aee9865": {
+      "doi": "10.1126/science.aee9865",
+      "journal_slug": "science",
+      "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "a2606953e7644b516bb3d000383df298387928dd47f2a45f7ba43475690c0217",
+      "source_abstract_sha256": "d4f394f672da2d1f10cb1ca29ee8ae210348cde04a4f0c25d3beb50636f592cd",
+      "source_abstract": "abstract",
+      "title_zh": "多学科方法揭示亚马逊考古学中的原住民面包",
+      "abstract_zh": "面包制作是世界上最古老的食品技术之一，是文化多样性的里程碑，可追溯到14000年前的近东地区。它在不同的时期和地区独立发展，既与流动的狩猎采集者相关，也与农业或国家制社会相关。本研究通过记录亚马逊雨林中一种面包掩埋和保存技术，填补了全球面包历史中的地区空白，连接了过去与现在的原住民饮食方式。我们对这些食品进行了系统评估，包括放射性碳定年结果、淀粉粒分析、脂质残留、化合物特异性稳定同位素（δ13C）、微形态学、微计算机断层扫描和扫描电子显微镜。结果表明，这是一种普遍存在的技术，食谱和加工方法各不相同，可追溯至至少750年前（公元1200年），并持续存在于殖民时期。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aee9867": {
       "doi": "10.1126/science.aee9867",
       "journal_slug": "science",
@@ -64182,6 +64559,19 @@
       "abstract_zh": "防御相关逆转录酶（DRT）转录非编码 RNA（ncRNA）参与抗病毒防御，但 ncRNA 非依赖型 DRT 的机制尚不清楚。本研究显示，单一 DRT4 通过整合 DNA 聚合酶、外切酶与 RNA 内切酶活性介导 RNA 靶向抗噬菌体防御。其一，通过 DNA 聚合酶与外切酶活性的平衡，DRT4 感知噬菌体感染；当脱氧核苷三磷酸（dNTP）水平升高时，该平衡向聚合酶活性倾斜，促进蛋白质引导的单链 DNA（ssDNA）合成。其二，足够长度的 ssDNA、噬菌体 DNA 结合蛋白以及脱氧鸟苷三磷酸（dGTP）共同激活 DRT4 的异常 RNA 内切酶活性，切除宿主与噬菌体 RNA 的鸟苷3′-单磷酸，从而终止感染。该发现揭示了一种结合核酸合成与降解的独特免疫策略，扩展了 DRT 的功能谱，且可用于新的 DNA 与 RNA 处理技术。",
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T04:06:17.316812+00:00"
+    },
+    "doi:10.1126/science.aef3421": {
+      "doi": "10.1126/science.aef3421",
+      "journal_slug": "science",
+      "title": "CO\n                    <sub>2</sub>\n                    -driven chemical recycling of dynamic polymers",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "418cb8195ce1e8668c226ffc297e5e757536d4c738db7c9b9e9917616e783c42",
+      "source_abstract_sha256": "af9ba6c09a75d773954e1535775ec56eca66a2b16accab4ab9b14f12950e0cec",
+      "source_abstract": "abstract",
+      "title_zh": "CO2驱动的动态聚物化学回收",
+      "abstract_zh": "现代塑料的化学回收通常需要溶剂和催化剂来促进聚合物降解回单体。我们报道了一种动态聚（二硫化物）的化学回收方法，利用二氧化碳（CO2）作为化学燃料来改变动态聚合物平衡。该方法可在无需额外溶剂或催化剂的情况下，实现高效且自发的降解。通过在七元环状二硫化物单体中引入次级胺，我们将动态环开聚合与CO2吸附化学结合在单一聚合物体系中。我们表明，聚（二硫化物）的CO2驱动主链氨基甲酸化会破坏超分子组装网络，从而提高体系的整体自由能并促进降解。这种双动态化学机制建立了由CO2驱动的非平衡体系，具有闭环可回收性。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aef3511": {
       "doi": "10.1126/science.aef3511",
@@ -64534,6 +64924,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-30T01:34:20.667014+00:00"
     },
+    "doi:10.1126/science.aeg1460": {
+      "doi": "10.1126/science.aeg1460",
+      "journal_slug": "science",
+      "title": "Meta–decision-making in hierarchical planning",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "a51862472a1f4454dd81e59a7568d6cd329dd8e5b7fe01e666b58c5c8e5b3ef6",
+      "source_abstract_sha256": "346aff5e59a4a8a7be5e20ec0ee3e16055e0d251d44f601ffbdbfd6856fc66ad",
+      "source_abstract": "abstract",
+      "title_zh": "元决策在层级规划中的应用",
+      "abstract_zh": "层级规划是一种用于处理复杂问题的分治方法。然而，其代价可能是产生效率较低的解决方案。是否接受这种代价是一种元层次的选择：关于如何做决定的决策。我们通过一系列结构化导航任务来测试人类如何解决这一问题，结果表明，当环境更大、时间视野更长、资源受限或目标不确定时，人们会倾向于采用层级规划。这种转变不仅影响初始决策，还影响规划努力随时间的分布。一个元层次决策的计算模型准确捕捉了这些模式，揭示了人类根据任务需求理性调整规划策略的原则。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aeg1730": {
       "doi": "10.1126/science.aeg1730",
       "journal_slug": "science",
@@ -64755,6 +65158,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-04T23:35:54.215679+00:00"
     },
+    "doi:10.1126/science.aeg6262": {
+      "doi": "10.1126/science.aeg6262",
+      "journal_slug": "science",
+      "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "86e4aec503c7f19d86b46cf2a621146cfbf2064191f156a7d86315d6aa7999fe",
+      "source_abstract_sha256": "06672b3295427b71b64089ad79ff02a8b80b6caeae92e656a822a78517ea0fcc",
+      "source_abstract": "abstract",
+      "title_zh": "机械辅助对称重构实现非凡压电性",
+      "abstract_zh": "通过由热力学和相场模型指导的机械辅助极化，实现了松弛铁电体中活性晶体对称性与相位控制。这种方法在经典松弛铁电体 Pb(Mg1/3Nb2/3)O3–PbTiO3 中获得了非凡的压电系数（分别在 24°C 和 54°C 时约为 5000 和 11,700 皮米/伏），并同时实现了约 65% 的光学透射率。机械抑制不需要的相位稳定了具有高度有序畴的重构对称性，并通过多种表征技术得到验证。该策略在多种不同的铁电体系中得到验证。为展示其实用价值，我们制造了一种透明、双模式的可穿戴传感器，集成基于压电效应的连续血压监测与光容积脉搏血氧饱和度检测，实现高保真生理信号追踪。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aeg6638": {
       "doi": "10.1126/science.aeg6638",
       "journal_slug": "science",
@@ -64891,12 +65307,12 @@
       "title": "Petroseismic evidence for eruptible magma underneath Toba",
       "acquired_at": "2026-12-08T23:48:34",
       "source_title_sha256": "0f3bef19fd70472174a748868cace34804da82d26492ee441434df1f6c6733ec",
-      "source_abstract_sha256": "a71d83905e5c5556f01261fedb2017aefc7c35ff5c0fba08297e1c530a5d50b1",
+      "source_abstract_sha256": "5dd88ede56362d27ae8d6ba40aef122c5058c6a23d9dbc1f5ecf87dcde853a23",
       "source_abstract": "abstract",
-      "title_zh": "托巴火山下方可喷发岩浆的地震证据",
-      "abstract_zh": "托巴破火山口下方的岩浆输送系统有可能引发全球性破坏性的火山喷发。通常，此类输送系统的地球物理图像在岩石学约束下进行定性解释。在此工作中，我们结合了岩石学和地震数据，采用一种新的概率反演方法，获取各向异性表面波速度变化、熔体分数和化学成分。结果揭示了一处位于地下13至16千米、横跨北部破火山口边缘的岩脉系统，其中储存了约180立方千米的岩浆，该岩脉系统由老托巴凝灰岩（Oldest Toba Tuff）喷发的侵入岩遗迹与位于Martimbang下方约50立方千米的储层隔开。目前，北托巴岩脉处于可喷发状态，未来可能在大型喷发期间被活化。",
+      "title_zh": "托巴火山下可喷发岩浆的矿震证据",
+      "abstract_zh": "托巴破火山口下方的岩浆输送系统有能力产生具有全球性破坏影响的火山喷发。通常，此类输送系统的地球物理图像在岩石学约束下进行定性解释。本工作结合岩石学数据与地震数据，采用一种新的概率反演方法，获取各向异性表面波速度变化、熔体分数和化学成分。结果揭示了一个深度为13至16千米的岩脉系统，该系统延伸至北部破火山口边缘下方，储存约180立方千米岩浆，并由与最古老托巴凝灰岩喷发的侵入岩残骸分隔的约50立方千米的Martimbang下方岩浆库。北托巴岩脉目前处于可喷发状态，并在未来可能的大型喷发期间被激活。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aeh0145": {
       "doi": "10.1126/science.aeh0145",
@@ -65288,6 +65704,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-08-29T17:38:52.2266672Z"
     },
+    "doi:10.1126/science.aeh5125": {
+      "doi": "10.1126/science.aeh5125",
+      "journal_slug": "science",
+      "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "39b29fc475299d25206ebdcc983ea0fbaa2900eb359d12a574f7dc4c41045733",
+      "source_abstract_sha256": "ac489c8c8b74e2b1fc832e3836b941a7d8804493fd649398d426599b3c570c16",
+      "source_abstract": "abstract",
+      "title_zh": "背外侧前额叶皮层中的组合推理神经相关物",
+      "abstract_zh": "复杂的经济决策常常需要组合推理——即在紧张限制条件下构建并评估潜在解决方案，以识别最佳结果的行为。然而，组合推理的认知与神经底物尚不清楚。利用组合优化范式，我们表明恒河猴采用算法推理策略，估计迄今所检视选项所能达到的上界（即最佳可实现结果）。来自背外侧前额叶皮层（一个与高级认知和复杂行为密切相关的结构）的单神经元记录反映了上界的算法计算，即便在首次遇到问题时也是如此。这些发现确认了组合推理的神经相关物，并揭示了大脑如何支持对复杂问题（如经济决策）进行实时分析。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aeh5214": {
       "doi": "10.1126/science.aeh5214",
       "journal_slug": "science",
@@ -65613,6 +66042,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1126/science.aei0873": {
+      "doi": "10.1126/science.aei0873",
+      "journal_slug": "science",
+      "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "0dfff7ab9d15aa8ddd1e4c731872055931e334976070ed32eefc2a9130856263",
+      "source_abstract_sha256": "1179f53bf33058117b401240fb9d48e5d9180f58f6985d437b2a2fed14075593",
+      "source_abstract": "abstract",
+      "title_zh": "电子分化模块耦合驱动芳香环还原",
+      "abstract_zh": "微生物降解广泛存在的芳香化合物对于全球碳循环和生物修复至关重要，但芳香环的内在稳定性很大程度上限制了其降解。Ⅱ类苯甲酰-辅酶A还原酶（BCRII）将芳香环还原为环状二烯，但 BCRII 如何产生所需的还原能力仍不清楚。本文通过高分辨率冷冻电镜、原位冷冻电子断层扫描和酶学分析揭示，来自 Geobacter metallireducens 的百万道尔顿 BCRII 复合体连接了两个不同的黄素电子分化（FBEB）模块，以驱动芳香环还原。还原铁氧还蛋白和还原的烟酰腺嘌呤二核苷酸通过连续的竄聚和分化，将电子传递至催化性钨辅因子，原生细胞的冷冻电子断层扫描则鉴定出电子转递黄素蛋白是将高能电子导入呼吸链的第二个受体。这些结果表明，模块化 FBEB 单元可被分级组装，以扩展代谢氧化还原能力。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aei0940": {
       "doi": "10.1126/science.aei0940",
       "journal_slug": "science",
@@ -65807,6 +66249,32 @@
       "abstract_zh": "细胞间通过膜囊泡的合作增强了抗生素持久性",
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
+    },
+    "doi:10.1126/science.aei5158": {
+      "doi": "10.1126/science.aei5158",
+      "journal_slug": "science",
+      "title": "Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "2d9353e8eb45084fd00b040e7eaf10f94112871655d2ef687893d7582e0ea66b",
+      "source_abstract_sha256": "3ef1e497c84df000d309f0caefb024f14987d40b1c4d2f95c50121c4d5c2a89f",
+      "source_abstract": "abstract",
+      "title_zh": "Midas慈鲷鱼跨物种颜色多态性的演化与维持",
+      "abstract_zh": "颜色 assortative mating（同色择偶）理论上可促进物种形成，即使在同域分布中也是如此。然而，某些颜色变异体长期存在但不发生物种形成。我们结合基因组学、生态学和择偶实验，研究了Midas慈鲷中灰褐色/金色跨物种颜色多态性的起源、遗传基础、演化轨迹及维持机制，该鱼类基于颜色进行assortative mating。泛基因组揭示了金色鱼（而非黑色素鱼）中源于转座子的结构变异，表现为单拷贝或重复/倒位等位基因。这些等位基因在灰褐色向金色的发育转变过程中以剂量依赖方式起作用，可能导致成鱼中表型与基因型不匹配。一些成熟的遗传金色鱼保留了幼鱼黑色素体色，并按照表型而非其金色基因型进行择偶。这种表型—基因型时间不匹配解释了不同遗传颜色变异体之间的基因流动，从而阻止了物种形成。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aei5238": {
+      "doi": "10.1126/science.aei5238",
+      "journal_slug": "science",
+      "title": "Structural basis of CO\n                    <sub>2</sub>\n                    /HCO\n                    <sub>3</sub>\n                    <sup>−</sup>\n                    perception by plant protein kinase heterodimer",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "cf7a805f7250b18a8517fd91590fd4ece568ef9b39ca703af9d789e4c544f877",
+      "source_abstract_sha256": "28e468a3d6757bd40d2f13cffe098290d0bdf611ba592fe87ea0d06b990d86b5",
+      "source_abstract": "abstract",
+      "title_zh": "植物蛋白激酶异二聚体感知 CO<sub>2</sub>/HCO<sub>3</sub><sup>−</sup> 的结构基础",
+      "abstract_zh": "气孔运动调节植物光合作用与水分流失之间的平衡。CO<sub>2</sub> 升高诱导拟南芥 MAP 激酶与 Raf 样激酶 HT1 结合，提示其在气孔 CO<sub>2</sub> 感知中的作用。这里我们报道了在升高的 CO<sub>2</sub>/HCO<sub>3</sub><sup>−</sup> 条件下 MPK4-HT1 复合体的 cryo-EM 结构。独特的面对面激酶二聚体结构，其中 HT1 催化域向外伸出，暗示 CO<sub>2</sub> 依赖性构象抑制 HT1 激酶活性。HT1 的一个酪氨酸和 MPK4 激活环残基围绕着与重碳酸盐一致的界面密度。计算分析支持优先结合重碳酸盐并稳定静电网络。在假定重碳酸盐结合界面的突变损害了 CO<sub>2</sub> 诱导的激酶二聚化和气孔关闭。这些发现确定了 HT1 和 MPK4 感知 CO<sub>2</sub>/HCO<sub>3</sub><sup>−</sup> 的结构基础，并揭示 CO<sub>2</sub> 升高调节蛋白激酶活性的机制。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aei5255": {
       "doi": "10.1126/science.aei5255",
@@ -66068,6 +66536,19 @@
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
     },
+    "doi:10.1126/science.aei8587": {
+      "doi": "10.1126/science.aei8587",
+      "journal_slug": "science",
+      "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "da1b2dfdedd315d3dfe7ae4c0aaaad2e8e3f1242229aaedbb52fbf0d0bd3f12f",
+      "source_abstract_sha256": "0ae70b556bf45f795a118a27317123f28d6efec0135a5999533f1adff094b06d",
+      "source_abstract": "abstract",
+      "title_zh": "雄激素剥夺诱导前列腺上皮细胞铁死亡",
+      "abstract_zh": "性激素维持组织完整性的机制，以及其紊乱如何促进癌症的发展，一直是核心的生物学关注点。在男性中，雄激素对前列腺的发育、稳态以及癌症至关重要。本研究表明，雄激素剥夺通过铁死亡诱导正常前列腺和前列腺肿瘤中的腺体上皮细胞死亡。利用基因工程小鼠和人体类器官培养，我们证明雄激素受体（AR）信号通过转录因子NK3同源框1（NKX3.1）下游的内在腺体上皮途径，以及由分泌因子多向性滋养介导的外源性基质信号来维持前列腺稳态。这些依赖AR的途径协同调节单不饱和脂肪酸磷脂生物合成和谷胱甘肽过氧化物酶4（GPX4）的表达，以抑制铁死亡。我们的发现揭示了由性激素调控的上皮和基质程序，以控制组织稳态，并表明对铁死亡进行药物和/或饮食调节可能是前列腺癌的一种治疗策略。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aei8923": {
       "doi": "10.1126/science.aei8923",
       "journal_slug": "science",
@@ -66093,6 +66574,19 @@
       "abstract_zh": "核糖核苷酸还原酶（RNR）是负责DNA复制和修复所需脱氧核苷酸自新合成的唯一酶。在大肠杆菌Ia类RNR中，自由基需沿一条横跨β和α亚基的氨基酸路径跨越32埃才能完成每个转循。通过引入非天然氨基酸改变路径酪氨酸残基的还原电位，我们（i）扰动自由基转移速率并表明其与脱氧核苷酸产生速率相匹配，以及（ii）直接观察到一种作为动力学合格路径中间体的色氨酸阳离子自由基（W48+•）。这些结果共同确立，α2β2中经由W48的自由基转移是限速过程，控制着大肠杆菌RNR的酶活性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1126/science.aei9115": {
+      "doi": "10.1126/science.aei9115",
+      "journal_slug": "science",
+      "title": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "08a3516a969b846d1ba1beaead359427c62bb5aa74ea26e99b9b6fe68f1643af",
+      "source_abstract_sha256": "51e286b7844c04343bc9afcf81a5df07858df8401e21f20ab638c7ad6348a163",
+      "source_abstract": "abstract",
+      "title_zh": "甜海糖6-磷酸感应蛋白将蔗糖可得性与植物生长耦合",
+      "abstract_zh": "在植物中，甜海糖6-磷酸（T6P）信号传递蔗糖可得性，通过抑制蔗糖非发酵酶1相关蛋白激酶1（SnRK1）来促进生长，其机制尚不清楚。在此，我们鉴定出催化失活的II类T6P合成酶（TPS-II）为介导SnRK1抑制的T6P传感器。拟南芥中TPS5/6/7缺失严重损害了生长，尤其是根部，并显示出提示T6P不敏感和蔗糖利用缺陷的代谢特征。SnRK1敲低在很大程度上挽救了生长缺陷，提示SnRK1调控失常导致了突变体表型。T6P与TPS-II蛋白结合，促进其与SnRK1的相互作用并抑制激酶活性。交联质谱和结构建模揭示了这一抑制背后的构象变化。综上，我们的结果确立TPS-II蛋白作为T6P传感器，将蔗糖可得性与SnRK1抑制耦合，从而促进合成代谢和生长。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aei9741": {
       "doi": "10.1126/science.aei9741",
@@ -66172,6 +66666,19 @@
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-09T09:06:13.305222+00:00"
     },
+    "doi:10.1126/science.aej0110": {
+      "doi": "10.1126/science.aej0110",
+      "journal_slug": "science",
+      "title": "Animating Earth\n                    <b>The Co-Creation</b>\n                    <i>Olivia Judson</i>\n                    Penguin Press, 2026. 560 pp.",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "c7aa78c86b8073bb56b2f6ee96fb0ebd05cf4250ac0bc8400565b9060dd4cd26",
+      "source_abstract_sha256": "0cc704bfd7d032c20819428ac5d385e402dbdb329e51cdf92525bc5ead7f5b3a",
+      "source_abstract": "abstract",
+      "title_zh": "地球动画\n<b>共创</b>\n<i>奥利维亚·贾德森</i>\n企鹅出版社，2026年。560页。",
+      "abstract_zh": "一位进化生物学家认为，岩石起步、一股清新空气和火焰收官共同促成了繁荣的地球。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aej0154": {
       "doi": "10.1126/science.aej0154",
       "journal_slug": "science",
@@ -66237,6 +66744,19 @@
       "translation_model": "gpt-5.3-codex-spark",
       "translated_at": "2026-08-02T02:20:31.700900+00:00"
     },
+    "doi:10.1126/science.aej0828": {
+      "doi": "10.1126/science.aej0828",
+      "journal_slug": "science",
+      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "524886d4819a318dd51a101e4a79aa827f205c4d55521818f705a002317fd121",
+      "source_abstract_sha256": "e6b20282d7f246d93d1adc4e3050e844247165e0eb2b431c30ed486523c118cf",
+      "source_abstract": "abstract",
+      "title_zh": "解析mTORC1介导疾病中癫痫与认知功能障碍的分子起源",
+      "abstract_zh": "mTOR病是由机械雷帕霉素靶蛋白复合物1（mTORC1）过度激活引起的神经系统疾病，会导致难治性癫痫和认知功能障碍。DEPDC5基因的功能缺失型变异通过破坏GATOR1复合物激活mTORC1，是癫痫的常见遗传原因。使用Depdc5缺陷小鼠和人类神经元，我们发现癫痫发作和认知缺陷源于mTORC1下游的不同机制。mTORC1抑制剂雷帕霉素延迟了癫痫发作，但未能改善认知；而综合应激反应（ISR）抑制选择性地改善了记忆缺陷，却未抑制癫痫。相反，遗传性敲除mTORC1支架蛋白Raptor重置了mTORC1和ISR信号，完全挽救了癫痫发作、认知缺陷和寿命。在此启发下，我们开发了一种靶向Raptor的反义寡核苷酸，它能逆转癫痫、恢复认知并延长Depdc5缺陷小鼠的寿命，从而确立了下一代疾病修饰性治疗策略。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aej1046": {
       "doi": "10.1126/science.aej1046",
       "journal_slug": "science",
@@ -66301,6 +66821,19 @@
       "abstract_zh": "2020年美国人口普查采用差分隐私以保护个人保密性，向汇总的人口统计测量值添加了经校准的噪声，随后将其和解入人口表中。我们开发了BlueDown，一种结合线性回归和约束优化技术，并利用测量结构以提高效率的事后处理算法。在2020年人口普查数据上，BlueDown将种族层面的县一级分组误差降低了21%至36%，将所有县一级分组误差降低了9%至58%；在 tract 级别，它将住房类型分组误差降低了38%至61%。这些提升在保密性或计算效率方面没有任何代价，将提高依赖这一决定性数据集的研究的有效性，并改进用于指导每年超过1.5万亿美元联邦支出分配的分析。",
       "translation_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "translated_at": "2026-11-10T03:19:17.154541+00:00"
+    },
+    "doi:10.1126/science.aej1866": {
+      "doi": "10.1126/science.aej1866",
+      "journal_slug": "science",
+      "title": "Research to improve the psychological well-being of dogs",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "b0069a4f3a353ded72256cb1b2f9b3641b5b31e686e05807a8e14bc39600096f",
+      "source_abstract_sha256": "fb66f349e5b81ae4083bab6e500483f7381db06c2d951a5c4a4eea62a0bae694",
+      "source_abstract": "abstract",
+      "title_zh": "改善犬类心理健康的研究",
+      "abstract_zh": "符合伦理且协作的研究可以回应公众对动物研究的担忧。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aej2018": {
       "doi": "10.1126/science.aej2018",
@@ -66691,6 +67224,19 @@
       "abstract_zh": null,
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-09-03T22:33:34.689027+00:00"
+    },
+    "doi:10.1126/science.aej9101": {
+      "doi": "10.1126/science.aej9101",
+      "journal_slug": "science",
+      "title": "Geometric-phase resonators",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "6b1c3f39342674a075cf1c9c95274654b31fd6129ec0ac0cd6c68ae81d12f424",
+      "source_abstract_sha256": "75b86a510f682883e15582f0b6937da3901bc5440387cf7302a6e81dd2b61f43",
+      "source_abstract": "abstract",
+      "title_zh": "几何相谐振器",
+      "abstract_zh": "几何相支配着从光波导和超表面到拓扑材料等系统中波与量子动力学。与常规传播相不同，几何相源于多模态态在绝热演化过程中描述的路径，并能重塑干涉与共振。我们引入了一种几何相谐振器，其共振完全由几何相决定。该谐振器实现于光子拓扑超表面，引导模式经历积累 2π 几何相的演化，从而在无需动力学传播相的情况下产生共振。因此，共振频率与谐振器的形状和长度无关。对不同几何结构谐振器的实验揭示了稳定的几何共振，其频率仅由几何相所决定的频率所固定。这种机制为光谱稳健的光子与波动器件提供了一条途径。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aej9372": {
       "doi": "10.1126/science.aej9372",
@@ -68655,6 +69201,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-30T01:34:20.667014+00:00"
     },
+    "doi:10.1126/science.ael6226": {
+      "doi": "10.1126/science.ael6226",
+      "journal_slug": "science",
+      "title": "Simulation theory goes to space\n                    <b>How to Design a Universe: The Science of Real and Virtual Worlds</b>\n                    <i>Catherine Heymans</i>\n                    Bloomsbury Sigma, 2026. 304 pp.",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "cdb9eb6f56d3fb976ccdee0d490697b58ce8b0c914c3b872178e5a52963987f5",
+      "source_abstract_sha256": "7dcbdfba6c8580589a27edb4b7281251ba80e6fe75a3882ca45ea326f2f4fd77",
+      "source_abstract": "abstract",
+      "title_zh": "模拟理论走向太空\n                《如何设计宇宙：真实与虚拟世界的科学》\n                《凯瑟琳·海曼斯》\n                布鲁姆斯伯里西格玛，2026年。304页。",
+      "abstract_zh": "一位天体物理学家以其宇宙模拟研究为背景，探讨现实的本质。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.ael6230": {
       "doi": "10.1126/science.ael6230",
       "journal_slug": "science",
@@ -70553,6 +71112,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1126/science.aen2301": {
+      "doi": "10.1126/science.aen2301",
+      "journal_slug": "science",
+      "title": "The X-factor for breaking down carbon rings",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "587ca0508a5a4b03e9024b83635554c0f438c24756e64a5a173daa357e9f05dc",
+      "source_abstract_sha256": "9ec69b0c58dc861c466c71ad5ad559fcca7d8caf4d6024060b1615bc993c597f",
+      "source_abstract": "abstract",
+      "title_zh": "打破碳环的X因子",
+      "abstract_zh": "X形能量景观揭示了厌氧生物如何为能量密集型细胞过程提供动力",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aen2353": {
       "doi": "10.1126/science.aen2353",
       "journal_slug": "science",
@@ -70644,6 +71216,19 @@
       "translation_model": "openai/gpt-oss-20b",
       "translated_at": "2026-10-15T23:33:42.844229+00:00"
     },
+    "doi:10.1126/science.aen2719": {
+      "doi": "10.1126/science.aen2719",
+      "journal_slug": "science",
+      "title": "GATOR aid to the rescue",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "b97f0b1c4bc010758f11bd7b08baaeaeffa3a3a360568f59422904d8e48c00ad",
+      "source_abstract_sha256": "a3a6ce95f001bd741da45e6dc6cf75372096c122ea931618dc0751958db1723e",
+      "source_abstract": "abstract",
+      "title_zh": "GATOR 救援",
+      "abstract_zh": "癫痫发作和认知功能障碍源于共享遗传突变的两条下游通路。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1126/science.aen2722": {
       "doi": "10.1126/science.aen2722",
       "journal_slug": "science",
@@ -70669,6 +71254,32 @@
       "abstract_zh": "刚孵化的乌贼利用中枢神经系统以外的来源获取大脑神经元。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1126/science.aen3292": {
+      "doi": "10.1126/science.aen3292",
+      "journal_slug": "science",
+      "title": "Prostate cancer death by ferroptosis",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "e4fcac318084a6319a49158d437e6f26a1d26031ba36521c2af355aae26fd8a8",
+      "source_abstract_sha256": "c70c43effc72ad7fe4c05552a9c6d671f2a641d1578e5bc2c9d509cd49802c7d",
+      "source_abstract": "abstract",
+      "title_zh": "前列腺癌的铁死亡",
+      "abstract_zh": "一种意想不到的机制在雄激素剥夺后杀死前列腺肿瘤细胞。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aen3852": {
+      "doi": "10.1126/science.aen3852",
+      "journal_slug": "science",
+      "title": "How cancer recruits the brain",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "42873700007329a6a75f2b70d200bfc942ce9a5064595253ad5d26c15c89429d",
+      "source_abstract_sha256": "7db5beda36acc0953cf2fcba1d1ae86e6c0e631890cba19d1d4d5a080bf377d3",
+      "source_abstract": "abstract",
+      "title_zh": "癌症如何招募大脑",
+      "abstract_zh": "一种肿瘤突变塑造了大脑—身体—癌症沟通的恶性循环，从而加剧恶性程度。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aen3875": {
       "doi": "10.1126/science.aen3875",
@@ -71111,6 +71722,19 @@
       "abstract_zh": "建筑和采矿公司正在使用疲劳监测设备以提高安全性。但批评者称，这些技术威胁着工人的隐私。",
       "translation_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "translated_at": "2026-11-10T03:19:17.154541+00:00"
+    },
+    "doi:10.1126/science.aen8879": {
+      "doi": "10.1126/science.aen8879",
+      "journal_slug": "science",
+      "title": "The science of social media in court",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "9ec28d8a49ca66e73642035701b770c03429f3b32ef091b39f1bdadd9f0ee9ed",
+      "source_abstract_sha256": "cb77b079e8dc24c3993a38c352d26deff06a90048fa618c48b8b3bf77cd6aabf",
+      "source_abstract": "abstract",
+      "title_zh": "社交媒体在法庭上的科学",
+      "abstract_zh": "10月，新墨西哥州一名法官对Meta处以250亿美元的民事罚金，加入了一系列针对Facebook及其他平台的法律裁决。这些案件将关于社交媒体风险的科学争论从学术期刊带到了法庭。诉讼揭露了内部企业研究，而这些研究原本对学术界来说是不可获取的。这为这些法庭案件提供了向科学提供信息的不寻常机会，而不仅仅是反过来。这些裁决不应终止关于社交媒体的学术辩论，而应激发并指导进一步的研究，以支持平台和政策的改进。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1126/science.aen8880": {
       "doi": "10.1126/science.aen8880",
@@ -71618,6 +72242,149 @@
       "abstract_zh": "除了经费困难，波士顿大学的研究人员在唐纳德·特朗普总统任期内还面临焦虑和自我审查。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1126/science.aeo8538": {
+      "doi": "10.1126/science.aeo8538",
+      "journal_slug": "science",
+      "title": "In Science Journals",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "26da6cad3e6d3d19405e194e81ef67daab693977da1818f486bcb2d7eb43c86d",
+      "source_abstract_sha256": "90c0f4bf9005158587422021f1a60268b99c07de14eec44101bcb75fd73e4cae",
+      "source_abstract": "abstract",
+      "title_zh": "科学期刊精选",
+      "abstract_zh": "Science 系列期刊精选内容。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8540": {
+      "doi": "10.1126/science.aeo8540",
+      "journal_slug": "science",
+      "title": "Without a permission slip",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "ca6169f674eecdb91e17083794fbacd974341989269b521cd917d88274cf1b28",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "无许可条（Without a permission slip）",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8962": {
+      "doi": "10.1126/science.aeo8962",
+      "journal_slug": "science",
+      "title": "Power struggle",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "bc08b1c16a59be358582dbceaf29ce5090c021e4cd0df98a32e553c24e85e77f",
+      "source_abstract_sha256": "7b10912628828fbbd125418b52d57abde1874c71d5146d57f31970a7e77145d7",
+      "source_abstract": "abstract",
+      "title_zh": "权力之争",
+      "abstract_zh": "随着对“线粒体移植”的热情催生出人体试验和商业投资，一些人警告称，相关宣称已超出现有证据。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8976": {
+      "doi": "10.1126/science.aeo8976",
+      "journal_slug": "science",
+      "title": "Researchers unlock new rules of blood-brain barrier",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "4b9c321b38290d73002df58eaea765e3ab3bfa2599be187d892d00c13b819984",
+      "source_abstract_sha256": "6bc7237309c0fe6f9a4a3dd3a5053f13f45d835deafeefde0e6d257cd68f091f",
+      "source_abstract": "abstract",
+      "title_zh": "研究人员揭示血脑屏障的新规律",
+      "abstract_zh": "研究结果提出了利用这一通往大脑的门户进行药物递送的方法。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8977": {
+      "doi": "10.1126/science.aeo8977",
+      "journal_slug": "science",
+      "title": "A workhorse of quantum computing gets a long-overdue makeover",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "a8ad198a82ac76923192847e26af2d802d6978765198fffea070fc1716dd27b1",
+      "source_abstract_sha256": "219ceba32754302622da3f28dcabae6da39ac6a9047ac47dd296dc3b2dacee43",
+      "source_abstract": "abstract",
+      "title_zh": "量子计算中的“主力”迎来迟到的改造",
+      "abstract_zh": "新型约瑟夫森结在超导量子比特测试中表现优于常规版本",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8978": {
+      "doi": "10.1126/science.aeo8978",
+      "journal_slug": "science",
+      "title": "HHS proposal would ease ethical oversight of some human studies",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "81b9ca5133002e2a35cf552e580569d11d126ef5f1c0c7a2821340843dc84847",
+      "source_abstract_sha256": "59eb047936a17106775ff25f44ed728e281acd0ec6b2f531769551986d344453",
+      "source_abstract": "abstract",
+      "title_zh": "HHS提案将放宽部分人体研究的伦理审查",
+      "abstract_zh": "对共同规则（Common Rule）的修订草案有时将允许研究人员自行决定其研究是否需要审查。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8979": {
+      "doi": "10.1126/science.aeo8979",
+      "journal_slug": "science",
+      "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "27a51eac14cf9a8a7975362641aa1a619cbd2e6487b50d9e4748783279419069",
+      "source_abstract_sha256": "327bc6419356311c173d0dcd9303fd25f56f05e9809aacd919be304139be3171",
+      "source_abstract": "abstract",
+      "title_zh": "1977年大流行夺走了70万人的生命，对吗？不，并非如此",
+      "abstract_zh": "科学研究很可能导致了一种旧流感毒株的释放。但广为引用的死亡人数是错误的。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8980": {
+      "doi": "10.1126/science.aeo8980",
+      "journal_slug": "science",
+      "title": "Sulfur may supercharge horses’ athletic prowess",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "7def6b000e5889d385cb14a71d44364fdd7dfc524f738bd90ef45159c3be7e5f",
+      "source_abstract_sha256": "18dd3cea9f192fa63fdf34e91a21dfdd3802fb85cdc592d853de187e3bc4103d",
+      "source_abstract": "abstract",
+      "title_zh": "硫可能大幅提升马匹的运动能力",
+      "abstract_zh": "一种为最早微生物提供动力的代谢途径似乎在马匹中重新出现。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8981": {
+      "doi": "10.1126/science.aeo8981",
+      "journal_slug": "science",
+      "title": "NIH plans mandate to post papers as preprints",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "a7e060baf5efac74e89e6677a57aca51f9165e17d0660bc66f37fe4f14639b0c",
+      "source_abstract_sha256": "f6517ca022a44c8e9500beacfebaa18a5d3797dc9a8aba164abed2e576e00528",
+      "source_abstract": "abstract",
+      "title_zh": "NIH计划强制将论文作为预印本发布",
+      "abstract_zh": "拟议政策将加快研究结果在同行评审之前的传播",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo8982": {
+      "doi": "10.1126/science.aeo8982",
+      "journal_slug": "science",
+      "title": "Human ancestors butchered an elephant 2.6 million years ago",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "9a4c15412dceffca293d493ceb3a243a2841f2d38c41711093a7153430af163f",
+      "source_abstract_sha256": "2c39e6b997b108745ae0b0ae36e7b39313d46b1267f7cd9aa8be44dcd5439f0c",
+      "source_abstract": "abstract",
+      "title_zh": "人类祖先在260万年前分解大象",
+      "abstract_zh": "小脑型古人类已经表现出令人惊讶的精巧工具使用和行为。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1126/science.aeo9273": {
+      "doi": "10.1126/science.aeo9273",
+      "journal_slug": "science",
+      "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+      "acquired_at": "2026-12-10T23:46:46",
+      "source_title_sha256": "2da136ddee8503275aa042a95f21ff657fa0e246f566d0e41ffea80dd29a3d5e",
+      "source_abstract_sha256": "d8d3698820a58a516652457682121a55cb0020cc5c7c151a2821f824461d7b72",
+      "source_abstract": "abstract",
+      "title_zh": "美国超加工食品定义的推出让研究人员困惑",
+      "abstract_zh": "肯尼迪称这有助于更好地开展研究，但营养科学家持不同意见。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1146/annurev-neuro-082225-083950": {
       "doi": "10.1146/annurev-neuro-082225-083950",
@@ -75948,6 +76715,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1186/s40035-026-00599-5": {
+      "doi": "10.1186/s40035-026-00599-5",
+      "journal_slug": "translational-neurodegeneration",
+      "title": "Emerging therapies for synaptic dysfunction in Alzheimer’s disease: clinical trials, biomarkers, agents in nonclinical development",
+      "acquired_at": "2026-12-10T23:42:25",
+      "source_title_sha256": "c842a588fcf1e4ada37cfed9ec0ceb47ebd18f38021ce1cc73ab1abe71e505f5",
+      "source_abstract_sha256": "ba2e0617a6ce1482b917917af91148d26df12ea0fb9a6cde9ef465d49632bf74",
+      "source_abstract": "abstract",
+      "title_zh": "阿尔茨海默病突触功能障碍的新兴疗法：临床试验、生物标志物及非临床开发药物",
+      "abstract_zh": "摘要 阿尔茨海默病（AD）日益被视为一种突触病，早期且进展性的突触功能障碍驱动认知下降。这项结构性叙述性综述考察旨在保护或恢复突触结构和功能的调查性方法，整合动物模型的非临床发现与临床试验数据。根据《共同阿尔茨海默病研究本体论》（CADRO）框架，将药物确定为具有突触可塑性靶点的药物。以突触为重点的药物分为直接突触调节剂和间接调节剂。突触效应的机制源自非临床行为检测、电生理学研究、分子生物标志物测量（来自血液或脑脊液）以及成像研究。SNAP-25、GAP-43 和神经顆粒素等生物标志物可用于监测突触功能并跟踪治疗效果。以突触为靶点的疗法具有针对突触内、突触前和突触后生理学的多种机制。突触可塑性药物的合理药物开发表明，机制理解、生物标志物和临床评估在推进下一代治疗中发挥着关键作用。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
     "doi:10.1186/s40035-026-00602-z": {
       "doi": "10.1186/s40035-026-00602-z",
       "journal_slug": "translational-neurodegeneration",
@@ -75960,6 +76740,19 @@
       "abstract_zh": "摘要 背景 反义寡核苷酸（ASO）介导的基因表达敲低对于治疗一些单基因引起的肌萎缩侧索硬化症（ALS）具有很大前景，包括由编码DNA/RNA结合蛋白Fused in Sarcoma（FUS）的基因突变引起的ALS。最近，有研究表明，围产期敲低（KD）小鼠Fus前mRNA可降低Fus蛋白水平并减轻ALS-FUS突变模型中的运动神经元丢失。目前尚不清楚在症状出现期进行ASO介导的FUS表达敲低是否能减轻运动神经元退化。方法 我们建立了一种斑马鱼敲入（KI）模型，携带同源的FUS R521H突变（斑马鱼：fus R536H），以及FUS敲除（fus −/−）模型。利用这些模型，我们对fus +/+、fus R536H/+、fus R536H/R536H和fus −/−斑马鱼的年龄匹配群体进行了存活率和运动功能（自由游泳和游泳隧道）的调查。收集脑和脊髓组织用于RNA（RT-qPCR和RNA测序）及蛋白提取（免疫印迹）。使用固定的肌肉干和脊髓组织进行组织学分析（肌肉纤维大小、运动神经元大小和数量）。利用内源性标记的Fus（myc-fus +和flag-fus R536H）斑马鱼研究了运动神经元中Fus分布的变化。采用单次微注射针对斑马鱼fus前mRNA内含子6的ASO，注入成年斑马鱼脑脑脊液中，以敲低fus表达。结果 突变fus R536H/R536H斑马鱼存活率降低，并在3岁时出现伴随快肌细胞萎缩和脊髓运动神经元丢失的晚发性运动表型。利用内源性标记的敲入等位基因（即myc-fus +和flag-fus R536H）的斑马鱼，我们观察到运动神经元中Flag标记的核/胞质强度比出现轻微降低，且未出现Fus聚集。对1岁fus R536H/R536H鱼脊髓进行批量全脊髓RNA测序，鉴定出4065个差异表达基因，而年龄匹配的fus −/−脊髓中仅有792个。ASO微注射产生持久的fus敲低（持续270天）。对2岁fus R536H斑马鱼进行ASO治疗后，与未注射对照相比，3岁时的运动功能障碍和运动神经元丢失均有所减少。结论 携带同源FUS R521H变异的成年斑马鱼会出现晚发性退行性运动表型，其特征为运动功能受损、脊髓运动神经元丢失和快肌细胞萎缩。利用ASO在中枢神经系统中敲低fus表达，可减轻成年FUS R521H斑马鱼的退行性运动表型并降低脊髓运动神经元丢失。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1186/s40035-026-00603-y": {
+      "doi": "10.1186/s40035-026-00603-y",
+      "journal_slug": "translational-neurodegeneration",
+      "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer’s disease",
+      "acquired_at": "2026-12-10T23:42:25",
+      "source_title_sha256": "ce91a18a85e18a4d1167d9da23edc4ef8c04a216b0b7a662de0bb3c860c7d301",
+      "source_abstract_sha256": "afdec9bfe425ac5d0ef57394c0edc3c90cfe76a199c37f26b6eb2719b225e924",
+      "source_abstract": "abstract",
+      "title_zh": "阿尔茨海默病中神经元功能障碍的分子与神经病理学特征",
+      "abstract_zh": "摘要 背景 虽然以动物模型为主的前期研究已识别出若干与阿尔茨海默病（AD）神经元兴奋性/抑制性（E/I）失衡相关的分子标志物，但人脑中相应的分子关联尚不清楚。方法 采用包含术前功能神经影像学及同一受试者术后转录组、蛋白质组和神经病理学数据的综合队列，我们利用生物物理建模绘制个体全脑E/I失衡图谱，并描述其分子预测因素。结果 支持高阶认知功能的脑区E/I比率与认知表现和下降显著相关，并由全球神经病理学负担中介。我们还发现E/I比率与神经原纤维缠结严重程度之间存在显著的倒U形关系，在14个脑区（包括双侧海马和上额回）于边缘阶段（Braak III–IV）达到峰值。此外，我们鉴定出89个基因和101个蛋白，它们预测区域E/I比率，其中突触信号传导和免疫反应相关通路被过度表达。这些分子预测因素的广义化在两个独立队列中得到确认，对神经病理学严重程度和AD痴呆达到了良好的分类性能。最后，估计的AD中E/I失衡与全脑小胶质细胞和少突胶质前体细胞的分布相一致，表明空间细胞组织与对神经元功能障碍的易感性相关。结论 总体而言，本研究为AD中回路层面功能障碍的细胞、分子和神经病理学特征提供了关键洞察。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
     "doi:10.1186/s40035-026-00604-x": {
       "doi": "10.1186/s40035-026-00604-x",
