@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:07:34.095447+00:00",
+  "updated_at": "2026-12-12T00:07:47.888811+00:00",
   "articles": {
     "doi:10.1007/s00401-026-03024-3": {
       "doi": "10.1007/s00401-026-03024-3",
@@ -3382,6 +3382,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
+    "doi:10.1007/s10462-026-11785-2": {
+      "doi": "10.1007/s10462-026-11785-2",
+      "journal_slug": "artificial-intelligence-review",
+      "title": "Deep learning for cataract detection and classification from ophthalmic images: a systematic literature review",
+      "acquired_at": "2026-12-11T23:49:14",
+      "source_title_sha256": "9c4ad89584351c7084d35826ec17ef7abebbb79a2b6a8b7fa682a1189b72126e",
+      "source_abstract_sha256": "5df59a0b0ff66c197f84c42045f9a309693a7be075cee0f075972426d5aac1a5",
+      "source_abstract": "abstract",
+      "title_zh": "基于深度学习的眼科图像白内障检测与分类：系统文献综述",
+      "abstract_zh": "摘要 白内障是全球失明的主要原因：2020年估计导致1700万人失明，8300万人中重度或重度视力受损。手术虽有效，但未能跟上日益增长和老龄化的人口步伐，全球仅约一半需要手术的人，世界卫生组织非洲区域不足四分之一的人，接受了结果良好的手术。人工智能（AI）在眼科图像自动白内障检测与分级方面显示出令人鼓舞的准确性，然而大多数综述侧重于糖尿病视网膜病变或青光眼，仅轻描淡写地提及白内障，或早于近期关于视觉变压器、可解释人工智能和轻量模型的研究。我们根据PRISMA 2020指南，审查了2019年1月至2026年3月15日期间五个数据库中发表的53项主要研究。跨六种成像模态，其中眼底摄影最常见（66%），其次是裂隙灯摄影（17%），EfficientNet和ResNet变体在二元检测中的准确率超过95%。视觉变压器和混合卷积-变压器模型很有前景，但当前证据尚未表明它们在白内障方面始终优于调校良好的卷积基线，我们将其归因于白内障数据集较小以及在自然图像上预训练所致。可解释人工智能，主要是Grad-CAM，约出现在32%的深度学习研究中，而前瞻性临床验证很少。我们强调大型多中心数据集的短缺、前瞻性评估的几乎缺失，以及针对智能手机可部署模型的工作有限，并概述了解决这些问题的议程。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
     "doi:10.1016/j.brs.2026.103117": {
       "doi": "10.1016/j.brs.2026.103117",
       "journal_slug": "brain-stimulation",
@@ -4584,12 +4597,12 @@
       "title": "The Effectiveness of Transcranial Magnetic Stimulation for Major Depressive Disorder: Associations with Sex and Age",
       "acquired_at": "2026-12-10T23:50:10",
       "source_title_sha256": "2ea4e020fef6c90679fe12ee04b75305eb91f5bad8790f0fcae6f181d275f64d",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "经颅磁刺激治疗重度抑郁障碍的有效性：与性别和年龄的关联",
-      "abstract_zh": null,
+      "source_abstract_sha256": "8adca050b19c71826844420e492a922df44478239c09aa189961407634942f74",
+      "source_abstract": "abstract",
+      "title_zh": "经颅磁刺激治疗重度抑郁症的有效性：与性别和年龄的关联",
+      "abstract_zh": "背景：生物学性别和年龄与经颅磁刺激（TMS）治疗重度抑郁症（MDD）疗效之间的关系尚不明确。方法：样本包括53,553名患者，在1,198个美国地点接受治疗，每天接受一次TMS治疗，年龄≥22岁，初步诊断为MDD，患者健康问卷（PHQ-9）在首次急性TMS疗程前后不久均有评分，且基线评分≥10。根据疗程次数将患者分为低暴露组（<20次疗程；N=3,979）、中度暴露组（20-35次疗程；N=10,039）和高暴露组（≥36次疗程；N=39,535）。PHQ-9结局包括TMS后评分、相对于基线的变化、百分比变化、以及有意义的改善（评分降低≥6分）、反应（评分降低≥50%）和缓解（TMS后评分≤4）。结果：共有34,900名女性（65.2%）和5,123名晚年期患者（9.6%，定义为年龄≥70岁）。多变量分析表明，性别和暴露状态对每个结局均有显著影响，年龄对所有结构有显著影响，除了有意义改善率外。女性的结局更优，结局随年龄增长呈线性改善，且这一关联在女性中更强。与较年轻患者相比，晚年期组在某些指标上的结局在协变量调整前更优，但调整后不再显著。结论：在成年人群年龄跨度中，TMS在女性中的疗效优于男性。TMS疗效随年龄增长而增加，且这一效应在女性中往往更强。没有证据表明晚年期MDD患者的TMS疗效低于年轻患者。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.brs.2026.103280": {
       "doi": "10.1016/j.brs.2026.103280",
@@ -8913,12 +8926,12 @@
       "title": "The Picasso principle for AI-assisted science",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "555aa3243e9955e107d813a02a724ff41e3ff169cd7050ac8b5e74fa754f6b54",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "AI辅助科学的毕加索原则（The Picasso principle）",
-      "abstract_zh": null,
+      "source_abstract_sha256": "28603493d010d31a4cbe2da4e78442be5a16859b80dcb0a4e9d7e4f847937afe",
+      "source_abstract": "abstract",
+      "title_zh": "AI 协助科学中的毕加索原则",
+      "abstract_zh": "巴勃罗·毕加索花费数十年时间工业化地生产其艺术作品。其成果告诉我们创造性行为中哪些部分可以委托，并为机器协作者时代的科学署名提出了标准。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.10.031": {
       "doi": "10.1016/j.cell.2026.10.031",
@@ -9082,12 +9095,12 @@
       "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "9f5aa6bf8230c53cd60510f76ff9efd54caa8e20593a000c98957b0b3a49af66",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "c0ad8df9bc185025578aefdedef0f09e16216221b1535648fe562b8275e79e12",
+      "source_abstract": "abstract",
       "title_zh": "胶质瘤代谢重塑神经元-肿瘤通讯以促进肿瘤生长",
-      "abstract_zh": null,
+      "abstract_zh": "脑癌会重塑其代谢以提供能量供生长，并受到神经元活动的支持。本期《细胞》中，Abdullah 等人表明，这两个范式通过类似于先天代谢错误的机制相互联系。肿瘤分泌的代谢物可直接刺激附近神经元，进而促进癌症侵袭性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.10.044": {
       "doi": "10.1016/j.cell.2026.10.044",
@@ -9147,12 +9160,12 @@
       "title": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "0e63a16b39a8e23b3c4fb8d776bdd4f316e08caa8e9f8e5178c2f457ea3c842f",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "基因组重编程驱动生命周期逆转和机体恢复年轻化",
-      "abstract_zh": null,
+      "source_abstract_sha256": "62df36d3f045f2b5c633c12d16ec10fea13796bf0012c48cb0e34b66db72d82b",
+      "source_abstract": "abstract",
+      "title_zh": "基因组重编程驱动生命周期逆转和机体重新年轻化",
+      "abstract_zh": "不死水母（Turritopsis dohrnii）可以打破线性的动物生命历程，并通过逆发育（RD）实现重新年轻化。我们建立了T. dohrnii的实验室模型，探讨了RD期间的细胞类型组成、基因组结构、染色质状态、基因活性和信号通路。单核转录组学揭示，在RD过程中，体细胞通过一种我们称之为机体逆形态转化（reverse organismal transmorphosis, ROT）的过程发生横向分化。基因组、表观基因组和转录组分析揭示了该过程涉及的特定转录因子和基因，包括扩展的GTPase/RAS、Wnt11以及T. dohrnii特异性家族。我们发现，染色质重塑驱动基因组重编程，而组蛋白去乙酰化修饰剂诱导ROT。利用化学遗传学，我们发现ROT直接由RAS通路的抑制触发，特别是PI3K/AKT轴，这将其与保守的信号转导机制联系起来。多基因协调重编程是T. dohrnii RD和重新年轻化的基础，这可能为衰老逆转提供启示。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.10.049": {
       "doi": "10.1016/j.cell.2026.10.049",
@@ -9277,12 +9290,12 @@
       "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "3e97e8d426078bc6126bddfa7e843f1107275217a611e27181bc038689a8fbf6",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "无处不在，无时不在：空间转录组学将推翻突变体吗？",
-      "abstract_zh": null,
+      "source_abstract_sha256": "594209fb81da1b9688c745abd1a0cfaf25142f7cf7fadf8e83599290de3562ed",
+      "source_abstract": "abstract",
+      "title_zh": "无处不在，无时不在，无所不包：空间转录组学将推翻突变体研究吗？",
+      "abstract_zh": "在本期《细胞》杂志中，Saarenpää 等人详细报道了挪威云杉生殖发育的时间分辨空间转录组分析。非模式生物分子分析的这一突破可能会改变我们开展遗传学研究的方式。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.11.007": {
       "doi": "10.1016/j.cell.2026.11.007",
@@ -9381,12 +9394,12 @@
       "title": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "acbd30f8862fa7053b6988dcfe4975131a4fb3d9400be7ac4443e81b9c4e2de3",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "当发育逆转时：来自逆转生命周期的水母的启示",
-      "abstract_zh": null,
+      "source_abstract_sha256": "079d81d4b7f73a819c01385f706764311b22f292ca8d83c7756a8590e602c901",
+      "source_abstract": "abstract",
+      "title_zh": "发展逆行：从一种逆转生命周期的水母中汲取的经验",
+      "abstract_zh": "在本期《细胞》中，Grigorenko 等人结合基因组、转录组、表观基因组和单细胞核分析，研究生命周期逆转的细胞和分子机制。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.11.016": {
       "doi": "10.1016/j.cell.2026.11.016",
@@ -9407,12 +9420,12 @@
       "title": "Learning patient similarity from tumor genomics for precision oncology",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "c7b277339c0339d9659c95ef22f750662c889c4e77133e0e56b146faa3cfe395",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "基于肿瘤基因组学学习患者相似性以用于精准肿瘤学",
-      "abstract_zh": null,
+      "source_abstract_sha256": "b0c582a3d89f31422bc1e5aea07cb084957279a5e2e75975a3f6bd65ff2d9cec",
+      "source_abstract": "abstract",
+      "title_zh": "基于肿瘤基因组学学习患者相似性以实现精准肿瘤学",
+      "abstract_zh": "对于缺乏可操作生物标志物或对生物标志物指向性疗法产生耐药性的患者，精准肿瘤学面临挑战。利用乳腺癌和泛癌队列的真实世界临床基因组数据，我们开发了一种深度学习框架，基于嵌入式肿瘤基因组谱来衡量患者相似性，并将患者亚组与共同的治疗结果相关联。该框架恢复了具有临床意义的患者聚类，反映了预期和此前未知的治疗关联，以及可在多种临床情境中指导治疗轨迹的患者特异性邻域，包括缺乏可操作基因组生物标志物和原发不明癌症的患者。这种基于患者相似性的建模框架将复杂的临床基因组数据浓缩为情境特异性信息，可能有助于临床医生判断，并为建立一个主动学习的、以患者为中心的精准肿瘤学平台奠定基础。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.cell.2026.11.018": {
       "doi": "10.1016/j.cell.2026.11.018",
@@ -9472,12 +9485,12 @@
       "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy",
       "acquired_at": "2026-12-10T23:35:19",
       "source_title_sha256": "dd6e7989b77283d979047b62508b8a51d5a931520d3313a44634fbdd752c4beb",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "儿茶酚胺使癌症治疗中的铜死亡敏感性",
-      "abstract_zh": null,
+      "source_abstract_sha256": "21ba6b317edb7c25af48ebb6a2e802d718435492f06b490b3beecd8631db66ef",
+      "source_abstract": "abstract",
+      "title_zh": "儿茶酚胺使癌症治疗易发生铜死亡",
+      "abstract_zh": "铜死亡是一种最近被发现的铜依赖性细胞死亡形式，在肿瘤抑制和癌症治疗中具有重要意义。在此研究中，我们鉴定与儿茶酚胺代谢相关的代谢物，这些代谢物可作为癌细胞和肿瘤中铜死亡的敏感剂。机制上，含儿茶酚基团（catechol moiety）的代谢物，如L-DOPA和多巴胺，可增加细胞内一价铜（Cu+）的水平，可能是通过促进二价铜（Cu2+）还原为Cu+实现。因此，Cu+水平升高促进铜离子载体或放疗触发的铜死亡。相反，抑制儿茶酚胺生物合成的限速酶酪氨酸羟化酶（TH）会导致对铜死亡的耐受。使用FDA批准的含儿茶酚代谢物（L-DOPA或多巴胺）和/或β受体阻滞剂（β-blockers，可通过全身反馈升高内源性儿茶酚胺）治疗，至少部分通过增强铜死亡，使放射性耐受肿瘤对放疗敏感。我们的发现揭示了儿茶酚胺代谢与铜死亡之间的功能关联，并建议通过增强铜死亡来逆转肿瘤放射耐受性的治疗策略。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.106648": {
       "doi": "10.1016/j.neubiorev.2026.106648",
@@ -14679,6 +14692,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-11T00:07:34.095447+00:00"
     },
+    "doi:10.1016/j.neubiorev.2026.107134": {
+      "doi": "10.1016/j.neubiorev.2026.107134",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Awareness in decoded neurofeedback: Meta-analytic evidence from forced-choice judgments and semantic analysis of verbal reports using large language models",
+      "acquired_at": "2026-12-12T00:04:56",
+      "source_title_sha256": "b80a8c88ef8e62f87bc263d7ef2bb74d3c5e2212cb9dad2ac52947dc28817581",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "解码神经反馈中的觉知：来自强制选择判断及利用大型语言模型对言语报告进行语义分析的荟萃分析证据",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107135": {
+      "doi": "10.1016/j.neubiorev.2026.107135",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "From Bibliometric Growth to Translational Integration: A Systematic-Bibliometric Review of Delay Discounting Neuroscience Across Humans and Non-Human Animals",
+      "acquired_at": "2026-12-12T00:04:56",
+      "source_title_sha256": "968756c96e7523e4e73d329f7ee7cf5af0db09e4a87a65069ceaf6cd90f52a5c",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "从文献计量增长到转化整合：人类与非人类动物延迟贴现神经科学的系统性文献计量综述",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
     "doi:10.1016/j.neubiorev.2026.107136": {
       "doi": "10.1016/j.neubiorev.2026.107136",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
@@ -14698,12 +14737,12 @@
       "title": "Neurophysiological Signatures of Statistical Learning: An EEG Meta-Analysis",
       "acquired_at": "2026-12-11T00:00:55",
       "source_title_sha256": "87ee79dbee3b2ad0c3c5692f2ac89105815eafc313bbdf252a43f080a616dc03",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "统计学习的神经生理标志：EEG Meta分析",
-      "abstract_zh": null,
+      "source_abstract_sha256": "dbc0cfd3b3fdbfd1b97382b8c5a5b1aa37f0d82c1feca5c961d5f0bfd013c8f5",
+      "source_abstract": "abstract",
+      "title_zh": "统计学习的神经生理标志：一项EEG荟萃分析",
+      "abstract_zh": "统计学习使人们能够自动从环境输入中提取规律性。事件相关电位（ERP）成分和跨频段的神经振荡活动已被认为与此过程相关。然而，这些效应的大小以及跨研究的变异来源尚不清楚。本荟萃分析估计了ERP和谱学结局的效应大小，并检验了它们是否随参与者（年龄）和任务特征（模态、实验范式、刺激类型）以及对于ERP结局而言所检查的成分而变化。数据库检索识别出77篇文章，报告了83项研究，共有2,772名参与者，年龄范围从新生儿到成人。稳健方差估计模型显示出显著的总体正向效应（g = 1.05），ERP（g = 1.08）和谱学结局（g = 0.92）均有显著效应。ERP效应大小在模态、实验范式和成分方面存在显著差异，但年龄和刺激类型均不是显著调节变量。谱学结局未出现显著调节变量，尽管证据较少。这些发现表明，ERP和谱学措施均捕捉了对学习到的规律性的神经反应。对于ERP措施，更大的效应大小并不一定意味着更强的统计学习，因为其大小也随规律性呈现方式及所测成分而变化。鉴于证据基础较小，谱学效应是否同样依赖于情境尚未解决。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107138": {
       "doi": "10.1016/j.neubiorev.2026.107138",
@@ -14776,12 +14815,25 @@
       "title": "Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.",
       "acquired_at": "2026-12-11T00:00:55",
       "source_title_sha256": "5a10527c2fc1fbc0aa7ad984e3e6dd0691221a12bde1a9b16f8209d1a2304168",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "先天免疫与适应性免疫的相互作用：神经炎症在认知障碍中的意义",
-      "abstract_zh": null,
+      "source_abstract_sha256": "2698332866ba48620dab900a686b78b74c1edfc5fd3ef3c69a8a727b76df7962",
+      "source_abstract": "abstract",
+      "title_zh": "先天性与适应性免疫相互作用：神经炎症在认知障碍中的意义",
+      "abstract_zh": "认知障碍（CI）在现代社会中构成日益加重的负担，目前几乎没有有效的治疗手段。CI的潜在机制尚不清楚，尽管神经炎症已成为中枢神经系统（CNS）多种疾病中的关键驱动因素。历史上，中枢神经系统被视为免疫特权器官，完全与免疫系统隔离，因为外周免疫细胞在脑中的存在一直与病理事件相关。数十年来的研究深化了我们对脑部免疫特权状态的认识，表明这两个系统处于持续且双向的沟通中，支持超越免疫监视与保护的神经免疫功能。具体而言，中枢神经系统特异性T细胞与小胶质细胞之间的串扰似乎对学习和记忆等认知功能有积极贡献。然而，在各种炎症条件下，这种串扰可能被破坏，从而对认知功能产生深远影响。在本综述中，我们探讨了这种串扰在持续性神经炎症以及其他脑改变（如脱髓鞘和改变的突触活动）中的证据，这些改变与CI密切相关。我们强调了中枢神经系统中先天性免疫系统（特别是小胶质细胞）与适应性免疫系统（特别是T细胞）的作用，以及它们异常串扰如何可能成为包括衰老、阿尔茨海默病、多发性硬化症和病毒感染在内的不同炎症条件下CI中观察到的改变的潜在驱动因素。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107144": {
+      "doi": "10.1016/j.neubiorev.2026.107144",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Parsing the role of melanin concentrating hormone in learning and reward processing",
+      "acquired_at": "2026-12-12T00:04:56",
+      "source_title_sha256": "9c181d8eae91c8b4e7548658f1d5448ed725d284f20ffb1cd8b9e1420b513438",
+      "source_abstract_sha256": "ba9d71341ebb2c7eb1603144d73cc33b18b103e98691dc2978fe97a3d4446a82",
+      "source_abstract": "abstract",
+      "title_zh": "解析黑色素浓缩激素在学习和奖赏加工中的作用",
+      "abstract_zh": "奖赏加工是动机行为、学习和自适应决策的核心。由侧下丘脑和未明区的神经元组成的黑色素浓缩激素（MCH）系统，越来越被视为连接奖赏、摄食、睡眠和记忆等行为及生理过程的调节枢纽。本文综述了关于MCH神经元、MCH肽和MCH受体信号在奖赏加工以及学习和记忆中的证据，并强调了MCH系统中与这些基本功能相互作用的其他作用。讨论的发现支持这样一种模型：MCH系统不作为单一的广播信号发挥作用，而是由功能异质的亚群体组成，这些亚群体将奖赏加工与生理状态协调起来。然而，解释受肽与神经元操纵差异、缺乏投射特异性、女性受试者代表性不足、物种差异以及跨行为领域整合有限等因素的限制。阐明MCH功能将需要在时间上精确、具有投射特异性并包含性别差异的方法，以区分MCH肽信号传递与共释放的神经递质。这项工作有助于阐明MCH神经元的功能，以及MCH功能障碍在药物滥用、肥胖、认知、睡眠紊乱和神经退行性疾病中的相关性。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.neuron.2026.01.014": {
       "doi": "10.1016/j.neuron.2026.01.014",
@@ -18494,12 +18546,12 @@
       "title": "When immunity meets the brain: The neural control of sickness",
       "acquired_at": "2026-12-10T23:39:00",
       "source_title_sha256": "79bcfcbd6b88c4d3d8a333cbb2a0dcfda8e724e74a502e9e9d28dc301aaf74aa",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "免疫遇上大脑：疾病的神经控制",
-      "abstract_zh": null,
+      "source_abstract_sha256": "73235c7f753d05fa73ec5f768b0991ef1318c722c222977c80d99247d7e38cd2",
+      "source_abstract": "abstract",
+      "title_zh": "免疫与大脑的交汇：疾病的神经控制",
+      "abstract_zh": "疾病涉及脑源性的协调生理、行为、认知和情感反应，由外周免疫激活后产生，以辅助免疫功能、节省能量并限制感染扩散。早期研究确定了单个疾病症状背后的免疫介质和脑区，但组织这些反应的分子、细胞和电路机制尚未完全阐明。最近的进展揭示了外周免疫信号如何通过专门的血脑屏障界面和免疫反应性神经元群体来调节发热、食欲、睡眠、疼痛、社会行为和情感。这些发现共同表明，疾病既不是不可分割的单一程序，也不是独立症状的集合。相反，某些神经节点协调多个相容的输出，而其他节点则根据免疫挑战和环境调节选择性模块。我们探讨了双向脑-免疫反馈如何塑造疾病的幅度、持续性和消退，并提出一种控制系统框架：免疫感知、神经电路以及竞争性生理和行为需求共同决定疾病反应。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.neuron.2026.11.015": {
       "doi": "10.1016/j.neuron.2026.11.015",
@@ -19853,6 +19905,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-12T03:14:38.222535+00:00"
     },
+    "doi:10.1016/j.tics.2026.11.002": {
+      "doi": "10.1016/j.tics.2026.11.002",
+      "journal_slug": "trends-in-cognitive-sciences",
+      "title": "Dissociable spectral components of episodic memory",
+      "acquired_at": "2026-12-11T23:43:23",
+      "source_title_sha256": "ef6fa8ab82e290a07046e673f3b5738b25ad4d4e6de81a190f576ecd5364427b",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "情节记忆的可分离谱成分",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
     "doi:10.1016/j.tics.2026.11.003": {
       "doi": "10.1016/j.tics.2026.11.003",
       "journal_slug": "trends-in-cognitive-sciences",
@@ -19885,12 +19950,12 @@
       "title": "What does it mean to understand language?",
       "acquired_at": "2026-12-10T23:40:51",
       "source_title_sha256": "897cd20c01b2e057798a55d420fb19409d3de25b07f1abd132ffce9c911a24ea",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "理解语言意味着什么",
-      "abstract_zh": null,
+      "source_abstract_sha256": "b8b6085778d4c443139f7bfcddf041dc5682bdd56471262bd74cceb5ca8320d5",
+      "source_abstract": "abstract",
+      "title_zh": "理解语言意味着什么？",
+      "abstract_zh": "语言理解不仅包括提取语言输入的表层意义，还包括构建描述所描绘情境的丰富心理模型。在本观点文章中，我们提出，由于大脑核心语言系统内部的处理在根本上存在局限，深度理解语言需要将信息从语言系统输出到其他脑区，这些脑区构建关于心智、对象和场所的心理模型，并计算感知与运动表征。基于早期理论和实证研究，我们认为，认知神经科学的最新进展既提供了评估该假设的概念基础，也提供了相应方法，从而开辟了揭示认知与神经层面“理解语言”含义的新策略。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-11T00:07:34.095447+00:00"
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.tics.2026.11.007": {
       "doi": "10.1016/j.tics.2026.11.007",
@@ -19904,6 +19969,19 @@
       "abstract_zh": "我们认为，人类社会学习涉及对他人获取知识过程的推理。具体而言，人们关注年龄、共识和资质等社会特征，因为这些特征使他们能够形成关于“他人如何得知其所知”的直觉理论，从而实现“对推理的推理”。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1016/j.tics.2026.12.001": {
+      "doi": "10.1016/j.tics.2026.12.001",
+      "journal_slug": "trends-in-cognitive-sciences",
+      "title": "Universal peer helping and its subtle forms",
+      "acquired_at": "2026-12-11T23:43:23",
+      "source_title_sha256": "da34017ebd503643dfd042af9c809fff9395bc29ef8313bdfdb7422667c32223",
+      "source_abstract_sha256": "bed52b76600e19d95964a81c2d409bc14357b4f1456421eb9e2c1881dd480b9e",
+      "source_abstract": "abstract",
+      "title_zh": "普遍的同伴帮助及其微妙形式",
+      "abstract_zh": "全球各地的儿童都会帮助同伴吗？Zeidler 等人近期的一篇文章，利用一种标准化游戏，考察了六个不同文化中 4 至 9 岁儿童在同伴帮助方面的普遍性。研究结果表明，儿童始终会帮助同伴，而文化以微妙的方式影响了他们的帮助方式。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1016/j.tins.2026.03.007": {
       "doi": "10.1016/j.tins.2026.03.007",
@@ -42044,6 +42122,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s41380-026-03985-7": {
+      "doi": "10.1038/s41380-026-03985-7",
+      "journal_slug": "molecular-psychiatry",
+      "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
+      "acquired_at": "2026-12-11T23:46:09",
+      "source_title_sha256": "e1ac6537aff4cb50a330ea21eec488a221ba534897bebe20b5a45927b915cd03",
+      "source_abstract_sha256": "9523789dad24c4f2d6b52e244ebd7a1c5203be557cc440bda2fb440517646ae5",
+      "source_abstract": "abstract",
+      "title_zh": "一项基于大型人群队列的研究发现，孕妇感染与炎症与儿童自闭症特质无关联",
+      "abstract_zh": "孕期母体免疫激活被认为是产前炎症暴露与自闭症发病机制之间的一种关联机制。尽管前期研究和流行病学研究提示母体炎症和感染可能发挥作用，但基于人群的队列研究结果并不一致。本研究考察了多种产前炎症暴露与自闭症特质之间的关联，并考虑了普通儿童人群中的基因—环境相互作用。我们利用荷兰人群基础妊娠队列Generation R中的5075对母子队列数据。产前炎症暴露包括：1）母体血清细胞因子；2）C反应蛋白；3）妊娠期间自我报告的发热；4）母体C反应蛋白多基因评分；以及5）脐血中C反应蛋白甲基化评分。儿童自闭症特质使用社会反应量表于平均6岁和13岁时进行测量。采用线性混合模型，在调整母体、儿童和技术协变量后估计关联。交互项检验儿童自闭症多基因评分是否调节这些关联。未发现产前炎症暴露与自闭症特质之间存在具有实质意义的关联，无论是作为连续变量，还是超过临床阈值时。未发现产前炎症暴露与儿童自闭症多基因评分之间存在影响自闭症特质的交互作用。研究结果提示，母体炎症的典型波动不太可能是将产前环境与自闭症风险关联起来的主要途径。这些结果应在亚临床免疫差异的背景下解读，并不排除在免疫激活更严重的临床人群中存在关联。我们未发现基因—环境相互作用会带来额外的自闭症特质风险。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
     "doi:10.1038/s41380-026-03991-9": {
       "doi": "10.1038/s41380-026-03991-9",
       "journal_slug": "molecular-psychiatry",
@@ -42069,6 +42160,19 @@
       "abstract_zh": "调节酒精渴望是酒精使用障碍（AUD）康复者采用的基本过程。酒精渴望调节策略是否以及如何随康复进程改变，这些改变是否涉及不同的神经底物，目前仍 largely 未知。在此Perspective中，我们审视了两种可能涉及背外侧前额叶皮层（DLPFC）不同区域的渴望调节方法的研究证据。通过思考饮酒的负面后果来重新评估酒精线索（个体直接修改酒精刺激的价值），与后部中额回（pMFG）活动相关。相比之下，酗酒者匿名会（AA）长期成员的祈祷，尽管没有明确提及酒精，却与降低酒精渴望以及前部中额回（aMFG）活动相关。我们认为，与 pMFG 相关的认知过程可能有助于调节对特定酒精刺激的反应，而 aMFG 则与跨任务集的稳定认知控制以及对内部生成信息的评估相关。我们提出，后者过程可能支持更泛化且不显式与特定外部刺激评估相关的认知控制形式。总体而言，这些发现表明，将与 aMFG 相关的渴望调节与与 pMFG 相关的调节相结合，可能有助于 AUD 的持续康复，并为纵向研究提供框架，以考察这些过程及其神经相关物在康复期间的变化。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/s41380-026-04010-7": {
+      "doi": "10.1038/s41380-026-04010-7",
+      "journal_slug": "molecular-psychiatry",
+      "title": "“Admixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience”",
+      "acquired_at": "2026-12-11T23:46:09",
+      "source_title_sha256": "f350f61d15206f0b765d629d3155a05f3672726bf6ddffe968e63ed243f08bd4",
+      "source_abstract_sha256": "97edbb6956938c039b3bcd7de67dfceff42705923a08ae7da7d42a44a7d1dada",
+      "source_abstract": "abstract",
+      "title_zh": "“混血巴西百岁老人可能有助于理解人类寿命和生物学韧性的遗传性”",
+      "abstract_zh": "来源提供期刊名称《分子精神病学》，但未提供摘要。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1038/s41562-026-02424-5": {
       "doi": "10.1038/s41562-026-02424-5",
@@ -45982,6 +46086,19 @@
       "abstract_zh": "本研究鉴定了一种新的神经肽 BRP3，它可通过一条与 GLP-1 激动剂激活的通路不同的神经通路来减少进食。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1038/s41583-026-01128-z": {
+      "doi": "10.1038/s41583-026-01128-z",
+      "journal_slug": "nature-reviews-neuroscience",
+      "title": "Learning sequences, one neuron at a time",
+      "acquired_at": "2026-12-11T23:44:54",
+      "source_title_sha256": "3a81c6a115c9029230176150ce9f43b747fc3def51d2cb5dbba865ae9ec2bc14",
+      "source_abstract_sha256": "43f9eb221d49c56766eee1bf3c9cd37098d4b113f97a5963e2fab663a99045d1",
+      "source_abstract": "abstract",
+      "title_zh": "逐个神经元学习序列",
+      "abstract_zh": "单个神经元编码可预测的时间关系，这些关系支配着人类海马中重复视觉序列表征的存储方式。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1038/s41586-025-09064-1": {
       "doi": "10.1038/s41586-025-09064-1",
@@ -60751,6 +60868,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-18T00:05:25.785981+00:00"
     },
+    "doi:10.1093/brain/awag412": {
+      "doi": "10.1093/brain/awag412",
+      "journal_slug": "brain",
+      "title": "Cracking the code for a limbic-mediated migraine circuit via central CGRP signalling",
+      "acquired_at": "2026-12-11T23:46:00",
+      "source_title_sha256": "c56d7605c7b5926ce86b956d5808a4ba8e4bd5c39f2b5ae94d4d7bd5533031a8",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "通过中枢CGRP信号传导破解边缘系统介导的偏头痛回路密码",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
     "doi:10.1093/brain/awag413": {
       "doi": "10.1093/brain/awag413",
       "journal_slug": "brain",
@@ -60958,6 +61088,19 @@
       "abstract_zh": null,
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1093/brain/awag439": {
+      "doi": "10.1093/brain/awag439",
+      "journal_slug": "brain",
+      "title": "The implications of a real lifespan perspective on dementia",
+      "acquired_at": "2026-12-11T23:46:00",
+      "source_title_sha256": "aea11a5973bb4ea7413991e57d438501d3cf356afccd870a071b087dbdebe349",
+      "source_abstract_sha256": "07528648c80e55b3fc94f890737176eb520858cb7761f1aad822db2586932b0c",
+      "source_abstract": "abstract",
+      "title_zh": "对痴呆症真实生命周期视角的启示",
+      "abstract_zh": "Walhovd 和 Fjell 认为，当前痴呆发病率下降部分可能反映数十年前大脑和认知发展的改善。由于部分代际增益似乎正在逆转，痴呆预防必须投资于当今年轻一代的大脑健康。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-12T00:07:47.888811+00:00"
     },
     "doi:10.1126/science.adp0865": {
       "doi": "10.1126/science.adp0865",
