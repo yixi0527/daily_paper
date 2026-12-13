@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:07:47.888811+00:00",
+  "updated_at": "2026-12-13T00:03:27.638200+00:00",
   "articles": {
     "doi:10.1007/s00401-026-03024-3": {
       "doi": "10.1007/s00401-026-03024-3",
@@ -3381,6 +3381,19 @@
       "abstract_zh": "人工智能评论——大语言模型（LLM）基础智能体已迅速成为人工智能领域的变革性范式，标志着从传统...",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
+    },
+    "doi:10.1007/s10462-026-11783-4": {
+      "doi": "10.1007/s10462-026-11783-4",
+      "journal_slug": "artificial-intelligence-review",
+      "title": "Reinforcement learning with world models in the era of scale: from online imagination to world action models",
+      "acquired_at": "2026-12-12T23:46:07",
+      "source_title_sha256": "1fddb60a01efc2b627665ef35174254d3d885c9c923499c7c6d0ef805fb30d7e",
+      "source_abstract_sha256": "e828f1604d736cfa01df979f301dfb6a4b7b2ef40fc5bba1151455869d56a63b",
+      "source_abstract": "abstract",
+      "title_zh": "规模时代基于世界模型的强化学习：从在线想象到世界行动模型",
+      "abstract_zh": "摘要 在世界模型强化学习（WM-RL）中，智能体学习环境动态的参数化模型，作为规划、基于想象的策略训练或决策任务中合成数据生成的基础。从2019年到2026年，该领域发生了重大变化。最初起源于改进视觉控制任务效率的努力，现已成为跨学科AI基础设施中越来越重要的组成部分。大型基于视频的世界基础模型在自动驾驶和机器人领域的仿真与数据生成中越来越多地被使用，早期研究探索医疗应用，尽管后者大多仍处于初步阶段。为了回顾WM-RL研究的整个发展轨迹，有必要综合概括多年来取得进展的关键来源。在此期间观察到三个显著的范式转变。这些包括从在线基于模型的强化学习（MBRL）到先预训练后仅基于想象的策略训练的转变；架构整合从解耦的世界模型与策略到统一的世界行动模型；以及特定算法向物理AI基础设施泛化。关于架构，WM-RL经历了几代创新。这些包括PlaNet及其循环状态空间模型（RSSM）、Dreamer系列、值等效隐式模型、基于Transformer的世界模型、扩散动力学以及抽象空间联合嵌入预测架构（JEPA）预测器。在本综述中，我们从多个方面考察WM-RL，范围涵盖从通用基于模型的强化学习、机器人操纵、导航、自动驾驶、多智能体系统、大型语言模型智能体、医疗保健到游戏。世界模型的使用因应用领域而异，相应的验证架构也予以讨论。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1007/s10462-026-11785-2": {
       "doi": "10.1007/s10462-026-11785-2",
@@ -14698,25 +14711,25 @@
       "title": "Awareness in decoded neurofeedback: Meta-analytic evidence from forced-choice judgments and semantic analysis of verbal reports using large language models",
       "acquired_at": "2026-12-12T00:04:56",
       "source_title_sha256": "b80a8c88ef8e62f87bc263d7ef2bb74d3c5e2212cb9dad2ac52947dc28817581",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "解码神经反馈中的觉知：来自强制选择判断及利用大型语言模型对言语报告进行语义分析的荟萃分析证据",
-      "abstract_zh": null,
+      "source_abstract_sha256": "c152869b8c60444c01aa5948ad81902e01d63fa88f8ed86b5b7379ee7a91e15f",
+      "source_abstract": "abstract",
+      "title_zh": "解码神经反馈中的意识：基于强制选择判断与利用大语言模型对语言报告进行语义分析的荟萃分析证据",
+      "abstract_zh": "解码神经反馈（DecNef）被广泛解读为人类能够在不意识到强化目标的情况下学习调节特定神经表征的证据。然而，这一结论在很大程度上取决于意识如何被测量。本研究采用两种互补的方法重新探讨了这一问题。首先，我们对解码神经反馈研究中的训练后强制选择识别任务进行了荟萃分析，以评估参与者是否能够明确识别经过训练的目标。其次，我们应用基于大语言模型（LLM）的语义分析来分析参与者的语言策略报告，以检验这些报告是否包含与DecNef目标相关的信息。强制选择判断的荟萃分析显示，关于DecNef目标的高于偶然水平的识别证据很少，这与标准解释一致，即参与者缺乏对强化目标的显性意识。然而，支持偶然水平表现的贝叶斯证据仅为中等程度，表明现有的意识测量方法在敏感性方面仍然有限。相比之下，分类分析表明，参与者的语言报告可可靠地预测其来源的DecNef研究。这种效应不能由表面语言特征解释，尽管其他介于研究之间的方差来源无法排除。表征相似性分析表明，与其他研究的目标概念相比，报告在语义上更接近其自身研究的目标概念。该效应在控制分析中较为 modest 但可靠。总体而言，这些发现支持DecNef研究中意识的相关性假设观点，即参与者可能无法明确识别目标，但仍可能使用与被强化的神经模式间接相关的策略或内部状态。因此，未来的DecNef研究应超越单一的强制选择测试，采用更敏感、多维的意识测量方法。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107135": {
       "doi": "10.1016/j.neubiorev.2026.107135",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "From Bibliometric Growth to Translational Integration: A Systematic-Bibliometric Review of Delay Discounting Neuroscience Across Humans and Non-Human Animals",
+      "title": "From bibliometric growth to translational integration: A systematic-bibliometric review of delay discounting neuroscience across humans and non-human animals",
       "acquired_at": "2026-12-12T00:04:56",
-      "source_title_sha256": "968756c96e7523e4e73d329f7ee7cf5af0db09e4a87a65069ceaf6cd90f52a5c",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
-      "title_zh": "从文献计量增长到转化整合：人类与非人类动物延迟贴现神经科学的系统性文献计量综述",
-      "abstract_zh": null,
+      "source_title_sha256": "593488ee9bc88b713df60d24258dd9e0d9fd33886abdabf0208c7df0ac69b435",
+      "source_abstract_sha256": "35f7da567305e26cb3d3745acf90f640d8a733e178c6d60bf7fbdd372bdaa9df",
+      "source_abstract": "abstract",
+      "title_zh": "从文献计量增长到转化整合：跨人类和非人类动物延迟贴现神经科学的系统-文献计量综述",
+      "abstract_zh": "延迟贴现（DD），即随奖励获得时间延迟而下降的主观价值，用于研究人类和非人类动物中的时间选择与精神病脆弱性。其转化价值取决于可比较的选择是否反映相关的神经机制和计算，而不仅仅是共享术语。我们对2000年至2025年的765篇神经科学相关文献进行了系统-文献计量综述，包括682篇实证报告和83篇综述。实证纳入要求报告与DD相关的神经或神经遗传学证据，或在DD关系中进行的靶向神经生物学操纵；仅行为的研究不在系统纳入范围内。通过发表情况、关键词、物种、任务和方法的分析刻画了该领域，随后进行了非详尽的解释性综合，采用具有代表性的神经和情境行为证据。人类研究主要使用金钱或符号任务以及非侵入性测量，而动物研究主要使用经验操作任务以及药物、病变或记录方法。选定的比较表明，共享解剖结构或相似贴现率不足以支持转化：眶额叶病变效应取决于亚区和任务，海马研究结果在描述性结果与经验性结果之间存在差异，经验性选择可能支持相互竞争的价值与奖励速率解释。物质使用障碍和注意力缺陷/多动障碍提供了转化的临床背景，而病变研究提供了一种不同形式的机制证据。这些发现支持任务和机制特异的假设，而非诊断普遍性或保守DD系统的分级排序。本综述将文献计量不对称与明确的解释边界相联系，并提出了可比任务设计、透明报告以及检验共享过程（而非预设共享过程）的计算模型的优先事项。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107136": {
       "doi": "10.1016/j.neubiorev.2026.107136",
@@ -19911,12 +19924,12 @@
       "title": "Dissociable spectral components of episodic memory",
       "acquired_at": "2026-12-11T23:43:23",
       "source_title_sha256": "ef6fa8ab82e290a07046e673f3b5738b25ad4d4e6de81a190f576ecd5364427b",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "076209a8938705d169ef81ee30030a7f3e269f1b013712f7da53f687440370d0",
+      "source_abstract": "abstract",
       "title_zh": "情节记忆的可分离谱成分",
-      "abstract_zh": null,
+      "abstract_zh": "脑电图记录的谱分析揭示了可预测情节记忆成功表现的频率特异性功率调节。我们认为，该文献表明记忆成功具有一种谱 T+A-G+ 签名，其特征为低 θ 波（3-5 Hz）活动增加、α 波（8-12 Hz）活动减少和 γ 波（30 Hz 以上）活动增加，这些活动在广泛的记忆任务中表明成功的编码和提取。我们提出了 T+A-G+ 的成分理论，其中低 θ 波和 θ 波耦合的 γ 波支持项目-语境绑定，宽带 γ 波反映费力的神经处理，α 波抑制标志着任务一般效应机制的参与。虽然没有单一成分仅特异于情节记忆，但这些成分共同出现可能比单一成分更特异于记忆过程。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1016/j.tics.2026.11.003": {
       "doi": "10.1016/j.tics.2026.11.003",
@@ -34985,6 +34998,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03273-y": {
+      "doi": "10.1038/d41586-026-03273-y",
+      "journal_slug": "nature",
+      "title": "Intra-stellar: a star inside a giant star",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "50a1b42af1ad9583412f10ddd7ae2296b454edb3de15a85c935e140952097b01",
+      "source_abstract_sha256": "fd4ea6e28b17ea8412da4a98670d5c0ee22e856d025f8eaaa32e647c4b936d41",
+      "source_abstract": "abstract",
+      "title_zh": "星中星：巨星内部的恒星",
+      "abstract_zh": "对仙女座星系中一颗巨星的长期监测首次揭示了另一颗位于巨星包层内的恒星的轨道衰变。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
     "doi:10.1038/d41586-026-03274-x": {
       "doi": "10.1038/d41586-026-03274-x",
       "journal_slug": "nature",
@@ -35804,6 +35830,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-15T23:59:17.715627+00:00"
     },
+    "doi:10.1038/d41586-026-03377-5": {
+      "doi": "10.1038/d41586-026-03377-5",
+      "journal_slug": "nature",
+      "title": "Glucose-powered implant brings devices for treating diabetes a step closer",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "4b27da85942259dc2f608d05e863f3fe2548c5ab40affe466691d13253caeeb8",
+      "source_abstract_sha256": "a0e51416160f24cf272eb97628dec2c555cfe55a0e4eab6c1bf17529e14066c8",
+      "source_abstract": "abstract",
+      "title_zh": "葡萄糖驱动的植入式器件使糖尿病治疗设备更近一步",
+      "abstract_zh": "当血糖高时，刺激大脑与内脏器官之间主要神经的装置，在糖尿病大鼠模型中是一种有效的疗法。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
+    "doi:10.1038/d41586-026-03378-4": {
+      "doi": "10.1038/d41586-026-03378-4",
+      "journal_slug": "nature",
+      "title": "Quantum physics can prove where you are",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "eccacd6a30becf37caf18e916b820874914f8f0a4e49bb2320ceeed35fbd1bc9",
+      "source_abstract_sha256": "427595f0f2e1a05d9218933df2a361e5f32c8ecfcde8c8cc1ce4a14cb804b2f1",
+      "source_abstract": "abstract",
+      "title_zh": "量子物理学可以证明你在哪里",
+      "abstract_zh": "向远方的人证明自己的位置出人意料地困难。量子相关性提供了一种无需信任任何量子硬件即可实现此目的的方法。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
     "doi:10.1038/d41586-026-03383-7": {
       "doi": "10.1038/d41586-026-03383-7",
       "journal_slug": "nature",
@@ -36597,6 +36649,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03490-5": {
+      "doi": "10.1038/d41586-026-03490-5",
+      "journal_slug": "nature",
+      "title": "A new view of Amazonian leaf seasonality",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "a0baec9d9f8d025d4a50280650049e88322a006a324e7f002963dd39b01cc520",
+      "source_abstract_sha256": "246e3b52428e50108c3d71ab9dae2557a5852a88f4e892d6ba89af1c304c97a6",
+      "source_abstract": "abstract",
+      "title_zh": "亚马逊森林叶片季节性的新视角",
+      "abstract_zh": "人们长期认为亚马逊雨林大部分地区为常绿，但高分辨率卫星图像显示，该地区许多树木保持落叶的时间比预期更长。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
     "doi:10.1038/d41586-026-03496-z": {
       "doi": "10.1038/d41586-026-03496-z",
       "journal_slug": "nature",
@@ -36791,6 +36856,19 @@
       "abstract_zh": "结束了——还真是结束吗？",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03517-x": {
+      "doi": "10.1038/d41586-026-03517-x",
+      "journal_slug": "nature",
+      "title": "The right to do wrong",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "33a7a6097ac2597f4938ab5e75412ab7ebe8589c84702046f79d7acea466be1a",
+      "source_abstract_sha256": "f6e90c0e4fe1f8f38f6d0ac7ed0589a7605faea99387c3153704fdf4d475721b",
+      "source_abstract": "abstract",
+      "title_zh": "犯错的权利",
+      "abstract_zh": "平等的机会。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1038/d41586-026-03531-z": {
       "doi": "10.1038/d41586-026-03531-z",
@@ -37312,6 +37390,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03599-7": {
+      "doi": "10.1038/d41586-026-03599-7",
+      "journal_slug": "nature",
+      "title": "Injured locusts heal or are cannibalized depending on levels of a bacterial odour molecule",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "68dfca6700f4a56ec3d235611421048a4bb4473fbd1ba633a2c9bd10763ee428",
+      "source_abstract_sha256": "995934cf16388755a933362c2f02df7fec66e6868e384cb26868344be982cb77",
+      "source_abstract": "abstract",
+      "title_zh": "受伤的蝗虫能否痊愈或被同类吃掉，取决于一种细菌气味分子的水平",
+      "abstract_zh": "在低浓度下，愈创木酚促进免疫功能；在高浓度下，它会诱导其他蝗虫吃掉同群伙伴。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
+    "doi:10.1038/d41586-026-03602-1": {
+      "doi": "10.1038/d41586-026-03602-1",
+      "journal_slug": "nature",
+      "title": "Tropical land-use intensification reshapes biodiversity in expected and unexpected ways",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "3c278425105164492219a55782e9b051f0ac34e632be248aa80f3b6156e45dd7",
+      "source_abstract_sha256": "cc10366e2bf5f04e9aa08be7a46f81da8ec9da77a5c21164cf50f6a41710561b",
+      "source_abstract": "abstract",
+      "title_zh": "热带土地利用强化以预期和意外的方式重塑生物多样性",
+      "abstract_zh": "对印度尼西亚苏门答腊40,000个物种的调查可为保护工作提供参考。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
     "doi:10.1038/d41586-026-03620-z": {
       "doi": "10.1038/d41586-026-03620-z",
       "journal_slug": "nature",
@@ -37793,6 +37897,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03678-9": {
+      "doi": "10.1038/d41586-026-03678-9",
+      "journal_slug": "nature",
+      "title": "Conference networking made simple, in three short videos",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "f96ee2b30109fd5db0dd45bb30018c2a4e054da7475a5fd0e722b7ba17b42c5d",
+      "source_abstract_sha256": "75cebfb3fe9711fcc7ab2c25c206881d3bd84c68111982fb0bbc01b7e9e52d00",
+      "source_abstract": "abstract",
+      "title_zh": "会议人际交往轻松实现，三段短视频教程",
+      "abstract_zh": "与人交往是一种可以练习并提前准备的技能。具体做法如下。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
+    },
     "doi:10.1038/d41586-026-03679-8": {
       "doi": "10.1038/d41586-026-03679-8",
       "journal_slug": "nature",
@@ -37818,6 +37935,19 @@
       "abstract_zh": "研究人员正在辩论由人工智能支持的小型生物技术公司是否是药物发现的未来。此外，连最远离人类的野生动物也难以避免微塑料，同时 AlphaGenome 也迎来升级。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03689-6": {
+      "doi": "10.1038/d41586-026-03689-6",
+      "journal_slug": "nature",
+      "title": "A grant to hand out more grants — and build a research area",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "260b6e2fcb57bb1443f15aa0fec19f3200035968eecec36fdef36cd3d99139f0",
+      "source_abstract_sha256": "d157f9b9a393c44ad0d9aa5f9305b568784aed3f49599ab3315cf7dee3434233",
+      "source_abstract": "abstract",
+      "title_zh": "资助以发放更多资助，并构建一个研究领域",
+      "abstract_zh": "一种名为“领域建设加速器”的快速小额资助计划旨在推动新科学领域的产生。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1038/d41586-026-03705-9": {
       "doi": "10.1038/d41586-026-03705-9",
@@ -38130,6 +38260,19 @@
       "abstract_zh": "最高法院暂时拒绝介入一项关键案件，这意味着下级法院恢复数百项被终止拨款的裁决将继续有效。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/d41586-026-03766-w": {
+      "doi": "10.1038/d41586-026-03766-w",
+      "journal_slug": "nature",
+      "title": "Meet ‘egoviruses’: the surprise microbes living in the guts of millions of people",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "2f73bcca197506fa692b719832ebff75a4197998dd220927ea9b6b72ee614b7a",
+      "source_abstract_sha256": "647b18035091fa2e8ee6fb7ad78b56582bee6c6084b030e8dea6285062603550",
+      "source_abstract": "abstract",
+      "title_zh": "认识“自我病毒”：生活在数百万人肠道中的惊人微生物",
+      "abstract_zh": "自我病毒可能是感染单细胞生物的巨病毒与能够感染人类的巨病毒之间进化的缺失环节。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1038/d41586-026-03769-7": {
       "doi": "10.1038/d41586-026-03769-7",
@@ -53184,6 +53327,19 @@
       "abstract_zh": "在自由活动的动物中揭示分布式皮层电路如何协调行为，仍然是系统神经科学的核心挑战，受限于有限的视野、低通量以及现有微型显微镜所需的有线连接1-4。在此，我们介绍Airscope，一款无线体内显微镜，实现4微米横向分辨率，覆盖6毫米视野，帧率12.5 Hz，重量仅1.0克。非球面镜设计使总轨道长度比以往任何微型显微镜1,2,5,6短2.84倍，同时匹配基准台一光子显微镜的神经元产出；量身定制的无线链接支持每动物超过8,500个神经元的钙成像（增加25倍）。搭配零-shot行为分析器，Airscope可在丰富的行为条件下实现无线皮层成像，包括室内丰富的环境、游泳实验以及多器官植入，并可同时记录多只动物的活动。利用Airscope，我们展示了无线电皮层成像在多种行为范式中的多样化应用。我们鉴定出多个背外侧皮层活动模式，这些模式与支配行为特征相关，并展示背外侧皮层人群活动可前瞻性解码配对动物之间的竞争结果。我们在迷宫探索期间观察到了与奖励位置相关的皮层活动模式，并通过同时的脑-脊髓记录表征了脊髓向皮层的Granger因果影响，这在恐惧条件作业中得以实现。通过将大规模、细胞分辨率的记录与不受约束的行为相结合，Airscope使自然主义的多动物皮层记录在实验上变得可行，并为系统神经科学提供了一种广泛可及的技术。",
       "translation_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "translated_at": "2026-11-10T18:31:37.270122+00:00"
+    },
+    "doi:10.1038/s41586-026-11300-1": {
+      "doi": "10.1038/s41586-026-11300-1",
+      "journal_slug": "nature",
+      "title": "Transient contacts between filaments impart its elasticity to branched actin",
+      "acquired_at": "2026-12-12T23:41:47",
+      "source_title_sha256": "73498d6cb05a18bd2e539411fa707f0af27fb7fddd39397a7a6d55d850cbbbac",
+      "source_abstract_sha256": "88dff87e12d9edee428d55b4879d15b707e4fbd9397fa95a57d6854b0b31cd28",
+      "source_abstract": "abstract",
+      "title_zh": "丝状体间瞬时接触赋予支化肌动蛋白其弹性",
+      "abstract_zh": "细胞在细胞迁移、内吞或细胞-细胞接触维持过程中，动态地将肌动蛋白组装成支化网络以推动其环境1。这些网络是细胞骨架中最坚硬的结构之一，能够对固定障碍物产生巨大的推压应力2-5。当在原子力显微镜中受控对抗应力下生长，或在细胞内部生长时6,7，支化网络会改变自身结构以适应环境调整其压缩刚度，但其力学和适应性的底层机制尚不明确。本文表明，支化肌动蛋白网络的高密度与低连通性使其超出了标准弹性网络模型的适用范围。相反，其主导机制是压缩下丝间接触的增殖。这将支化肌动蛋白置于与羊毛等协调不足的纤维材料相同的类别中。当网络在受力下生长时，丝状体会像被编织在一起一样纠缠，并在其结构中困住接触。被困的接触起着类似于网络交联剂的刚性作用，因此是其主动适应性力学的关键。支化肌动蛋白网络的刚度源于丝状体间接触的形成，负荷下的生长会导致更坚硬的网络。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-13T00:03:27.638200+00:00"
     },
     "doi:10.1038/s41586-026-11302-z": {
       "doi": "10.1038/s41586-026-11302-z",
