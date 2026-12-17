@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:13:32.655044+00:00",
+  "updated_at": "2026-12-17T00:06:47.264050+00:00",
   "articles": {
     "doi:10.1007/s00401-026-03024-3": {
       "doi": "10.1007/s00401-026-03024-3",
@@ -3330,6 +3330,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1007/s10462-026-11770-9": {
+      "doi": "10.1007/s10462-026-11770-9",
+      "journal_slug": "artificial-intelligence-review",
+      "title": "Wave dynamics-informed interpretable sparse representation learning framework",
+      "acquired_at": "2026-12-16T23:48:10",
+      "source_title_sha256": "219f28a4bd39d327fdd8ea7d21e5d36bcaf7c9373c52c86576df4c55f9f7b775",
+      "source_abstract_sha256": "029be677412499450e2262ce998c54e7e7228de77339c4fb32835fce42c0c251",
+      "source_abstract": "abstract",
+      "title_zh": "波动力学启发的可解释稀表示学习框架",
+      "abstract_zh": "人工智能评论 - 稀表示（SR）是一种使用尽可能少的非零元素来表示数据对象的方法，它拥有广泛的理论支持……",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1007/s10462-026-11771-8": {
       "doi": "10.1007/s10462-026-11771-8",
       "journal_slug": "artificial-intelligence-review",
@@ -4662,12 +4675,12 @@
       "title": "A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation",
       "acquired_at": "2026-12-15T23:56:00",
       "source_title_sha256": "2df00808ef0038d64e4464a279a7ace1a56f8d1e00a668a4b0ee728ea09cef06",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "2f9f894c2ab8e0e5ab0e26c17f132d7b6ac42badc7e6da730d1f771208258cf4",
+      "source_abstract": "abstract",
       "title_zh": "参数特异性经颅光刺激居家睡眠调节概念验证临床试验",
-      "abstract_zh": null,
+      "abstract_zh": "背景：经颅光刺激（tLS）是一种具有潜在睡眠调节作用的非药物方法。其作用是否取决于光波长或脉冲频率尚不清楚。方法：在一项双盲、假对照、平行组临床试验中，200名健康成人被随机均等分配至四个tLS活性组或一个假组（每组40人；172人提供可分析脑电图数据）。活性组在810/1050 nm与10/40 Hz之间进行交叉。方案安排了一晚基线脑电图记录和两个干预夜，每夜睡前进行30分钟的刺激，并在家中进行额头脑电图记录。采用修正的意向性治疗分析，按随机分组包含所有可用脑电图观察，使用高斯广义估计方程（GEE）对活性组与假组的双重差异对比进行分析。结果：经过多重性校正后，未发现任何活性组或合并的活性组相对于假组具有统计学显著改善。活性组内的二次因子比较发现，在第3夜，经Bonferroni校正后，40 Hz优于10 Hz以改善入睡后觉醒（WASO），1050 nm优于810 nm以改善睡眠效率和WASO。结论：两次居家tLS疗程未能证明相对于假组改善客观睡眠。活性组内预设的因子比较显示，1050 nm和40 Hz在第3夜相对更有利于睡眠连续性变化，支持将其在未来充分效能的假对照试验中优先考察。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-16T00:13:32.655044+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.cell.2026.02.018": {
       "doi": "10.1016/j.cell.2026.02.018",
@@ -9582,6 +9595,19 @@
       "abstract_zh": "乳酸、β-羟基丁酸和辛酸受体由高度同源的基因编码，这些基因位于一个区域内，该区域的遗传变异与血脂水平和体脂分布相关。我们将该信号精细定位到丰富于脂肪细胞的羟基羧酸受体2（HCAR2）中的一个常见（约17%）编码变异（p.R311C），该变异降低其细胞表面表达，并失调携带同源突变的小鼠脂肪组织块中脂肪细胞基因表达和裂脂功能。在欧洲人群研究中，携带HCAR2 p.R311C与腰臀比升高及多种代谢综合征特征相关。携带同源突变的小鼠呈现胰岛素抵抗和肝脂肪增加。结论：人类酮体受体的常见变异导致脂肪细胞功能受损，并对系统性脂质和葡萄糖代谢产生不利影响，凸显了HCAR2信号在脂肪细胞中对维持代谢健康的重要性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
+    },
+    "doi:10.1016/j.cell.2026.11.031": {
+      "doi": "10.1016/j.cell.2026.11.031",
+      "journal_slug": "cell",
+      "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network",
+      "acquired_at": "2026-12-16T23:35:17",
+      "source_title_sha256": "d294e238ab1775c72a3abd11d50554724724ceffd64a6ca092385469bc3bdcf5",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "基于其生物合成网络的紫杉醇完全生物合成",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.106648": {
       "doi": "10.1016/j.neubiorev.2026.106648",
@@ -14760,15 +14786,15 @@
     "doi:10.1016/j.neubiorev.2026.107132": {
       "doi": "10.1016/j.neubiorev.2026.107132",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "Hive Immunity: How the Social Brain Aligns Immune Systems for Collective Protection",
+      "title": "Hive immunity: How the social brain aligns immune systems for collective protection",
       "acquired_at": "2026-12-09T00:02:53",
-      "source_title_sha256": "ae3fa99d6b22bde9f747764d5556a984b759359886b6ed37a97782c4b9640832",
+      "source_title_sha256": "bb7af120706a67fc2431e8c7175afd181af7e1400092ca8ab6b30e06279ca880",
       "source_abstract_sha256": "0bb949adc3cb3a1eb8fed6ca1462c98861a3235781b7f06ffc672ec079c38625",
       "source_abstract": "abstract",
-      "title_zh": "蜂巢免疫：社会大脑如何协调免疫系统以实现集体保护",
-      "abstract_zh": "病原体在社会生活中制造了一种根本性的张力。虽然社会纽带能够促进照护和群体凝聚力，但也增加了感染的风险。为了应对这种张力，现有理论认为，疾病反应主要进化出来以限制感染风险，通过患病个体的退缩以及周围人的回避来实现。然而，新兴证据表明，疾病也可能引发照护行为。基于越来越多的证据，即感知疾病相关线索能够在观察者中引发预期性免疫反应，我提出了免疫对齐理论，该理论认为，受感染个体与其社会伴侣之间的免疫反应可能会协调一致。这种反应可能在促进照护的同时增强自我保护。在神经关联方面，免疫对齐可能由脑-免疫，甚至可能是脑-脑相互作用介导，并由涉及共情、奖赏和显著性的神经系统支持。虽然该理论尚为假设性，但它为理解社会关系如何在个体之外塑造免疫调节提供了框架，对照护、精神病理学和集体健康具有重要意义。直接验证免疫对齐的实证研究仍是未来研究的重要方向。",
+      "title_zh": "群体免疫：社会大脑如何协调免疫系统以实现集体保护",
+      "abstract_zh": "病原体在社会生活中产生根本张力。社会纽带虽能促进照护和群体凝聚力，却也增加感染风险。为应对这一张力，现有理论认为，疾病反应主要进化为通过患者退缩和他人回避来限制感染风险。然而，新兴证据表明疾病也可诱发照护行为。基于感知疾病相关线索可在观察者中引发预期性免疫反应的日益增多证据，我提出免疫协调理论，认为感染个体与其社交伙伴的免疫反应可能发生协调。这种反应既可促进照护，又能增强自我保护。在神经相关性方面，免疫协调可能由大脑-免疫，甚至大脑与大脑之间的交互作用介导，并由参与共情、奖赏和显著性的神经系统支持。该理论尚处于起步阶段，但为理解社会关系如何超越个体躯体塑造免疫调节提供了框架，对照护、精神病理及集体健康具有重要意义。对免疫协调的直接实证检验仍是未来研究的重要方向。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107133": {
       "doi": "10.1016/j.neubiorev.2026.107133",
@@ -14903,15 +14929,15 @@
     "doi:10.1016/j.neubiorev.2026.107143": {
       "doi": "10.1016/j.neubiorev.2026.107143",
       "journal_slug": "neuroscience-and-biobehavioral-reviews",
-      "title": "Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.",
+      "title": "Innate and adaptive immunity interactions: Implications of neuroinflammation in cognitive impairment",
       "acquired_at": "2026-12-11T00:00:55",
-      "source_title_sha256": "5a10527c2fc1fbc0aa7ad984e3e6dd0691221a12bde1a9b16f8209d1a2304168",
+      "source_title_sha256": "af05d4192eb9a141e8261ac49ae33fc251b1b6760381c0df943c1ca2ca89203b",
       "source_abstract_sha256": "2698332866ba48620dab900a686b78b74c1edfc5fd3ef3c69a8a727b76df7962",
       "source_abstract": "abstract",
-      "title_zh": "先天性与适应性免疫相互作用：神经炎症在认知障碍中的意义",
-      "abstract_zh": "认知障碍（CI）在现代社会中构成日益加重的负担，目前几乎没有有效的治疗手段。CI的潜在机制尚不清楚，尽管神经炎症已成为中枢神经系统（CNS）多种疾病中的关键驱动因素。历史上，中枢神经系统被视为免疫特权器官，完全与免疫系统隔离，因为外周免疫细胞在脑中的存在一直与病理事件相关。数十年来的研究深化了我们对脑部免疫特权状态的认识，表明这两个系统处于持续且双向的沟通中，支持超越免疫监视与保护的神经免疫功能。具体而言，中枢神经系统特异性T细胞与小胶质细胞之间的串扰似乎对学习和记忆等认知功能有积极贡献。然而，在各种炎症条件下，这种串扰可能被破坏，从而对认知功能产生深远影响。在本综述中，我们探讨了这种串扰在持续性神经炎症以及其他脑改变（如脱髓鞘和改变的突触活动）中的证据，这些改变与CI密切相关。我们强调了中枢神经系统中先天性免疫系统（特别是小胶质细胞）与适应性免疫系统（特别是T细胞）的作用，以及它们异常串扰如何可能成为包括衰老、阿尔茨海默病、多发性硬化症和病毒感染在内的不同炎症条件下CI中观察到的改变的潜在驱动因素。",
+      "title_zh": "先天性免疫与适应性免疫的相互作用：神经炎症在认知障碍中的意义",
+      "abstract_zh": "认知障碍（CI）在现代社会中日益成为负担，目前几乎没有有效的治疗手段。CI的潜在机制尚不清楚，尽管神经炎症已成为中枢神经系统（CNS）多种疾病中的关键驱动因素。历史上，CNS曾被视为免疫特权器官，完全与我们的免疫系统隔离，因为外周免疫细胞在脑中的存在一直与病理事件相关。数十年来的研究深化了我们对脑部免疫特权状态的认识，表明这些系统处于持续且双向的沟通之中，支持超越免疫监视和保护的神经免疫功能。具体而言，CNS特异性T细胞与小胶质细胞之间的串扰似乎对认知功能（如学习和记忆）产生积极贡献。然而，在各种炎症条件下，这种串扰可能受到干扰，对认知功能产生深远影响。在本综述中，我们探讨了这种串扰在持续性神经炎症以及其他脑部改变（如脱髓鞘和突触活动改变）中的证据，这些改变与CI密切相关。我们强调了先天性免疫系统和适应性免疫系统在CNS中的作用，分别是小胶质细胞和T细胞，以及它们异常的串扰如何可能是CI中观察到的改变的潜在驱动因素，涵盖不同的炎症性疾病，包括衰老；阿尔茨海默病；多发性硬化症和病毒感染。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-12T00:07:47.888811+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.neubiorev.2026.107144": {
       "doi": "10.1016/j.neubiorev.2026.107144",
@@ -14925,6 +14951,32 @@
       "abstract_zh": "奖赏加工是动机行为、学习和自适应决策的核心。由侧下丘脑和未明区的神经元组成的黑色素浓缩激素（MCH）系统，越来越被视为连接奖赏、摄食、睡眠和记忆等行为及生理过程的调节枢纽。本文综述了关于MCH神经元、MCH肽和MCH受体信号在奖赏加工以及学习和记忆中的证据，并强调了MCH系统中与这些基本功能相互作用的其他作用。讨论的发现支持这样一种模型：MCH系统不作为单一的广播信号发挥作用，而是由功能异质的亚群体组成，这些亚群体将奖赏加工与生理状态协调起来。然而，解释受肽与神经元操纵差异、缺乏投射特异性、女性受试者代表性不足、物种差异以及跨行为领域整合有限等因素的限制。阐明MCH功能将需要在时间上精确、具有投射特异性并包含性别差异的方法，以区分MCH肽信号传递与共释放的神经递质。这项工作有助于阐明MCH神经元的功能，以及MCH功能障碍在药物滥用、肥胖、认知、睡眠紊乱和神经退行性疾病中的相关性。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107146": {
+      "doi": "10.1016/j.neubiorev.2026.107146",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Perinatal immune activation as a first hit and a later adverse second hit: Effects on cognition in rodents. A systematic review of factorial studies",
+      "acquired_at": "2026-12-17T00:03:17",
+      "source_title_sha256": "cf095ec862c38b2104fb447f499d45c699da5996489ac1568d36c97c64ca0667",
+      "source_abstract_sha256": "aad2a61e00791e1fd6569fa83ecf1dd51d3b7a1e28a4ed4288c2f274617d0aad",
+      "source_abstract": "abstract",
+      "title_zh": "围产期免疫激活作为第一击，随后的不利第二击对啮齿动物认知的影响：对因素设计研究的系统评价",
+      "abstract_zh": "孕期及早产后免疫激活是神经发育障碍的概率性、非充分性风险因素，两击模型正是为了解释这一流行病学特征而提出。后来不利暴露是否加重其认知后果，尚未在啮齿动物因素设计研究中进行综合。我们系统综述了大鼠和小鼠中妊娠期或早产后 LPS 或聚肌酸（poly(I:C)）之后接后续不利暴露、并在所有组于第二击后评估认知的研究（PRISMA 2020；Web of Science、PubMed、Scopus；2016-2026）。纳入标准要求设计能够估计第一击×第二击的交互作用。使用 SYRCLE 评价偏倚风险，并将每种结果标记为依据报道的交互项、原作者解释或审阅者推断。共有 25 项研究符合标准。合并损害超过任何单击的情况是主导结果（10 项研究，40%），而单击效应或非累加效应（8 项）、无效果（3 项）、减弱（2 项）和改善表现（2 项）较少。加重随第二击类型聚集——五种免疫挑战中有三种、十一项应激挑战中有五项、而五种精神活性暴露均无——且在恐惧动机记忆和社会认知记忆中均未出现。小胶质细胞反应性是最一致的生物学相关物，也是唯一具有因果支持的相关物，但在三项研究中与认知解离。两击框架更宜表述为条件性原则，而非一般性原则。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1016/j.neubiorev.2026.107147": {
+      "doi": "10.1016/j.neubiorev.2026.107147",
+      "journal_slug": "neuroscience-and-biobehavioral-reviews",
+      "title": "Mitochondria as Integrative Regulators of Human Brain Development and Function: A Systematic Review and GRADE-Informed Certainty Assessment",
+      "acquired_at": "2026-12-17T00:03:17",
+      "source_title_sha256": "dc8f0300cadbef05ec981a36b5ac941fb720ffaf1cb57bcc2017ed247657be55",
+      "source_abstract_sha256": "0e0b994d185748365fa43d4507a358091df91e390fc3839ba6655d5bd18da20a",
+      "source_abstract": "abstract",
+      "title_zh": "线粒体作为人脑发育与功能的整合调节因子：系统性综述和GRADE启发的确定性评价",
+      "abstract_zh": "线粒体通过对细胞器动力学、生物能学与生物生成、质量控制以及Ca²⁺/氧化还原信号的协调作用，调节脑发育。本系统性综述参照PRISMA 2020并记录偏离情况（§4.6），从四个机制轴（M1动力学；M2生物能学/生物生成；M3自噬；M4 Ca²⁺/ROS）以及五个发育阶段，评估线粒体的作用，并结合两个跨领域表型问题，涵盖原发性线粒体疾病和特发性神经发育障碍。六个数据库检索至2026年7月31日，采用十个布尔查询，共筛选出1,838条唯一记录。在历史性筛选统计的456篇全文评估报告中，排除了147篇。采用基于GRADE并针对领域调整的框架，对四个经典类别进行确定性评定，并结合设计层面的偏倚风险叙事评估，而非正式的每项研究评分。分裂/融合机制（DRP1、MFF、OPA1、MFN1/2）决定祖细胞命运、调控突触前终端大小并设定抑素B神经元节律（中等）。糖酵解到OXPHOS的转变、少突胶质细胞乳酸耦合、活动依赖性突触ATP以及PGC-1α/mtDNA生物生成贯穿各阶段（中等）。BNIP3L/NIX自噬指导分化，PINK1/Parkin调控突触数量，但髓鞘化和神经递质循环阶段的自噬轴证据仍缺乏（低）。区室化的H₂O₂、MCU依赖的突触ATP以及迁移中的MICU2是教导性的Ca²⁺/氧化还原信号（中等）。原发性线粒体疾病导致发育迟缓、退行性变化、癫痫和白质脑病（中等）；一部分常见神经发育障碍显示出线粒体功能障碍（低）。线粒体功能具有阶段和机制特异性，并依赖于持续的阶段不变稳态功能，强调在选定患者中开展生物标志物分层评估的必要性。注册信息：在提交论文时，已与Open Science Framework（OSF；https://osf.io/h9pxj）进行回顾性注册。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.neuron.2026.01.014": {
       "doi": "10.1016/j.neuron.2026.01.014",
@@ -18403,12 +18455,12 @@
       "title": "What is the real burden of (neuro)inflammation in long COVID?",
       "acquired_at": "2026-12-15T23:40:50",
       "source_title_sha256": "e02b3cec0a19bad583c0dfee63a51cf52d00fd2f82779378b969e47a1fe36446",
-      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "source_abstract": null,
+      "source_abstract_sha256": "4f592370f0863d826e032398e6d6ef8865868d5a85bb3630c0f10a32cd888253",
+      "source_abstract": "abstract",
       "title_zh": "长新冠中（神经）炎症的真实负担是什么？",
-      "abstract_zh": null,
+      "abstract_zh": "神经免疫相互作用与急性COVID-19和长新冠中神经异常的发展广泛相关。近年来，越来越多的研究提出中枢和全身性炎症在这一复杂疾病中起突出作用，但若干关键问题尚未解答。炎症在COVID-19相关神经病理中的因果作用是什么？炎症在大脑中持续多久？中枢和外周免疫机制各在多大程度上参与？这些过程如何改变看似无关的神经疾病的发病率或进展？本综述旨在根据最近的数据，包括在链接中枢和系统性炎症状态与COVID-19中血管功能障碍及神经退行性变方面发挥新兴作用的模式识别受体，对这些问题提供更新的视角。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-16T00:13:32.655044+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.neuron.2026.10.022": {
       "doi": "10.1016/j.neuron.2026.10.022",
@@ -18708,6 +18760,19 @@
       "abstract_zh": "虽然神经科学为人工智能（AI）奠定了基础，但人工智能（包括大型语言模型（LLMs））的最新进展正在改变科学研究方式。本NeuroView探讨了人工智能如何帮助构建“数字大脑”，互操作性的重要性，以及数字大脑如何加速神经科学研究并为下一代人工智能提供启示。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-11T00:07:34.095447+00:00"
+    },
+    "doi:10.1016/j.neuron.2026.11.018": {
+      "doi": "10.1016/j.neuron.2026.11.018",
+      "journal_slug": "neuron",
+      "title": "Three-dimensional interrogation of cell types and instinctive behavior in the periaqueductal gray",
+      "acquired_at": "2026-12-16T23:39:04",
+      "source_title_sha256": "eeb057b0a13e17e874a691de555ce0cdb7f5da1e66b763307aa765723240e850",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "三维解析导水管周围灰质中的细胞类型与本能行为",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/j.tics.2025.09.013": {
       "doi": "10.1016/j.tics.2025.09.013",
@@ -21036,6 +21101,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
+    "doi:10.1016/j.tins.2026.11.005": {
+      "doi": "10.1016/j.tins.2026.11.005",
+      "journal_slug": "trends-in-neurosciences",
+      "title": "The neural basis of face detection",
+      "acquired_at": "2026-12-16T23:42:23",
+      "source_title_sha256": "441c98ed4b111619c763815f7d644df2893f9ecf2679551070731dca95175379",
+      "source_abstract_sha256": "b2198a5af1debfea63457d11edfc434c73b08b4f5f2722a35574b49aec6d4b54",
+      "source_abstract": "abstract",
+      "title_zh": "面部检测的神经基础",
+      "abstract_zh": "面孔传递身份、情绪、注意和意图的信息，因此面部知觉对灵长类动物的社会行为至关重要。面部检测通常被视为面部知觉的首个阶段，并常被认为具有一个单一的神经定位。本文基于自然行为，提出了面部检测的一种替代性功能定义：在整个视野中定位潜在面孔的过程。我们回顾了人类和非人灵长类动物的研究，并根据三个功能标准——对定义面部的信息敏感性、跨越视觉空间的运作以及与行为的联系——评估了候选神经机制。尽管直接研究面部检测神经机制的研究很少，但我们对相关实证证据的回顾为未来研究提供了明确的理论方向。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1016/j.tins.2026.11.006": {
       "doi": "10.1016/j.tins.2026.11.006",
       "journal_slug": "trends-in-neurosciences",
@@ -21087,6 +21165,19 @@
       "abstract_zh": "以瞳孔大小作为唤醒度指标的研究常将其发现归因于去甲肾上腺素的蓝斑核，却忽略了其他神经调节系统。本文简要概述了物种间神经调节物与瞳孔的关系，并认为，超越以去甲肾上腺素为中心的解释对于该领域的理论进展至关重要。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
+    },
+    "doi:10.1016/j.tins.2026.11.010": {
+      "doi": "10.1016/j.tins.2026.11.010",
+      "journal_slug": "trends-in-neurosciences",
+      "title": "Circuit dynamics underlying retrospective and prospective spatial coding in the hippocampus",
+      "acquired_at": "2026-12-16T23:42:23",
+      "source_title_sha256": "c11b2f422b5ef467f85499311a0179617dd14178ac1e68273a3a3eef392f2cbc",
+      "source_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_abstract": null,
+      "title_zh": "海马回顾性与前瞻性空间编码的电路动力学",
+      "abstract_zh": null,
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1016/s0149-7634(26)00189-2": {
       "doi": "10.1016/s0149-7634(26)00189-2",
@@ -38079,6 +38170,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/d41586-026-03667-y": {
+      "doi": "10.1038/d41586-026-03667-y",
+      "journal_slug": "nature",
+      "title": "Menopause can speed up brain ageing — hormone therapy might protect it",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "87b33e1c3b365d2ccf5d7b7e54e8960df1e3a042a0c3da33ca704174a0665b36",
+      "source_abstract_sha256": "457cc8e8285c1715246ee3d14d7e6e19a1a69e26109bd814c6978edbc0e55301",
+      "source_abstract": "abstract",
+      "title_zh": "更年期可能加速大脑衰老——激素疗法可能起到保护作用",
+      "abstract_zh": "研究正在揭示更年期如何影响阿尔茨海默病的进展。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/d41586-026-03668-x": {
       "doi": "10.1038/d41586-026-03668-x",
       "journal_slug": "nature",
@@ -38391,6 +38495,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
     },
+    "doi:10.1038/d41586-026-03719-3": {
+      "doi": "10.1038/d41586-026-03719-3",
+      "journal_slug": "nature",
+      "title": "AI is ‘the end of mathematics as we know it’ — where does the field go next?",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "7d4517b94672e0587d5073a6222cd2d0b8fde19aa28f92d86bb1475ae2847ef8",
+      "source_abstract_sha256": "28f8e9e3617358a4a5ce9b74211681816aab3a4f7765f3de19f6374f9cc85cec",
+      "source_abstract": "abstract",
+      "title_zh": "AI“是我们所熟知的数学的终结”──该领域将走向何方？",
+      "abstract_zh": "数学家们正在为未来做好准备，届时他们的职业可能大多会被机器取代。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/d41586-026-03720-w": {
       "doi": "10.1038/d41586-026-03720-w",
       "journal_slug": "nature",
@@ -38429,6 +38546,19 @@
       "abstract_zh": "发展规划需要建立一个永久性系统，将气候预测与决定基础设施建设的决策相连接。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
+    },
+    "doi:10.1038/d41586-026-03723-7": {
+      "doi": "10.1038/d41586-026-03723-7",
+      "journal_slug": "nature",
+      "title": "Blend public cash and private innovation to unlock drug development",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "0c11241139dff772517ec3b12fb05bf19085c57292422c6ad66be2ec0c61f13f",
+      "source_abstract_sha256": "03b596458dbc5d2291cb879eda20f4d8171b8d957a5a8179a009a548eb3e5116",
+      "source_abstract": "abstract",
+      "title_zh": "整合公共资金与私人创新，推动药物研发",
+      "abstract_zh": "由于行业认为投资风险太高，许多常见健康状况缺乏药物和治疗手段。以下措施将有所帮助。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/d41586-026-03724-6": {
       "doi": "10.1038/d41586-026-03724-6",
@@ -39002,6 +39132,58 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
     },
+    "doi:10.1038/d41586-026-03822-5": {
+      "doi": "10.1038/d41586-026-03822-5",
+      "journal_slug": "nature",
+      "title": "The science on AI consciousness must acknowledge uncertainty",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "a227e8ce1f1e1b34fa775f53704df7d5ba48d07a812e8d08e81436935a2e10f9",
+      "source_abstract_sha256": "826524a54c004d1d72b3830d329424cd687e7c2865d129e95596795c6ab02ba5",
+      "source_abstract": "abstract",
+      "title_zh": "关于 AI 意识的科学必须承认不确定性",
+      "abstract_zh": "致编辑的信",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1038/d41586-026-03823-4": {
+      "doi": "10.1038/d41586-026-03823-4",
+      "journal_slug": "nature",
+      "title": "Submission caps aren’t enough to tackle AI slop",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "ea2aaf9e6f6b0af633da68cafb4f57eaaf866bfd1180cd2605d97387de9ebd42",
+      "source_abstract_sha256": "826524a54c004d1d72b3830d329424cd687e7c2865d129e95596795c6ab02ba5",
+      "source_abstract": "abstract",
+      "title_zh": "投稿上限不足以应对人工智能垃圾内容",
+      "abstract_zh": "致编辑信",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1038/d41586-026-03824-3": {
+      "doi": "10.1038/d41586-026-03824-3",
+      "journal_slug": "nature",
+      "title": "Fight AI slop without punishing legitimate researchers",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "b940519393a8f471424dd9582d8c6998f5497c3533516b4fdc61675155112374",
+      "source_abstract_sha256": "826524a54c004d1d72b3830d329424cd687e7c2865d129e95596795c6ab02ba5",
+      "source_abstract": "abstract",
+      "title_zh": "在不惩罚合法研究人员的情况下抵制 AI 低质内容",
+      "abstract_zh": "致编辑信",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1038/d41586-026-03825-2": {
+      "doi": "10.1038/d41586-026-03825-2",
+      "journal_slug": "nature",
+      "title": "Himalayan disasters demand biodiversity conservation across borders",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "5b4ae298f3e8e3403d319a4f1eb5654fb22f34dac959bef63eb9532bd64c72c7",
+      "source_abstract_sha256": "826524a54c004d1d72b3830d329424cd687e7c2865d129e95596795c6ab02ba5",
+      "source_abstract": "abstract",
+      "title_zh": "喜马拉雅灾害呼吁跨境生物多样性保护",
+      "abstract_zh": "致编辑的信",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/d41586-026-03827-0": {
       "doi": "10.1038/d41586-026-03827-0",
       "journal_slug": "nature",
@@ -39014,6 +39196,19 @@
       "abstract_zh": "《自然》杂志记者詹姆斯·迪宁（James Dinneen）回顾了自2009年以来第一次崩溃的国际气候峰会。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
+    },
+    "doi:10.1038/d41586-026-03829-y": {
+      "doi": "10.1038/d41586-026-03829-y",
+      "journal_slug": "nature",
+      "title": "Pakistani astronaut to become first foreign visitor to China’s space station",
+      "acquired_at": "2026-12-16T23:43:06",
+      "source_title_sha256": "5ac247cfb64b8acf0b9371c5aaa1f0d761124be94bc2795944b098a8a23081e9",
+      "source_abstract_sha256": "d99922fa8d6a244eea163253a376a37450e6ddc245168a7d466d16b8c8b7d573",
+      "source_abstract": "abstract",
+      "title_zh": "巴基斯坦宇航员将成为访问中国空间站的首位外国访客",
+      "abstract_zh": "穆罕默德·泽尚·阿里（Muhammad Zeeshan Ali）本周将乘坐中国航天器前往天宫模块。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s41380-026-03624-1": {
       "doi": "10.1038/s41380-026-03624-1",
@@ -42992,6 +43187,19 @@
       "abstract_zh": "孕期母体免疫激活被认为是产前炎症暴露与自闭症发病机制之间的一种关联机制。尽管前期研究和流行病学研究提示母体炎症和感染可能发挥作用，但基于人群的队列研究结果并不一致。本研究考察了多种产前炎症暴露与自闭症特质之间的关联，并考虑了普通儿童人群中的基因—环境相互作用。我们利用荷兰人群基础妊娠队列Generation R中的5075对母子队列数据。产前炎症暴露包括：1）母体血清细胞因子；2）C反应蛋白；3）妊娠期间自我报告的发热；4）母体C反应蛋白多基因评分；以及5）脐血中C反应蛋白甲基化评分。儿童自闭症特质使用社会反应量表于平均6岁和13岁时进行测量。采用线性混合模型，在调整母体、儿童和技术协变量后估计关联。交互项检验儿童自闭症多基因评分是否调节这些关联。未发现产前炎症暴露与自闭症特质之间存在具有实质意义的关联，无论是作为连续变量，还是超过临床阈值时。未发现产前炎症暴露与儿童自闭症多基因评分之间存在影响自闭症特质的交互作用。研究结果提示，母体炎症的典型波动不太可能是将产前环境与自闭症风险关联起来的主要途径。这些结果应在亚临床免疫差异的背景下解读，并不排除在免疫激活更严重的临床人群中存在关联。我们未发现基因—环境相互作用会带来额外的自闭症特质风险。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1038/s41380-026-03989-3": {
+      "doi": "10.1038/s41380-026-03989-3",
+      "journal_slug": "molecular-psychiatry",
+      "title": "Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats",
+      "acquired_at": "2026-12-16T23:45:08",
+      "source_title_sha256": "9d07038c70167be0c57720b3df8250c71d4a537f180720f94989aa40de4e26a1",
+      "source_abstract_sha256": "ec3ce9c60561f9d13bb8822210d912a2db902b4f2ea88889d99fa9d690002b07",
+      "source_abstract": "abstract",
+      "title_zh": "产前应激通过后代大鼠腹侧海马中内啡肽样肽2受体的表观遗传抑制诱发抑郁样行为",
+      "abstract_zh": "产前应激（PS）已被确认为日后发生抑郁及其他情绪障碍的重要环境风险因素。本研究探讨大鼠后代中PS诱发的抑郁样行为分子机制，重点研究腹侧海马中的内啡肽样肽2受体（GALR2）。行为评估显示，暴露于PS的雄性后代出现抑郁典型症状，包括快感缺失、行为绝望和焦虑样行为增加。分子分析显示，腹侧海马中GALR2 mRNA和蛋白表达显著下调，而内侧前额叶皮层则无此变化。这一下调与抑郁行为的严重程度显著相关，并与GALR2启动子区域DNA甲基化增加有关。甲基化升高与DNA甲基转移酶DNMT1和DNMT3b的活性增强及启动子结合相关。功能实验表明，GALR2敲低诱发抑郁样行为，而其药物激活则缓解该行为。值得注意的是，DNA甲基化抑制剂5-脱氧-2′-胞嘧啶核苷（5-aza-dC）治疗恢复了PS大鼠的GALR2表达并改善行为结局，该效应可被GALR2拮抗剂逆转。这些发现提示，PS会导致腹侧海马中GALR2持续的表观遗传抑制，从而导致抑郁样表型。针对GALR2甲基化可能成为应激相关情绪障碍的一种有前景的治疗策略。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s41380-026-03991-9": {
       "doi": "10.1038/s41380-026-03991-9",
@@ -47035,6 +47243,19 @@
       "abstract_zh": "单个神经元编码可预测的时间关系，这些关系支配着人类海马中重复视觉序列表征的存储方式。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1038/s41583-026-01129-y": {
+      "doi": "10.1038/s41583-026-01129-y",
+      "journal_slug": "nature-reviews-neuroscience",
+      "title": "A new role for FEZF2",
+      "acquired_at": "2026-12-16T23:43:41",
+      "source_title_sha256": "1f1b52f41e5f2145030a7acc75e5b2baca4d87d09f69f69d66046feaf80b1537",
+      "source_abstract_sha256": "77c7666d124a01431ca8f04d675de3661af494db5d0cd966e5950a150b061be2",
+      "source_abstract": "abstract",
+      "title_zh": "FEZF2 的新角色",
+      "abstract_zh": "身份基因 Fezf2 在出生后皮层中被重新利用，以介导针对锥体细胞的抑制性输入的活动依赖且细胞类型特异性控制。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s41586-025-09064-1": {
       "doi": "10.1038/s41586-025-09064-1",
@@ -54579,15 +54800,15 @@
     "doi:10.1038/s41586-026-11336-3": {
       "doi": "10.1038/s41586-026-11336-3",
       "journal_slug": "nature",
-      "title": "Opportunistically Detecting Signs of Hypertension on a Consumer Smartwatch",
+      "title": "Opportunistically detecting signs of hypertension on a consumer smartwatch",
       "acquired_at": "2026-12-08T23:42:56",
-      "source_title_sha256": "aa0aba1a3f3cbd5a8c517c48af14f41e35c6ab7b288ad9f4e7d803ae3695b32d",
-      "source_abstract_sha256": "e13de412c343e08b53e4bcf10ea582cd77f53fcb689da08f39e149bc9980bfa4",
+      "source_title_sha256": "0b7eb02b38820b73084e8af73949edb2d5ea4f2055f4ea82b3686ac869b1f795",
+      "source_abstract_sha256": "e415aa8c52e5d2350a20d3b7a2c1afcfaaebee8c2a7a0577c43eaf1b8e7199fe",
       "source_abstract": "abstract",
-      "title_zh": "利用消费级智能手表机会性检测高血压迹象",
-      "abstract_zh": "高血压是一种沉默的杀手，超过一半的受影响成年人并不知悉自身病情1,2。缺乏意识是一个主要担忧，因为早期干预对于预防重大不良心血管事件至关重要3,4。本文表明，在不使用任何袖带校准的情况下，将人工智能（AI）应用于广泛可得的消费级智能手表记录的多模态波形（光容积脉搏波和加速度测量，AI-PPG-ACC-HTN），能够以与现有临床框架中传统袖带式血压（BP）设备相当的准确率检测高血压。我们在一项前瞻性多中心研究中对196名无已知心血管疾病且未服用抗高血压药物的多样化参与者进行了AI-PPG-ACC-HTN的验证，参考标准为24小时动态血压监测。在7天的真实世界监测期间，AI-PPG-ACC-HTN检测高血压的灵敏度为65.8%（95% CI，54.0%-76.3%），特异性为90.0%（95% CI，83.2%-94.7%），阳性预测值（PPV）为80.6%（95% CI，68.6%-89.6%）。相比之下，初诊办公室血压筛查的灵敏度为55.3%（95% CI，43.4%-66.7%），特异性为90.0%（95% CI，83.2%-94.7%），PPV为77.8%（95% CI，64.4%-88.0%）。这些结果表明，消费级智能手表可引导有风险人群接受临床评估并通过已确立的袖带式方法进行确诊，从而为人群层面的机会性高血压筛查提供机会，为应对这一重大公共卫生挑战提供了一种便捷工具。",
+      "title_zh": "利用消费级智能手表机会式检测高血压迹象",
+      "abstract_zh": "摘要 高血压是“沉默的杀手”，超过一半受影响的成年人不知悉自身病情 1,2。这种缺乏知晓的情况令人十分担忧，因为早期干预对于预防不良心血管事件至关重要 3,4。本文表明，将人工智能（AI）应用于广泛可得的消费级智能手表上记录的多模态波形（光容积脉搏波和加速度测量）（AI-PPG-ACC-HTN），无需袖带校准，即可检测高血压，其准确率可与现有临床框架中的传统袖带式血压（BP）设备相当。我们在一项前瞻性多中心研究中对 196 名未知心血管疾病且未服用抗高血压药物的多样化参与者进行了验证，参照金标准 24 小时动态血压监测。在 7 天的真实世界监测期间，AI-PPG-ACC-HTN 检测高血压的灵敏度为 65.8%（95% 置信区间 [CI] 54.0–76.3%），特异度为 90.0%（95% CI 83.2–94.7%），阳性预测值（PPV）为 80.6%（95% CI 68.6–89.6%）。相比之下，初诊诊室血压筛查的灵敏度为 55.3%（95% CI 43.4–66.7%），特异度为 90.0%（95% CI 83.2–94.7%），PPV 为 77.8%（95% CI 64.4–88.0%）。这些结果表明，消费级智能手表有机会通过提示高危个体进行临床评估并采用既定袖带式方法进行确诊，从而促进人群水平的机会式高血压筛查，为应对这一重要公共卫生挑战提供一种可及的工具。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s41586-026-11337-2": {
       "doi": "10.1038/s41586-026-11337-2",
@@ -54673,12 +54894,12 @@
       "title": "Efficient catalyst-controlled C–H arylation of arenes",
       "acquired_at": "2026-12-08T23:42:56",
       "source_title_sha256": "82c8aa7541f0be075578d4d061033d561d43303e8eb3338df4dcb75cbb2e39a0",
-      "source_abstract_sha256": "68149f53efa733b97c1184a2efa752ee86f5d2bc776dd64a8529345ec309de1a",
+      "source_abstract_sha256": "eb7e458fd4d88775ac6cddb1d9fe1c4abe5644260c67c47288413fcb435a5719",
       "source_abstract": "abstract",
-      "title_zh": "高效催化剂控制的芳烃C–H偶联反应",
-      "abstract_zh": "芳烃中C–H键的直接偶联反应提供了广泛使用的偶联反应的精简替代方案。然而，天然底物缺乏通常提供反应性并控制反应位点的预安装官能团。因此，尽管长期以来有兴趣直接将C–H键作为反应位点参与，设计能够在多种底物类别中实现高产率并同时控制位点选择性的通用催化剂仍然是一项挑战。这里我们表明，在原型钯羧酸盐催化位点周围构建的微环境可以为位阻暴露的C–H部位的直接偶联反应提供高选择性，而使用先进的钯(II)前催化剂和定制的二元碘磺盐试剂实现了高效率的选择性芳基转移。该体系适用于从富电子到缺电子芳烃的范围，而电中性苯（通常是C–H偶联反应中的挑战）则发生连续的位阻控制偶联反应，产生官能化的多芳基化合物。此外，除了消除预官能化底物的需求之外，温和条件使直接后期C–H偶联反应以及安装通常在传统偶联催化中具有反应性的官能团（如三氟磺酸酯、碘化物和硼酸酯）或对碱性条件敏感的官能团（如N-羟基琥珀酰亚胺酯）的芳基基团成为可能。结果强调了钯催化直接C–H偶联反应的独特合成价值，并展示了一个有助于实现高产率和位点选择性控制的催化剂平台。",
+      "title_zh": "催化剂控制的芳烃C–H芳基化的高效方法",
+      "abstract_zh": "摘要 芳烃C–H键的直接芳基化可作为广泛使用的偶联反应的一种简化替代方法。然而，本底原料缺乏通常提供反应性并控制反应位点的预安装官能团。因此，尽管长期以来对直接将C–H键用作反应位点的研究持续关注，但设计能够在多种底物类别中获得高产率并控制位点选择性的通用催化剂仍然是一个挑战。这里我们表明，在原型钯羧酸盐催化位点周围构建的微环境可以为位阻较小的C–H位点的直接芳基化提供高选择性，而高效率则通过先进的钯(II)前驱催化剂和用于选择性芳基转移的定制日铵试剂实现。该系统的应用范围从富电子到缺电子芳烃，而对于C–H芳基化中常具有挑战性的中性电子苯，则发生连续的位阻控制芳基化，得到官能化多芳基化合物。除消除了对预官能化底物的需求之外，温和的条件使直接后期C–H芳基化以及引入通常在传统偶联催化中活性（如三氟甲烷磺酸酯、碘化物和硼酸酯）或对碱性条件敏感（如N-羟基琥珀酰亚胺酯）的官能团的芳基基团成为可能。结果强调了钯催化直接C–H芳基化反应的独特合成价值，并展示了一个便于高产率和位点选择性控制的催化剂平台。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s41586-026-11399-2": {
       "doi": "10.1038/s41586-026-11399-2",
@@ -57371,6 +57592,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-10T00:01:50.866694+00:00"
     },
+    "doi:10.1038/s41593-026-02526-3": {
+      "doi": "10.1038/s41593-026-02526-3",
+      "journal_slug": "nature-neuroscience",
+      "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
+      "acquired_at": "2026-12-16T23:43:31",
+      "source_title_sha256": "3c026f5d85a034cc525458ded4dd6be66a276a95e9145d82a93ee6d2630c1b2e",
+      "source_abstract_sha256": "5c7b4351e4f1f2421404ebb3c5dc03ac6b6dbdb9f9d7c82d23174dd360e9898e",
+      "source_abstract": "abstract",
+      "title_zh": "生成式因果检验桥接了数据驱动模型与语言神经科学中的科学理论",
+      "abstract_zh": "摘要 来自大型语言模型（LLM）的表征对于预测语言刺激引发的血氧水平依赖型功能磁共振成像（BOLD fMRI）反应非常有效。然而，这些表征大多不透明——尚不清楚语言刺激的哪些特征驱动了各脑区的反应。这里我们提出了生成式因果检验（GCT），这是一个方法学框架，它从预测模型中生成简洁的自然语言解释来阐释大脑中的语言选择性，然后利用LLM生成的刺激在后续实验中对这些解释进行检验。该方法成功解释了单个体素和皮质感兴趣区域（ROI）层面的选择性，包括前额叶皮层中新发现的微型ROI。我们表明，解释准确性与底层预测模型的预测能力和稳定性密切相关。最后，我们表明GCT可以解剖具有相似功能选择性的脑区之间的细微差别。这些结果表明，LLM可以用于弥合数据驱动模型与正式科学假设之间日益扩大的差距。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/s41593-026-02528-1": {
       "doi": "10.1038/s41593-026-02528-1",
       "journal_slug": "nature-neuroscience",
@@ -58749,6 +58983,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-16T00:13:32.655044+00:00"
     },
+    "doi:10.1038/s42256-026-01344-3": {
+      "doi": "10.1038/s42256-026-01344-3",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+      "acquired_at": "2026-12-16T23:43:23",
+      "source_title_sha256": "db10d613ed71dbdb5873f1a173db531d72a5341df67ed850d414b3f21b44ff47",
+      "source_abstract_sha256": "ccaac00750185cf4d1df8b111f969adf497e9a54d34bcaa83528c3afbf992aaf",
+      "source_abstract": "abstract",
+      "title_zh": "从隐式学习到显式结构约束，实现高效蛋白质语言建模",
+      "abstract_zh": "蛋白质语言模型通常在大型序列语料库上进行预训练，但无指导的目标在学习长程结构依赖性方面可能效率低下。在此，我们引入了ProteinSage，这是一种目标层级的结构约束预训练框架，利用AFDB预测的残基邻近性先验进行训练，而推理时仅需要序列输入。ProteinSage结合了结构引导的掩码（针对空间邻近但序列遥远的残基）与结构因果学习（用于预测方向性残基对依赖性）。在结构感知和一般蛋白质基准测试中，ProteinSage在显著减少训练数据和计算量的同时，实现了具有竞争力或更好的性能。我们还将其应用于宏基因组规模的跨膜蛋白筛选，并优先筛选出六种缺乏先前表征的视蛋白样候选物，这些候选物经验证为光驱动质子泵。综上所述，我们的工作表明，将预测的结构先验直接编码到预训练目标中，可以提高蛋白质语言模型的效率和可迁移性，而无需在推理时输入结构信息。Lingdong Shen等人提出了一种名为ProteinSage的蛋白质语言模型，该模型在预训练过程中整合预测的结构关系。该方法改善了结构表征和效率，从而实现了经实验验证的视蛋白的仅序列发现。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/s42256-026-01345-2": {
       "doi": "10.1038/s42256-026-01345-2",
       "journal_slug": "nature-machine-intelligence",
@@ -58775,6 +59022,19 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1038/s42256-026-01348-z": {
+      "doi": "10.1038/s42256-026-01348-z",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
+      "acquired_at": "2026-12-16T23:43:23",
+      "source_title_sha256": "e57711606b62b709f071bec0008bf352ca5490916ea344aa419c0317fc102adc",
+      "source_abstract_sha256": "385646fa69e89700c26f0af5d708c1d5b26fb566fe28452b9b4415a6eb67f247",
+      "source_abstract": "abstract",
+      "title_zh": "基于时序力门控编码和专家字典网络的 AeroACE 实现无人机控制",
+      "abstract_zh": "在湍流风力条件下控制复杂环境中的无人驾驶飞行器仍然是一个巨大的挑战。传统方法和基于学习的方法往往难以在快速变化的环境中保持稳定性，并且泛化能力有限。为应对这一挑战，我们提出了 AeroACE，这是一种旨在在湍流条件下增强敏捷性和精度的控制算法。AeroACE 将力门控循环单元与专家字典相结合，两者协同工作。力门控循环单元作为时序编码器，从嘈杂的测量值中生成强健的状态表示。它采用受力波动驱动的物理启发门控机制，能够有效捕捉时序动态。得到的状态表示随后用于查询专家字典，这是一个保存训练场景中成功飞行经验的知识库。该机制通过检索相关过去经验，实现快速且准确的外力预测和飞行控制。通过结合这两个组件，AeroACE 能够对高度动态的条件进行实时适应。理论分析通过建立力预测误差的上界以及闭环系统的条件输入状态稳定性结果，进一步支持了该方法。广泛实验在仿真环境和不同风力干扰下的真实无人机上进行，结果表明 AeroACE 优于传统方法和基于学习的方法，与最先进的算法相比，在仿真和真实环境中的平均跟踪误差均降低了 40% 以上，凸显了其鲁棒性和实际应用价值。Zhou 等人提出了 AeroACE，这是一种基于力门控时序编码及其对应训练环境字典和最优网络参数的无人机控制方法。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1038/s42256-026-01349-y": {
       "doi": "10.1038/s42256-026-01349-y",
       "journal_slug": "nature-machine-intelligence",
@@ -58787,6 +59047,19 @@
       "abstract_zh": "《自然-机器智能》期刊提供了期刊名称，但未提供摘要。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-11-19T00:01:45.422822+00:00"
+    },
+    "doi:10.1038/s42256-026-01350-5": {
+      "doi": "10.1038/s42256-026-01350-5",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "acquired_at": "2026-12-16T23:43:23",
+      "source_title_sha256": "6f8d835b94769c671334c3ed3a1a0d328333a5dffa522353ce486bc97a103112",
+      "source_abstract_sha256": "203e5a8424ef944e2b7cc96f99230756955a1af1b8667b592ed2935e540cc8e7",
+      "source_abstract": "abstract",
+      "title_zh": "通过自主发展和演进实现代理技能的累积创建",
+      "abstract_zh": "摘要 现代科学研究要求在不断扩大的专业工具生态系统中具备流畅的使用能力，这些工具涵盖数据库、仿真软件、机器学习模型以及自主实验平台。大语言模型（LLM）代理为实现此类流畅性提供了有前途的途径，但在当前的“LLM + 工具使用”范式下，它们依赖于预定义工具或早期工具生成，限制了其在复杂科学任务中的适应性和可扩展性。在此，我们引入CASCADE，这是一个自我演进的代理框架，代表了从“LLM + 工具使用”向“LLM + 技能获取”转型的早期实例。CASCADE通过两项元技能使代理能够掌握复杂的外部工具并将知识编码化：通过网络搜索、代码提取和记忆利用进行的持续学习；以及通过内省、知识图探索等进行的自我反思。在由116项材料科学和化学研究任务组成的基准SciSkillBench上，即使不使用记忆，CASCADE在GPT-5上也能实现94.5%的成功率，而使用相同LLM骨架的Codex和OpenClaw分别为85.3%和82.8%。启用记忆后，技能在多次运行中累积，并可在不同模型间重复或相关任务中复用：GPT-4.1-mini从GPT-5构建的记忆中检索的成功率从72.8%提高到96.6%。我们展示了其在计算分析、自主实验室实验和复现已发表结果方面的实际应用。通过人机协作，CASCADE累积了可在代理和科学家间共享的可执行技能，迈向可扩展的人工智能辅助科学研究。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s42256-026-01351-4": {
       "doi": "10.1038/s42256-026-01351-4",
@@ -58813,6 +59086,32 @@
       "abstract_zh": "该条目提供了期刊名称《自然机器智能》，但未提供摘要。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
+    },
+    "doi:10.1038/s42256-026-01355-0": {
+      "doi": "10.1038/s42256-026-01355-0",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+      "acquired_at": "2026-12-16T23:43:23",
+      "source_title_sha256": "95f0f79f8ab5aae307f1d0cf94e82102ab8f327bfc5ad58669af8bd97f95f65e",
+      "source_abstract_sha256": "0cf2346ca9e587ba6b83462abbfdd2386fac218b6f3635bae3586fa7873cdb93",
+      "source_abstract": "abstract",
+      "title_zh": "将大语言模型作为研究对象的可重复经验性研究的方法学指南",
+      "abstract_zh": "将大语言模型（LLM）作为研究对象（LLM 作为受试者的研究）的经验性研究，越来越多地用于研究模型的响应模式、能力及其在各学科中的影响。然而，对这类证据的质量和可重复性产生了担忧，部分原因在于可疑的研究行为，例如选择性报告最佳结果，或迭代修改提示词直到获得所需输出（即提示词操纵）。这引发了一个问题：LLM 作为受试者的研究应如何设计、分析和报告，以产生有效且可重复的证据？本文认为，行为科学与统计学中的方法学标准可以系统地加以调整。我们综合了跨学科的最佳实践，并针对 LLM 作为受试者研究面临的特定挑战进行了调整。作为一个跨学科联盟，我们提出以下指南：（1）研究设计与操作化；（2）统计分析与功效分析；（3）预注册与报告。关键建议包括：将模型选择、配置和提示词视为设计选择；基于独立提示词而非重复输出进行统计推断；预注册一系列条件而非单一配置。采用这些指南可以加强有效推断、可重复性，以及对经验性 LLM 作为受试者研究的信心。Ontrup、Aksoy 及其同事为 LLM 作为受试者研究提出了方法学指南，将行为科学与统计学中的标准加以调整，以提高推断的可重复性和质量。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1038/s42256-026-01357-y": {
+      "doi": "10.1038/s42256-026-01357-y",
+      "journal_slug": "nature-machine-intelligence",
+      "title": "Soft yet effective robots via holistic co-design",
+      "acquired_at": "2026-12-16T23:43:23",
+      "source_title_sha256": "4e7f05b5fb891789cccfcecaad1e1161637f31895145799c505897c03924cfa0",
+      "source_abstract_sha256": "556029ae3eebc143e9c0448d90ce708f266ed65ce67a4139fea3eb485929cdab",
+      "source_abstract": "abstract",
+      "title_zh": "整体共同设计打造既柔软又高效的机器人",
+      "abstract_zh": "软体机器人凭借其材料柔顺性带来固有安全性，可与人类或脆弱环境无缝交互。尽管取得了进展，该领域仍难以平衡任务特定性能与耐用性和可制造性等更广泛的因素——我们发现，这种困难因传统的顺序设计过程及其缺乏反馈机制而更加突出。本文回顾了新兴的共同设计方法，这些方法同时优化软体机器人的身体和大脑，从而发现高度针对特定任务的非传统设计。其采用受狭义目标、模拟与实际性能之间的差距以及计算成本的限制。为应对这些挑战，我们提出了一个整体共同设计框架，该框架纳入更广泛的设计价值，通过真实世界原型制作改进评估，并利用代理指标和基于模型的控制策略提高效率。最后，我们概述了设计先验和指标、AI辅助评估以及在计算优化与物理测试、安全性与性能之间取得平衡的研究优先事项。本观点中，Stölzle 等人阐述了软体机器人如何通过评估、原型制作和共同设计实现更好的性能设计。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1038/s42256-026-01358-x": {
       "doi": "10.1038/s42256-026-01358-x",
@@ -61836,12 +62135,12 @@
       "title": "TREM2: friend or foe in glioma?",
       "acquired_at": "2026-10-28T21:16:48",
       "source_title_sha256": "19f3c24a887c3a37b616b037c3e2b52b7b96318c1482ffa0c4d4be9e3a9c1b07",
-      "source_abstract_sha256": "a945e5e0f0b92bb7722505bfb0af2c49f5ce5385545f490e8d12e240fd387984",
+      "source_abstract_sha256": "afbade7eb6aef3a250d9ef53cabe8afb1bccc35765b606a01b318ee4d62c8a36",
       "source_abstract": "abstract",
       "title_zh": "TREM2：胶质瘤中的朋友还是敌人？",
-      "abstract_zh": "摘要：表达在髓系细胞上的触发受体2（TREM2）是一个神经免疫信号枢纽，参与微胶质细胞吞噬、趋化和炎症等关键细胞过程。TREM2失调已与多种疾病相关，尤其是在神经退行性疾病和癌症的先天免疫反应中。TREM2通路在阿尔茨海默病中调控微胶质细胞表型转变，并在调节肿瘤相关巨噬细胞的细胞毒活性方面发挥重要作用。然而，TREM2的功能可能取决于实验参数和疾病背景。鉴于其在相关疾病中的复杂作用以及大脑肿瘤中髓系细胞主导的微环境，TREM2已成为深入理解中枢神经系统恶性肿瘤神经免疫贡献的重要因素。本综述对TREM2在胶质瘤中的争议功能进行批判性评估，分析可能导致不同发现的实验和生物学变量，并概述未来研究的重要考量。",
-      "translation_model": "openai/gpt-oss-20b",
-      "translated_at": "2026-10-28T23:36:08.853613+00:00"
+      "abstract_zh": "摘要 触发性表达于髓系细胞受体2（TREM2）是神经免疫信号枢纽，参与包括小胶质细胞吞噬作用、趋化作用和炎症在内的关键细胞过程。TREM2失调已被证实与多种疾病相关，尤其是在神经退行性疾病和癌症的先天免疫反应中。TREM2通路在调控阿尔茨海默病中小胶质细胞表型转变以及肿瘤相关巨噬细胞调节细胞毒活性的能力方面发挥重要作用。然而，TREM2的作用可能取决于实验参数和疾病背景。由于其在相关疾病中的复杂作用以及脑肿瘤中以髓系细胞为主的微环境，TREM2已成为更好地理解神经免疫对中枢神经系统恶性肿瘤贡献的关键参与者。本综述批判性地评估了TREM2在胶质瘤中争议的功能，分析了可能导致研究结果不一致的实验和生物学变量，并概述了未来研究的重要考虑因素。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1093/brain/awag370": {
       "doi": "10.1093/brain/awag370",
@@ -62408,12 +62707,12 @@
       "title": "Hypothalamic delivery of self-assembled Ampkα1 siRNA via host extracellular vesicles treats obesity",
       "acquired_at": "2026-12-08T23:45:18",
       "source_title_sha256": "9e826fde681e3fd575ef125784d147efc4b50bc878568b1bae23a97f878d747d",
-      "source_abstract_sha256": "c0bce299132afd1b5e022caa670ab00fd56a0766275dfe2c171f804225f41ae7",
+      "source_abstract_sha256": "4cb9cf76f2ab2e281052eb2ac58bea63fda024b1adb20ccc4f8d9b2375f21329",
       "source_abstract": "abstract",
-      "title_zh": "通过宿主胞外囊泡递送自我组装的Ampkα1 siRNA至下丘脑治疗肥胖",
-      "abstract_zh": "摘要 肥胖仍然是一个重大的全球健康问题，其特征是复杂的病理生理和严重的代谢并发症。在腹内侧下丘脑（VMH）的类固醇生成因子1（SF1）神经元中抑制AMP激活蛋白激酶α1（Ampkα1）的表达，通过依赖uncoupling protein 1（UCP1）的棕色脂肪组织（BAT）产热，在不依赖进食的情况下促进抗肥胖。尽管RNA干扰（RNAi）能够精确调控此类靶点，但核酸疗法在神经系统应用方面的转化一直受到体内递送效率低下、血脑屏障（BBB）穿透性差以及脱靶毒性的制约。在此，我们报告了一种非病毒RNA干扰策略，将针对下丘脑Ampkα1的小干扰RNA（siRNA）与利用宿主组织作为体内生物发生器的组织工程平台相结合。通过利用源自宿主组织的小胞外囊泡（sEVs），我们的方法在实现大脑基因沉默的同时，绕过了常规递送系统的局限性。值得注意的是，该策略主要抑制了C57BL/6J小鼠VMH中SF1神经元的Ampkα1，从而刺激BAT产热和代谢激活，且脱靶影响最小，未检测到明显不良反应——从而实现了一种不依赖进食的强效抗肥胖干预。此外，为了避免常规基因载体的多次给药，我们设计了小环质粒，实现了持久的siRNA表达，单次剂量即可导致超过一周的显著体重下降。总体而言，我们的研究建立了一种安全、持久且有效的siRNA递送范式，将其定位为下一代RNAi治疗药物，用于解决肥胖及相关代谢疾病。",
+      "title_zh": "经宿主细胞外囊泡递送自组装Ampkα1 siRNA至下丘脑治疗肥胖",
+      "abstract_zh": "摘要 肥胖仍然是一个重大的全球健康问题，其特征是复杂的病理生理学和严重的代谢并发症。在腹内侧下丘脑的类固醇生成因子1神经元中遗传抑制5′AMP激活的蛋白激酶α1（Ampkα1），可通过解偶联蛋白1激活棕色脂肪组织产热，从而在不依赖摄食的情况下促进抗肥胖性。尽管RNA干扰可实现对这些靶点的精准调控，但寡核苷酸疗法在神经应用中的转化一直受到体内递送效率低下、血脑屏障穿透能力差以及脱靶毒性的阻碍。在此，我们报道了一种非病毒RNA干扰策略，将针对下丘脑Ampkα1的小干扰RNA与一种利用宿主组织作为体内生物发生器的组织工程平台相结合。通过利用源自宿主组织的小细胞外囊泡，我们的方法在实现脑内基因沉默的同时，绕过了常规递送系统的局限性。值得注意的是，该策略主要抑制了C57BL/6J小鼠腹内侧下丘脑类固醇生成因子1神经元中的Ampkα1，刺激棕色脂肪组织产热和代谢激活，具有极小的脱靶效应且未检测到明显不良反应，从而实现了有效的、不依赖摄食的抗肥胖干预。此外，为了避免反复给药常规基因载体，我们设计了小环质粒，实现了小干扰RNA的持续表达，单次给药后体重在超过一周的时间内显著减轻。总的来说，我们的发现确立了一种安全、持久且有效的小干扰RNA递送范式，将其定位为解决肥胖及相关代谢疾病的下一代RNA干扰治疗方法。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "translated_at": "2026-12-09T00:29:33.092932+00:00"
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1093/brain/awag417": {
       "doi": "10.1093/brain/awag417",
@@ -62545,6 +62844,32 @@
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-09T00:29:33.092932+00:00"
     },
+    "doi:10.1093/brain/awag429": {
+      "doi": "10.1093/brain/awag429",
+      "journal_slug": "brain",
+      "title": "Five-year benefit of bilateral lenadogene nolparvovec gene therapy for Leber hereditary optic neuropathy",
+      "acquired_at": "2026-12-16T23:44:58",
+      "source_title_sha256": "eaa7b9d55ea8cff602feb3b6fe9ce46deba518ca764daa698d68337730caaa8b",
+      "source_abstract_sha256": "d7e4acccf17f082b00986a1f87cc36d7fed8d4a1eddd6a5cd2968cc5a37d539e",
+      "source_abstract": "abstract",
+      "title_zh": "经颅基因治疗莱伯遗传性视神经病变的五年疗效：双侧雷纳多吉诺帕尔沃韦治疗",
+      "abstract_zh": "摘要 雷纳多吉诺帕尔沃韦（lenadogene nolparvovec）是一种基于AAV2的基因疗法，用于治疗携带m.11778G>A MT-ND4变异的莱伯遗传性视神经病变患者。REFLECT（NCT03293524）是一项随机、双盲、安慰剂对照的III期研究，旨在评估双侧雷纳多吉诺帕尔沃韦注射的疗效和安全性。首先受影响的眼接受雷纳多吉诺帕尔沃韦治疗；另一眼随机接受雷纳多吉诺帕尔沃韦或安慰剂注射。现呈现5年的最终数据。共有48名患者接受双侧治疗，50名接受单侧治疗。双侧治疗患者从视力最低点到5年，首次受影响眼和第二次受影响眼的最佳矫正视力平均改善分别为-0.38（+19 ETDRS字母）和-0.35（+18字母）LogMAR；单侧治疗患者分别为-0.40（+20字母）和-0.28（+14字母）LogMAR。5年时，75.0%的双侧治疗患者和60.0%的单侧治疗患者至少一只眼出现临床相关的视力恢复。与基线相比，患者在第5年在视觉相关生活质量方面（由VFQ-25综合评分及大多数子量表评分测量）表现出临床意义重大的改善。总体而言，雷纳多吉诺帕尔沃韦的安全性良好；接受雷纳多吉诺帕尔沃韦眼的眼内炎症事件通常较轻，经常规治疗可缓解，双侧和单侧治疗患者的发病率及特征相似。5年的获益/风险比得到证实。与单侧给药相比，双侧给药提供了额外获益。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1093/brain/awag430": {
+      "doi": "10.1093/brain/awag430",
+      "journal_slug": "brain",
+      "title": "A 5′ untranslated region CGG expansion in\n                    <i>TBC1D7</i>\n                    causes oculopharyngodistal myopathy",
+      "acquired_at": "2026-12-16T23:44:58",
+      "source_title_sha256": "3d87f238363dcfc8c179b23e274ceadf60d417ddecd8523af66ec0c57b9cee5c",
+      "source_abstract_sha256": "0d919889d637bfb057612946525a05238ef49991b4ed4d7c6962592c832d1e2d",
+      "source_abstract": "abstract",
+      "title_zh": "TBC1D7 5′ 非翻译区CGG扩增导致眼咽远端肌病",
+      "abstract_zh": "摘要 眼咽远端肌病（OPDM）是一组罕见的遗传性肌病，特征为上睑下垂、外眼肌瘫痪、面部、咽部及远端四肢无力，且肌肉活检通常见边缘泡和核内包涵体。已知六个基因5′ UTR的杂合CCG-CGG重复扩增可导致OPDM，但仅ABCD3已在欧洲血统个体中描述。本研究发现，在四个无关家族（欧洲和混血种）中，6名患者的TBC1D7 5′ UTR存在杂合CGG扩增，重复单元数为87至160个，证实该重复位点为OPDM的新致病原因。人群规模长读长测序数据集显示，TBC1D7重复位点在非患者中高度多态——这是致病性重复位点新近认识的特征——多数等位基因含有非扩增或仅轻微扩增的CAGCGG序列，而所有致病等位基因均由扩增的纯CGG重复组成。我们还研究了该重复位点的表观遗传调控和重复长度变异，发现CGG重复甲基化可能是一名携带大重复扩增但未表现的非患者中观察到的不完全外显的合理机制，而在患者中重复未甲基化。患者来源成纤维细胞显示TBC1D7表达增加，而肌肉活检呈特征性p62阳性核内包涵体，提示TBC1D7相关OPDM与其他OPDM相关重复扩增疾病共享致病机制。我们的发现扩展了OPDM的遗传结构，并支持新兴概念：CCG-CGG位点的致病性由重复大小、序列组成和表观遗传状态决定，而非仅由重复长度决定。更广泛地，它们展示了甲基化感知长读长测序在解析未明诊神经肌肉病队列中发现和表征非编码重复扩增方面的潜力。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
     "doi:10.1093/brain/awag432": {
       "doi": "10.1093/brain/awag432",
       "journal_slug": "brain",
@@ -62609,6 +62934,32 @@
       "abstract_zh": "Walhovd 和 Fjell 认为，当前痴呆发病率下降部分可能反映数十年前大脑和认知发展的改善。由于部分代际增益似乎正在逆转，痴呆预防必须投资于当今年轻一代的大脑健康。",
       "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "translated_at": "2026-12-12T00:07:47.888811+00:00"
+    },
+    "doi:10.1093/brain/awag442": {
+      "doi": "10.1093/brain/awag442",
+      "journal_slug": "brain",
+      "title": "Multimodal semantic knowledge of emotion concepts in frontotemporal dementia",
+      "acquired_at": "2026-12-16T23:44:58",
+      "source_title_sha256": "362f09c7988fef179c4326396d411877f1b51828e9950d07ea6456c4a5d545ec",
+      "source_abstract_sha256": "d394892c5e15554080d0ab32e928aa5e1c7c100326bed7d5c581b862a545f248",
+      "source_abstract": "abstract",
+      "title_zh": "额颞叶痴呆中情感概念的多模态语义知识",
+      "abstract_zh": "摘要 近期研究已界定前额颞叶痴呆的语义行为型（sbvFTD；或右颞叶型FTD，被认为优先损害情感概念的语义知识）。然而，这一拟议的核心特征尚未得到经验验证，目前亦缺乏用于评估的临床工具。建立可靠的标志对于将sbvFTD与行为型FTD（bvFTD）在临床上区分开来至关重要，因为两者症状重叠但潜在病理各异。此外，将sbvFTD与语义型原发进行性失语症（svPPA）相对比，有助于推进对语义记忆的理解，揭示右侧和左侧前颞叶如何分别支持情感相关知识与工具相关知识，并凸显语义系统分级、侧化的组织特征。我们纳入了15例sbvFTD患者、15例svPPA患者、18例bvFTD患者以及37名健康对照者。一项新型多模态语义测验“恐惧与蜘蛛测验”（Fear & Spider Test）涵盖基于文字的语义联想、基于图片的语义联想及从声音到图片的匹配，用于评估工具与情感相关概念。刺激物在心理语言学和感知特征上均进行了匹配，情感刺激物选自经面部动作编码系统验证的跨文化面部表情。利用基于伏克勒的形态测量学探索了语义表现的神经相关性。符合预期，sbvFTD和svPPA患者在所有语言任务中的缺陷均大于对照组和bvFTD组，且双侧前颞叶体积与所有语言任务的表现广泛相关。sbvFTD与svPPA之间以及右侧和左侧前颞叶萎缩之间出现差异需要任务模态与范畴之间的交互作用：在文字–工具条件下的表现svPPA更受损，并与左侧前颞叶体积相关；在图片–情感条件下的表现sbvFTD更受损，并与右侧前颞叶体积相关。“恐惧与蜘蛛测验”首次明确区分了sbvFTD与bvFTD，鉴于两者病理基础分歧且缺乏特异于额颞叶变性的生物标志物，这一区别在临床上至关重要。该研究还完善了我们对语义记忆的理解：将sbvFTD与svPPA相对比，揭示右侧和左侧前颞叶在支持情感知识与工具知识方面具有互补作用，凸显语义系统分级、侧化的组织特征。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
+    },
+    "doi:10.1093/brain/awag445": {
+      "doi": "10.1093/brain/awag445",
+      "journal_slug": "brain",
+      "title": "The speciality that mistook itself for a disease",
+      "acquired_at": "2026-12-16T23:44:58",
+      "source_title_sha256": "7aab79370ed272c479423ebeeb379ff59462cead7b62001d1475f3792e7b7668",
+      "source_abstract_sha256": "1faff437b48a1e1ab46ff6c9964a95bf0cf3b370362b3527c1db0e2c1ed3481e",
+      "source_abstract": "abstract",
+      "title_zh": "把自身当成疾病的专业",
+      "abstract_zh": "Chong 认为，认知神经科学过度关注痴呆，而牺牲了其他认知障碍以及关于脑功能的更广泛问题。他呼吁该专业在继续推进痴呆诊疗的同时，重新发现其原始使命。",
+      "translation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "translated_at": "2026-12-17T00:06:47.264050+00:00"
     },
     "doi:10.1126/science.adp0865": {
       "doi": "10.1126/science.adp0865",
